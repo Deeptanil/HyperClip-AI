@@ -9,13 +9,11 @@
   "title": "FORGOT THE PARACHUTE IN GTA 6 \ud83e\ude82\ud83d\udc80",
   "caption": "Deansocool realized way too late that he completely forgot to grab a parachute before jumping out of the aircraft. Would you have survived that panic or panicked just like him? #gta6 #gtavi #gamingfails #funny",
   "hook": "NO PARACHUTE?! \ud83d\udc80\ud83d\udcc9",
-  "target_accounts": [
-    "ig_1"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_1",
   "post_to_yt": false,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 4,
   "discarded": false,
@@ -62,5 +60,6 @@
   ],
   "target": "Instagram (@solvikz) Only",
   "created_at": "2026-11-20T21:50:45.069203+00:00",
-  "timestamp": "2026-11-20T21:50:45.069219+00:00"
+  "timestamp": "2026-11-20T21:50:45.069219+00:00",
+  "instagram_url": "https://www.instagram.com/reel/DgTL1YgAKcE/"
 }
