@@ -1,0 +1,48 @@
+{
+  "streamer": "Clix",
+  "username": "clix",
+  "vod_id": "2943708948",
+  "game": "Fortnite",
+  "peak_sec": 13392,
+  "hype_score": 100.75,
+  "z_score": 4.86,
+  "virality_score": 7.5,
+  "title": "CLIX: THAT WAS ACTUALLY A GOOD VIBE \ud83c\udfae\u2728",
+  "caption": "During some intense Pro Trio Scrims, Clix totally surprised everyone by catching the best vibes and having an absolute blast. Would you survive a sweaty lobby with Clix? #Clix #Fortnite #GamingMoments",
+  "hook": "WHOLESOME CLIX VIBES ONLY \u2764\ufe0f",
+  "target_accounts": [
+    "ig_1"
+  ],
+  "assigned_ig": "ig_1",
+  "post_to_yt": false,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 5,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 5.64,
+      "end": 8.36,
+      "speed": 3.0
+    },
+    {
+      "start": 9.74,
+      "end": 19.6,
+      "speed": 3.0
+    },
+    {
+      "start": 21.16,
+      "end": 22.52,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": false,
+  "bleep_segments": [],
+  "target": "Instagram (@solvikz) Only",
+  "created_at": "2026-11-29T02:05:13.682484+00:00",
+  "timestamp": "2026-11-29T02:05:13.682501+00:00"
+}

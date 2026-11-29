@@ -1,0 +1,66 @@
+{
+  "streamer": "xQc",
+  "username": "xqc",
+  "vod_id": "2943687503",
+  "game": "ROB RUN",
+  "peak_sec": 13497,
+  "hype_score": 132.75,
+  "z_score": 4.13,
+  "virality_score": 7.5,
+  "title": "XQC: WHATSAPP SNIPERS RUIN EVERYTHING YET AGAIN \ud83d\udc80",
+  "caption": "xQc instantly panics and bails out after realizing the entire lobby is fully geared stream snipers hunting him down. Would you have stayed and fought or ran away like a coward? #xqc #robrun #streamsniper #twitchmoments",
+  "hook": "FULLY GEARED TO TTV SNIPERS \ud83d\ude2d",
+  "target_accounts": [
+    "ig_2",
+    "youtube"
+  ],
+  "assigned_ig": "ig_2",
+  "post_to_yt": true,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 4,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 3.81,
+      "end": 5.64,
+      "speed": 3.0
+    },
+    {
+      "start": 6.25,
+      "end": 21.14,
+      "speed": 3.0
+    },
+    {
+      "start": 26.92,
+      "end": 34.03,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": true,
+  "bleep_segments": [
+    [
+      0.38,
+      0.72
+    ],
+    [
+      3.32,
+      3.5
+    ],
+    [
+      4.78,
+      5.04
+    ],
+    [
+      14.3,
+      14.76
+    ]
+  ],
+  "target": "Instagram (@loopablez) & YouTube",
+  "created_at": "2026-11-29T02:04:10.395508+00:00",
+  "timestamp": "2026-11-29T02:04:10.395524+00:00"
+}

@@ -61,3 +61,6 @@
 [2026-11-28 21:08:50 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
 [2026-11-28 21:08:50 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_1_regular": "https://www.instagram.com/reel/DgTL1YgAKcE/"}, "clips_used": ["2026-11-21-no_parachute.mp4"], "youtube_publish_at": null}
 [2026-11-28 21:08:50 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-11-21-no_parachute.mp4"}
+[2026-11-29 02:02:06 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-11-29 02:02:06 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_2_regular": "https://www.instagram.com/reel/DgTtZObp8ii/"}, "clips_used": ["2026-11-29-uk_food_is_so_bad.mp4"], "youtube_publish_at": null}
+[2026-11-29 02:02:06 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-11-29-uk_food_is_so_bad.mp4"}
