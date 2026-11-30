@@ -865,5 +865,21 @@
     "clips_used": [
       "2026-11-29-bro_called_him_fat.mp4"
     ]
+  },
+  {
+    "timestamp": "2026-11-30T21:56:36.504096+00:00",
+    "uploads": {
+      "youtube": "Failed: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})",
+      "instagram_1_regular": "https://www.instagram.com/reel/DgYa9YuvSSy/"
+    },
+    "upload_clip_map": {
+      "instagram_1_regular": "2026-11-30-rockstar_crashed_the_game.mp4"
+    },
+    "upload_captions": {
+      "instagram_1_regular": "DarkViperAU completely loses his mind after a brutal game crash ruins his progression and forces an unexpected retry. Did Rockstar actually program this game just to torture speedrunners? Drop your thoughts below! #DarkViperAU #GTA6 #GamingRage #StreamerMoments"
+    },
+    "clips_used": [
+      "2026-11-30-rockstar_crashed_the_game.mp4"
+    ]
   }
 ]
