@@ -79,3 +79,6 @@
 [2026-11-30 00:34:42 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
 [2026-11-30 00:34:42 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_1_regular": "https://www.instagram.com/reel/DgWIL0YxkTN/"}, "clips_used": ["2026-11-29-best_grandma_reveal_ever.mp4"], "youtube_publish_at": null}
 [2026-11-30 00:34:42 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-11-29-best_grandma_reveal_ever.mp4"}
+[2026-11-30 09:00:31 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-11-30 09:00:31 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_2_regular": "https://www.instagram.com/reel/DgXCEfnpqmK/"}, "clips_used": ["2026-11-29-bro_called_him_fat.mp4"], "youtube_publish_at": null}
+[2026-11-30 09:00:31 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-11-29-bro_called_him_fat.mp4"}
