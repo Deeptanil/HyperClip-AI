@@ -10,13 +10,11 @@
   "title": "DEANSOCOOL: WORST PREGNANCY REVEAL PRANK EVER \ud83d\udc80\ud83e\udd30",
   "caption": "Deansocool totally had his mom convinced she was about to be a grandma before dropping a wild Navy Federal sponsor read instead. Would you fall for this savage bait-and-switch? #Deansocool #NavyFederal #FunnyStreamer #Prank",
   "hook": "BEST GRANDMA REVEAL EVER \ud83d\ude2d",
-  "target_accounts": [
-    "ig_1"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_1",
   "post_to_yt": false,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 5,
   "discarded": false,
@@ -39,5 +37,6 @@
   "bleep_segments": [],
   "target": "Instagram (@solvikz) Only",
   "created_at": "2026-11-28T21:11:29.639373+00:00",
-  "timestamp": "2026-11-28T21:11:29.639388+00:00"
+  "timestamp": "2026-11-28T21:11:29.639388+00:00",
+  "instagram_url": "https://www.instagram.com/reel/DgWIL0YxkTN/"
 }
