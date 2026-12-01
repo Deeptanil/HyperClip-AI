@@ -7,6 +7,15 @@ src/**
 tools/**
 output/**
 assets/**
+scripts/**
+logs/**
 temp_build/**
+temp_twitch/**
+temp_story_build/**
 __pycache__/**
+dashboard/media/*.mp4
+posted_twitch_log.json
+posted_log.json
+clipper_state.json
 *.log
+*.md
