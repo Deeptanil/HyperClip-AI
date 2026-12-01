@@ -1,0 +1,42 @@
+{
+  "streamer": "Deansocool",
+  "username": "deansocool",
+  "vod_id": "2943293739",
+  "game": "Sports",
+  "peak_sec": 23007,
+  "hype_score": 9.25,
+  "z_score": 5.04,
+  "virality_score": 7.5,
+  "title": "DEANSOCOOL: WORST PREGNANCY REVEAL PRANK EVER \ud83d\udc80\ud83e\udd30",
+  "caption": "Deansocool totally had his mom convinced she was about to be a grandma before dropping a wild Navy Federal sponsor read instead. Would you fall for this savage bait-and-switch? #Deansocool #NavyFederal #FunnyStreamer #Prank",
+  "hook": "BEST GRANDMA REVEAL EVER \ud83d\ude2d",
+  "target_accounts": [],
+  "assigned_ig": "ig_1",
+  "post_to_yt": false,
+  "post_to_ig": true,
+  "posted_to_instagram": true,
+  "posted_to_youtube": false,
+  "priority": 5,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 3.12,
+      "end": 5.32,
+      "speed": 3.0
+    },
+    {
+      "start": 7.15,
+      "end": 12.12,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": false,
+  "bleep_segments": [],
+  "target": "Instagram (@solvikz) Only",
+  "created_at": "2026-11-28T21:11:29.639373+00:00",
+  "timestamp": "2026-11-28T21:11:29.639388+00:00",
+  "instagram_url": "https://www.instagram.com/reel/DgWIL0YxkTN/"
+}

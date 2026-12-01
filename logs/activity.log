@@ -55,3 +55,37 @@
 [2026-11-28 16:17:13 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/aPhbmWncnxI", "instagram_2_regular": "https://www.instagram.com/reel/DgSqc9gqhJf/"}, "clips_used": ["2026-11-21-what_did_i_even_hit.mp4", "2026-11-20-free_gta_6_right_now.mp4"], "youtube_publish_at": null}
 [2026-11-28 16:17:13 UTC] [INFO] [StorageGovernor] retain_multi_target_video: {"clip": "2026-11-21-what_did_i_even_hit.mp4", "remaining_targets": ["ig_2"]}
 [2026-11-28 16:17:13 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-11-20-free_gta_6_right_now.mp4"}
+[2026-11-28 19:06:27 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-11-28 19:06:27 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/Yr1JcrjFDvY"}, "clips_used": ["2026-11-21-he_blamed_everyone_else.mp4"], "youtube_publish_at": null}
+[2026-11-28 19:06:27 UTC] [INFO] [StorageGovernor] retain_multi_target_video: {"clip": "2026-11-21-he_blamed_everyone_else.mp4", "remaining_targets": ["ig_2"]}
+[2026-11-28 21:08:50 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-11-28 21:08:50 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_1_regular": "https://www.instagram.com/reel/DgTL1YgAKcE/"}, "clips_used": ["2026-11-21-no_parachute.mp4"], "youtube_publish_at": null}
+[2026-11-28 21:08:50 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-11-21-no_parachute.mp4"}
+[2026-11-29 02:02:06 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-11-29 02:02:06 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_2_regular": "https://www.instagram.com/reel/DgTtZObp8ii/"}, "clips_used": ["2026-11-29-uk_food_is_so_bad.mp4"], "youtube_publish_at": null}
+[2026-11-29 02:02:06 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-11-29-uk_food_is_so_bad.mp4"}
+[2026-11-29 09:56:49 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-11-29 09:56:49 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_1_regular": "https://instagram.com/reel/DgUjvbMRLqk"}, "clips_used": ["2026-11-29-lost_20000_on_cards.mp4"], "youtube_publish_at": null}
+[2026-11-29 09:56:49 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-11-29-lost_20000_on_cards.mp4"}
+[2026-11-29 17:06:59 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-11-29 17:06:59 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/ktz5TGME_iE"}, "clips_used": ["2026-11-29-bro_called_him_fat.mp4"], "youtube_publish_at": null}
+[2026-11-29 17:06:59 UTC] [INFO] [StorageGovernor] retain_multi_target_video: {"clip": "2026-11-29-bro_called_him_fat.mp4", "remaining_targets": ["ig_2"]}
+[2026-11-29 18:23:50 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-11-29 18:23:50 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_2_regular": "https://instagram.com/reel/DgVdxR4xwOr"}, "clips_used": ["2026-11-29-youre_gonna_hate_me.mp4"], "youtube_publish_at": null}
+[2026-11-29 18:23:50 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-11-29-youre_gonna_hate_me.mp4"}
+[2026-11-29 23:18:21 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-11-29 23:18:21 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/5HYTwUnf5Ik"}, "clips_used": ["2026-11-29-worst_20k_pull_ever.mp4"], "youtube_publish_at": null}
+[2026-11-29 23:18:21 UTC] [INFO] [StorageGovernor] retain_multi_target_video: {"clip": "2026-11-29-worst_20k_pull_ever.mp4", "remaining_targets": ["ig_1"]}
+[2026-11-30 00:34:42 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-11-30 00:34:42 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_1_regular": "https://www.instagram.com/reel/DgWIL0YxkTN/"}, "clips_used": ["2026-11-29-best_grandma_reveal_ever.mp4"], "youtube_publish_at": null}
+[2026-11-30 00:34:42 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-11-29-best_grandma_reveal_ever.mp4"}
+[2026-11-30 09:00:31 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-11-30 09:00:31 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_2_regular": "https://www.instagram.com/reel/DgXCEfnpqmK/"}, "clips_used": ["2026-11-29-bro_called_him_fat.mp4"], "youtube_publish_at": null}
+[2026-11-30 09:00:31 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-11-29-bro_called_him_fat.mp4"}
+[2026-11-30 16:02:35 UTC] [ERROR] [Publisher] upload_failed: {"uploads": {"youtube": "Failed: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"}}
+[2026-11-30 21:57:17 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-11-30 21:57:17 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "Failed: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})", "instagram_1_regular": "https://www.instagram.com/reel/DgYa9YuvSSy/"}, "clips_used": ["2026-11-30-rockstar_crashed_the_game.mp4"], "youtube_publish_at": null}
+[2026-11-30 21:57:17 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-11-30-rockstar_crashed_the_game.mp4"}
+[2026-12-01 10:19:22 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-12-01 10:19:22 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_2_regular": "https://www.instagram.com/reel/DgZv3tvBKWl/"}, "clips_used": ["2026-11-29-worst_car_in_gta_6.mp4"], "youtube_publish_at": null}
+[2026-12-01 10:19:22 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-11-29-worst_car_in_gta_6.mp4"}

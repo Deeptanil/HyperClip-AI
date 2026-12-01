@@ -1,0 +1,49 @@
+{
+  "streamer": "Deansocool",
+  "username": "deansocool",
+  "vod_id": "2943293739",
+  "game": "Sports",
+  "peak_sec": 18527,
+  "hype_score": 8.25,
+  "z_score": 4.36,
+  "virality_score": 7.5,
+  "title": "DEANSOCOOL: HE ACTUALLY HIT THAT GAME WINNER \ud83e\udd2f\ud83c\udfc8",
+  "caption": "Deansocool completely lost his mind after pulling off an insane play right at the end of the game. Can you believe that actually worked? Drop your reaction in the comments! #sports #gaming #clutch #collegefootball",
+  "hook": "THAT JUST HAPPENED?! \ud83d\ude31",
+  "target_accounts": [
+    "ig_1",
+    "youtube"
+  ],
+  "assigned_ig": "ig_1",
+  "post_to_yt": true,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 4,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 2.22,
+      "end": 4.64,
+      "speed": 3.0
+    },
+    {
+      "start": 10.02,
+      "end": 30.9,
+      "speed": 3.0
+    },
+    {
+      "start": 31.54,
+      "end": 34.03,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": false,
+  "bleep_segments": [],
+  "target": "Instagram (@solvikz) & YouTube",
+  "created_at": "2026-11-28T21:12:32.831069+00:00",
+  "timestamp": "2026-11-28T21:12:32.831087+00:00"
+}
