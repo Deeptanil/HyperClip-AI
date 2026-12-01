@@ -2,5 +2,10 @@
   "buildCommand": null,
   "outputDirectory": "dashboard",
   "cleanUrls": true,
-  "framework": null
+  "framework": null,
+  "git": {
+    "deploymentEnabled": {
+      "content": false
+    }
+  }
 }

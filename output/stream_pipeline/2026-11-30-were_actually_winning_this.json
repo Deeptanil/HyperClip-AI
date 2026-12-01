@@ -1,0 +1,54 @@
+{
+  "streamer": "jasontheween",
+  "username": "jasontheween",
+  "vod_id": "2944714058",
+  "game": "VALORANT",
+  "peak_sec": 8612,
+  "hype_score": 157.5,
+  "z_score": 3.85,
+  "virality_score": 7.5,
+  "title": "JASONTHEWEEN ACTUALLY CARRIED THE VALORANT TOURNAMENT \ud83d\udd25\ud83c\udfc6",
+  "caption": "Jason went absolutely mental during the biggest Valorant creator tournament after pulling off an insane clutch. Who knew he actually had pro-level shooter skills? Drop a W in the chat if you believed in him! #jasontheween #valorant #gaming #clutch",
+  "hook": "WE'RE ACTUALLY WINNING THIS \ud83e\udd2f",
+  "target_accounts": [
+    "ig_1",
+    "youtube"
+  ],
+  "assigned_ig": "ig_1",
+  "post_to_yt": true,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 4,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 5.92,
+      "end": 8.1,
+      "speed": 3.0
+    },
+    {
+      "start": 20.36,
+      "end": 25.54,
+      "speed": 3.0
+    },
+    {
+      "start": 32.07,
+      "end": 34.03,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": true,
+  "bleep_segments": [
+    [
+      24.98,
+      25.48
+    ]
+  ],
+  "target": "Instagram (@solvikz) & YouTube",
+  "created_at": "2026-11-30T00:39:56.567464+00:00",
+  "timestamp": "2026-11-30T00:39:56.567479+00:00"
+}

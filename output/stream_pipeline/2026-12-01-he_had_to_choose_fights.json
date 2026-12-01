@@ -1,0 +1,44 @@
+{
+  "streamer": "xQc",
+  "username": "xqc",
+  "vod_id": "2945599426",
+  "game": "Just Chatting",
+  "peak_sec": 687,
+  "hype_score": 173.5,
+  "z_score": 3.04,
+  "virality_score": 7.5,
+  "title": "XQC: EXPOSING THE DOUBLE STANDARDS LIVE \ud83c\udfb0\ud83d\udc40",
+  "caption": "xQc dives headfirst into internet drama by exposing the massive double standards behind online gambling sponsorships and hypocritical creators. Do you think influencers actually care or is it all just fake outrage? #xqc #drama #twitchstreamer #exposed",
+  "hook": "HE HAD TO CHOOSE FIGHTS \ud83d\udc80",
+  "target_accounts": [
+    "ig_1",
+    "youtube"
+  ],
+  "assigned_ig": "ig_1",
+  "post_to_yt": true,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 3,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 22.57,
+      "end": 23.95,
+      "speed": 3.0
+    },
+    {
+      "start": 28.26,
+      "end": 29.96,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": false,
+  "bleep_segments": [],
+  "target": "Instagram (@solvikz) & YouTube",
+  "created_at": "2026-11-30T21:58:25.816796+00:00",
+  "timestamp": "2026-11-30T21:58:25.816812+00:00"
+}

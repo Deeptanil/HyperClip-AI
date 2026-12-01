@@ -1,0 +1,62 @@
+{
+  "streamer": "jasontheween",
+  "username": "jasontheween",
+  "vod_id": "2944714058",
+  "game": "VALORANT",
+  "peak_sec": 5562,
+  "hype_score": 176.25,
+  "z_score": 3.02,
+  "virality_score": 7.5,
+  "title": "JASONTHEWEEN: RAGE QUITING OVER PILOT IN VALORANT \ud83d\ude21\ud83d\udd25",
+  "caption": "Jason completely loses his mind during the creator tournament when forced to compare players and ends up calling for an immediate server ban. Would you actually ban Pilot after that insane performance? #jasontheween #valorant #valorantclips #gaming",
+  "hook": "PILAT IS BETTER THAN TENDS?! \ud83d\udc80",
+  "target_accounts": [
+    "ig_2",
+    "youtube"
+  ],
+  "assigned_ig": "ig_2",
+  "post_to_yt": true,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 3,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 4.5,
+      "end": 11.99,
+      "speed": 3.0
+    },
+    {
+      "start": 24.61,
+      "end": 26.31,
+      "speed": 3.0
+    },
+    {
+      "start": 27.32,
+      "end": 34.03,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": true,
+  "bleep_segments": [
+    [
+      4.12,
+      4.96
+    ],
+    [
+      7.14,
+      7.58
+    ],
+    [
+      8.9,
+      9.34
+    ]
+  ],
+  "target": "Instagram (@loopablez) & YouTube",
+  "created_at": "2026-11-29T23:27:41.473704+00:00",
+  "timestamp": "2026-11-29T23:27:41.473719+00:00"
+}
