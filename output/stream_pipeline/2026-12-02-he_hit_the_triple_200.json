@@ -1,0 +1,51 @@
+{
+  "streamer": "Clix",
+  "username": "clix",
+  "vod_id": "2946556805",
+  "game": "Fortnite",
+  "peak_sec": 15527,
+  "hype_score": 95.5,
+  "z_score": 6.98,
+  "virality_score": 7.5,
+  "title": "CLIX TRIPLE 200 PUMP CLUTCH \ud83e\udd76\ud83d\udd25",
+  "caption": "Clix completely lost his mind after hitting an insane triple 200 damage beam during a high-stakes trio evaluation. Would you have panicked or clutched that fight? #clix #fortnite #clutch #gaming",
+  "hook": "HE HIT THE TRIPLE 200?! \ud83e\udd2f",
+  "target_accounts": [
+    "ig_2"
+  ],
+  "assigned_ig": "ig_2",
+  "post_to_yt": false,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 5,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 19.38,
+      "end": 20.7,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": true,
+  "bleep_segments": [
+    [
+      13.88,
+      14.38
+    ],
+    [
+      17.84,
+      17.96
+    ],
+    [
+      18.48,
+      18.76
+    ]
+  ],
+  "target": "Instagram (@loopablez) Only",
+  "created_at": "2026-12-02T08:20:22.881845+00:00",
+  "timestamp": "2026-12-02T08:20:22.881859+00:00"
+}

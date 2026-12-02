@@ -1,0 +1,68 @@
+{
+  "streamer": "xQc",
+  "username": "xqc",
+  "vod_id": "2946608027",
+  "game": "ROB RUN",
+  "peak_sec": 29362,
+  "hype_score": 105.25,
+  "z_score": 5.44,
+  "virality_score": 7.5,
+  "title": "XQC: GAMBLING ALL 100K CHIPS ON RED \ud83d\udd34\ud83d\udc80",
+  "caption": "After completely fumbling the AK grab and getting swarmed by bandits, xQc instantly pivots to pure degen gambling mode. Would you risk all 100k chips on red right here? #xqc #gambling #robrun #fail",
+  "hook": "100K ON RED RIGHT NOW \ud83c\udfb0",
+  "target_accounts": [
+    "ig_2"
+  ],
+  "assigned_ig": "ig_2",
+  "post_to_yt": false,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 5,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 1.2,
+      "end": 2.75,
+      "speed": 3.0
+    },
+    {
+      "start": 4.01,
+      "end": 5.37,
+      "speed": 3.0
+    },
+    {
+      "start": 6.35,
+      "end": 10.42,
+      "speed": 3.0
+    },
+    {
+      "start": 10.94,
+      "end": 17.1,
+      "speed": 3.0
+    },
+    {
+      "start": 22.25,
+      "end": 26.18,
+      "speed": 3.0
+    },
+    {
+      "start": 28.48,
+      "end": 30.96,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": true,
+  "bleep_segments": [
+    [
+      13.1,
+      13.44
+    ]
+  ],
+  "target": "Instagram (@loopablez) Only",
+  "created_at": "2026-12-02T08:11:45.979397+00:00",
+  "timestamp": "2026-12-02T08:11:45.979434+00:00"
+}

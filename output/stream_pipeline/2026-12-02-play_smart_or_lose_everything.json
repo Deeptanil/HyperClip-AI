@@ -1,0 +1,44 @@
+{
+  "streamer": "Clix",
+  "username": "clix",
+  "vod_id": "2946556805",
+  "game": "Fortnite",
+  "peak_sec": 11052,
+  "hype_score": 116.25,
+  "z_score": 8.71,
+  "virality_score": 7.5,
+  "title": "CLIX STRESSING OVER THE 18 KILL WIN \ud83e\udd76",
+  "caption": "Clix and his pro trio are down to the wire needing a massive endgame win to secure their tournament run. Watch him try to keep his cool while screaming comms to play it completely dead. Would you choke under this much pressure? #clix #fortnite #competitive #gaming",
+  "hook": "PLAY SMART OR LOSE EVERYTHING \ud83d\udc80",
+  "target_accounts": [
+    "ig_1",
+    "youtube"
+  ],
+  "assigned_ig": "ig_1",
+  "post_to_yt": true,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 5,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 18.28,
+      "end": 20.88,
+      "speed": 3.0
+    },
+    {
+      "start": 22.44,
+      "end": 27.3,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": false,
+  "bleep_segments": [],
+  "target": "Instagram (@solvikz) & YouTube",
+  "created_at": "2026-12-02T08:18:10.465822+00:00",
+  "timestamp": "2026-12-02T08:18:10.465838+00:00"
+}

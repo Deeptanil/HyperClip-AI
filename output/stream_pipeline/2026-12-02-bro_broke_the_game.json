@@ -1,0 +1,44 @@
+{
+  "streamer": "DarkViperAU",
+  "username": "darkviperau",
+  "vod_id": "2946527033",
+  "game": "Grand Theft Auto VI",
+  "peak_sec": 2832,
+  "hype_score": 42.5,
+  "z_score": 12.14,
+  "virality_score": 7.5,
+  "title": "DARKVIPERAU: GTA 6 SPEEDRUNNER BREAKS REALITY \ud83d\ude80",
+  "caption": "DarkViperAU accidentally discovered a completely game-breaking teleportation glitch during his second playthrough of GTA 6. Have you ever seen a speedrun get ruined this fast? #gta6 #speedrun #gaming #glitch",
+  "hook": "BRO BROKE THE GAME \ud83d\udc80",
+  "target_accounts": [
+    "ig_1",
+    "youtube"
+  ],
+  "assigned_ig": "ig_1",
+  "post_to_yt": true,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 5,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 1.5,
+      "end": 16.1,
+      "speed": 3.0
+    },
+    {
+      "start": 21.44,
+      "end": 28.14,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": false,
+  "bleep_segments": [],
+  "target": "Instagram (@solvikz) & YouTube",
+  "created_at": "2026-12-02T08:27:19.073983+00:00",
+  "timestamp": "2026-12-02T08:27:19.073999+00:00"
+}
