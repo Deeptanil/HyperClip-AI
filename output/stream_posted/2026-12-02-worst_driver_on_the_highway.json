@@ -10,13 +10,11 @@
   "title": "CINNA: BLAMING THE NPC FOR MY OWN CRASH \ud83d\ude97\ud83d\udca5",
   "caption": "Cinna completely causes a massive traffic disaster and immediately tries to gaslight chat into thinking it was the pedestrian's fault. Would you let her drive you anywhere in GTA? #cinna #gta6 #funny #gamingmoments",
   "hook": "Worst driver on the highway \ud83d\udc80",
-  "target_accounts": [
-    "ig_2"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_2",
   "post_to_yt": false,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 5,
   "discarded": false,
@@ -54,5 +52,6 @@
   "bleep_segments": [],
   "target": "Instagram (@loopablez) Only",
   "created_at": "2026-12-02T08:24:49.258542+00:00",
-  "timestamp": "2026-12-02T08:24:49.258557+00:00"
+  "timestamp": "2026-12-02T08:24:49.258557+00:00",
+  "instagram_url": "https://www.instagram.com/reel/Dge4nzIhbXo/"
 }

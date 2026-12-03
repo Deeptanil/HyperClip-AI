@@ -92,3 +92,6 @@
 [2026-12-02 08:09:23 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
 [2026-12-02 08:09:23 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_1_regular": "https://instagram.com/reel/DgcF1IfRWRU"}, "clips_used": ["2026-11-29-wholesome_clix_vibes_only.mp4"], "youtube_publish_at": null}
 [2026-12-02 08:09:23 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-11-29-wholesome_clix_vibes_only.mp4"}
+[2026-12-03 10:11:54 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-12-03 10:11:54 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_2_regular": "https://www.instagram.com/reel/Dge4nzIhbXo/"}, "clips_used": ["2026-12-02-worst_driver_on_the_highway.mp4"], "youtube_publish_at": null}
+[2026-12-03 10:11:54 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-02-worst_driver_on_the_highway.mp4"}

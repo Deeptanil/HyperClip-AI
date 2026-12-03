@@ -1,0 +1,43 @@
+{
+  "streamer": "DarkViperAU",
+  "username": "darkviperau",
+  "vod_id": "2947448975",
+  "game": "Grand Theft Auto VI",
+  "peak_sec": 507,
+  "hype_score": 21.75,
+  "z_score": 6.0,
+  "virality_score": 7.5,
+  "title": "DARKVIPERAU: MATTO DIES LAUGHING AT VOTER EMOJI \ud83d\uddf3\ufe0f\ud83d\udc80",
+  "caption": "DarkViperAU completely loses his mind mid-stream after getting blindsided by chat spamming the voter emoji. His absolute meltdown over a simple text icon will have you crying laughing. What is the dumbest thing that has ever made you laugh this hard? #darkviperau #gta6 #funny #streamermoments",
+  "hook": "VOTER EMOJI BROKE MATTO \ud83d\udc80\ud83d\uddf3\ufe0f",
+  "target_accounts": [
+    "ig_2"
+  ],
+  "assigned_ig": "ig_2",
+  "post_to_yt": false,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 5,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 4.98,
+      "end": 15.14,
+      "speed": 3.0
+    },
+    {
+      "start": 24.86,
+      "end": 33.62,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": false,
+  "bleep_segments": [],
+  "target": "Instagram (@loopablez) Only",
+  "created_at": "2026-12-03T10:14:48.627637+00:00",
+  "timestamp": "2026-12-03T10:14:48.627654+00:00"
+}

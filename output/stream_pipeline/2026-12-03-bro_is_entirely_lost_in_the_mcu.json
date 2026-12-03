@@ -1,0 +1,53 @@
+{
+  "streamer": "Deansocool",
+  "username": "deansocool",
+  "vod_id": "2947099647",
+  "game": "Just Chatting",
+  "peak_sec": 6447,
+  "hype_score": 35.0,
+  "z_score": 5.17,
+  "virality_score": 7.5,
+  "title": "DEANSOCOOL: MARVEL LORE HAS BROKEN HIM \ud83e\udd2f\ud83c\udf7f",
+  "caption": "Trying to figure out the correct chronological order to watch Marvel movies and shows officially broke his brain. Have you ever tried explaining the MCU watch order to a first-timer? #marvel #mcu #deansocool #react",
+  "hook": "Bro is entirely lost in the MCU \ud83d\ude2d",
+  "target_accounts": [
+    "ig_1"
+  ],
+  "assigned_ig": "ig_1",
+  "post_to_yt": false,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 5,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 1.2,
+      "end": 4.87,
+      "speed": 3.0
+    },
+    {
+      "start": 7.14,
+      "end": 8.73,
+      "speed": 3.0
+    },
+    {
+      "start": 13.68,
+      "end": 21.89,
+      "speed": 3.0
+    },
+    {
+      "start": 23.17,
+      "end": 34.03,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": false,
+  "bleep_segments": [],
+  "target": "Instagram (@solvikz) Only",
+  "created_at": "2026-12-03T10:17:46.780574+00:00",
+  "timestamp": "2026-12-03T10:17:46.780590+00:00"
+}
