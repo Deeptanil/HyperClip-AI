@@ -46,12 +46,8 @@ def get_optimal_publish_time(
 ) -> tuple[bool, str | None, str]:
     """
     Determines whether a YouTube Short should be published directly as public right now.
-    Direct public uploads (no private/publishAt scheduling) maximize Shorts feed discovery.
-
-    Prime US/Global English gaming audience window: 14:30 - 23:30 UTC (9h window).
-    Spacing:
-      >= 4 posts/day -> 2.25h minimum gap (fits 4 direct public Shorts cleanly in 9h)
-      <= 3 posts/day -> 2.50h minimum gap
+    Runs 24/7 (never locked out of off-peak hours) with dynamic spacing:
+      gap = max(0.25h, (24 / shorts_per_day) - 1.5h)  -> 4.5h for 4/day, 6.5h for 3/day.
 
     Returns:
       (can_post: bool, publish_at: None, reason: str)
@@ -64,7 +60,10 @@ def get_optimal_publish_time(
         now = now.replace(tzinfo=timezone.utc)
 
     if min_gap_hours is None:
-        min_gap_hours = 2.25 if shorts_per_day >= 4 else 2.5
+        if shorts_per_day and shorts_per_day > 0:
+            min_gap_hours = max(0.25, (24.0 / float(shorts_per_day)) - 1.5)
+        else:
+            min_gap_hours = 4.5
 
     existing = []
     for ts in (existing_timestamps or []):
@@ -80,11 +79,6 @@ def get_optimal_publish_time(
                 ts = ts.astimezone(timezone.utc)
             existing.append(ts)
 
-    # Check if current time is inside prime viewing hours (14:30 - 23:30 UTC)
-    in_peak = (now.hour == 14 and now.minute >= 30) or (15 <= now.hour <= 22) or (now.hour == 23 and now.minute <= 30)
-    if not in_peak:
-        return False, None, "Outside prime viewing window (14:30-23:30 UTC); waiting to publish directly as public"
-
     past_posts = [ts for ts in existing if ts <= now]
     last_post = max(past_posts) if past_posts else None
     if last_post is not None:
@@ -94,7 +88,7 @@ def get_optimal_publish_time(
             remaining_m = int((required_sec - elapsed_sec) / 60.0) + 1
             return False, None, f"YouTube spacing cooldown active ({remaining_m}m remaining before next direct public Short)"
 
-    return True, None, "Peak viewing window active and cooldown satisfied: publishing directly as public"
+    return True, None, "Cooldown satisfied: publishing directly as public"
 
 def format_shorts_title(raw_title: str, streamer: str = None, hook_prefix: str = None) -> str:
     """

@@ -254,8 +254,6 @@ async def stage_new_video(category=None, topic=None, style_mode="historical_cart
 async def run_pipeline(platforms=None, force=False):
     if platforms is None:
         platforms = ["youtube"]
-    # Safety: Filter out Instagram to protect account from automated scraping bans
-    platforms = [p for p in platforms if p != "instagram"]
 
     if os.path.exists("config.json"):
         try:
@@ -268,6 +266,9 @@ async def run_pipeline(platforms=None, force=False):
         except Exception as e:
             print(f"[!] Error during hype publisher handoff: {e}")
             return {"status": "error", "error": str(e)}
+
+    # Safety: Filter out Instagram for stickman pipeline
+    platforms = [p for p in platforms if p != "instagram"]
 
     ensure_directories()
     prune_posted_archive(days=7)
