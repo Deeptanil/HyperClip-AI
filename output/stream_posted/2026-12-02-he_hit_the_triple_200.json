@@ -10,13 +10,11 @@
   "title": "CLIX TRIPLE 200 PUMP CLUTCH \ud83e\udd76\ud83d\udd25",
   "caption": "Clix completely lost his mind after hitting an insane triple 200 damage beam during a high-stakes trio evaluation. Would you have panicked or clutched that fight? #clix #fortnite #clutch #gaming",
   "hook": "HE HIT THE TRIPLE 200?! \ud83e\udd2f",
-  "target_accounts": [
-    "ig_2"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_2",
   "post_to_yt": false,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 5,
   "discarded": false,
@@ -47,5 +45,6 @@
   ],
   "target": "Instagram (@loopablez) Only",
   "created_at": "2026-12-02T08:20:22.881845+00:00",
-  "timestamp": "2026-12-02T08:20:22.881859+00:00"
+  "timestamp": "2026-12-02T08:20:22.881859+00:00",
+  "instagram_url": "https://instagram.com/reel/DgivqGbx9ee"
 }
