@@ -50,6 +50,20 @@ def log_event(level: str, component: str, action: str, details: dict | str = Non
     except Exception as e:
         print(f"[!] Could not write to {EVENTS_JSONL}: {e}")
 
+    lvl = level.upper()
+    if lvl in ("ERROR", "CRITICAL"):
+        try:
+            from src.utils.discord_notifier import notify_discord_error
+            notify_discord_error(component, action, details)
+        except Exception:
+            pass
+    elif lvl == "WARNING":
+        try:
+            from src.utils.discord_notifier import notify_discord_warning
+            notify_discord_warning(component, action, details)
+        except Exception:
+            pass
+
 def backup_critical_logs():
     """
     Creates snapshots and rolling backups of posted_twitch_log.json,

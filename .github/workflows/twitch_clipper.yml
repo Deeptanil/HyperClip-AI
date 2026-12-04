@@ -89,6 +89,7 @@ jobs:
           INSTAGRAM_ACCOUNT_ID: ${{ secrets.INSTAGRAM_ACCOUNT_ID }}
           INSTAGRAM_ACCOUNT_ID_2: ${{ secrets.INSTAGRAM_ACCOUNT_ID_2 }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
         run: |
           PLATFORMS="${{ github.event.inputs.platforms || 'youtube instagram' }}"
           EXTRA_ARGS=""
