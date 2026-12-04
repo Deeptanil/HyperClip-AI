@@ -137,8 +137,9 @@ def enforce_storage_limits(config: dict):
     - SAFEGUARD: NEVER deletes unposted clips in stream_pipeline/.
     """
     ensure_dirs()
-    # 0. Clean fully posted clips from stream_pipeline first (delete .mp4 if all targets completed)
+    # 0. Clean fully posted clips & low-priority (< 3) clips from stream_pipeline first
     cleanup_fully_posted_clips(STREAM_PIPELINE_DIR, STREAM_POSTED_DIR, TWITCH_LOG_FILE)
+    cleanup_low_priority_clips(config, STREAM_PIPELINE_DIR, min_priority=3)
 
     sg = config.get("storage_governor", {})
     if not sg.get("enabled", True):
@@ -256,11 +257,18 @@ def harvest_clips(config: dict, max_total_new: int = None) -> list:
     ensure_dirs()
     enforce_storage_limits(config)
     tc = config.get("twitch_clipper", {})
-    max_capacity = int(tc.get("max_pipeline_capacity", 50))
+    max_capacity = min(50, int(tc.get("max_pipeline_capacity", 50)))
+    x_per_gen = max(1, int(tc.get("max_clips_per_vod", 10)))
+    start_threshold = max(0, max_capacity - x_per_gen)
     current_count = get_current_pipeline_count()
 
-    if current_count >= max_capacity:
-        print(f"[*] Pipeline storage limit reached ({current_count}/{max_capacity} clips). Skipping fresh stream downloads.")
+    if current_count >= start_threshold:
+        print(f"[*] Pipeline count ({current_count}) is not below {max_capacity}-{x_per_gen} ({start_threshold}). Skipping new video generator.")
+        return []
+
+    effective_max_new = min(max_total_new, x_per_gen) if max_total_new is not None else x_per_gen
+    effective_max_new = min(effective_max_new, max(0, max_capacity - current_count))
+    if effective_max_new <= 0:
         return []
 
     state = _load_json(STATE_FILE, {"vods": {}})
@@ -270,16 +278,14 @@ def harvest_clips(config: dict, max_total_new: int = None) -> list:
         print("[*] No streamers currently meet live/VOD eligibility criteria.")
         return []
 
-    print(f"[*] Found {len(targets)} eligible stream/VOD targets. Current pipeline: {current_count}/{max_capacity} clips.")
+    print(f"[*] Found {len(targets)} eligible stream/VOD targets. Current pipeline: {current_count}/{max_capacity} clips (max new this run: {effective_max_new}).")
     staged_clips = []
 
     for target in targets:
-        # Check capacity at stream boundary before initiating new stream download
+        # Check capacity and per-generator cap before initiating new stream download
         current_count = get_current_pipeline_count()
-        if current_count >= max_capacity:
-            print(f"[*] Pipeline reached capacity ({current_count}/{max_capacity}) before analyzing {target['display_name']}. Halting stream harvest.")
-            break
-        if max_total_new is not None and len(staged_clips) >= max_total_new:
+        if current_count >= max_capacity or len(staged_clips) >= effective_max_new:
+            print(f"[*] Generator cap/capacity reached ({current_count}/{max_capacity}, staged={len(staged_clips)}/{effective_max_new}) before {target['display_name']}. Halting harvest.")
             break
 
         vod_id = str(target["vod_id"])
@@ -330,7 +336,7 @@ def harvest_clips(config: dict, max_total_new: int = None) -> list:
         min_spacing = tc.get("min_clip_spacing_sec", 300)
 
         for m in moments:
-            if max_total_new is not None and len(staged_clips) >= max_total_new:
+            if len(staged_clips) >= effective_max_new or get_current_pipeline_count() >= max_capacity:
                 break
             peak = m["peak_sec"]
             if any(abs(peak - old) < min_spacing for old in already_clipped):
@@ -703,6 +709,39 @@ def compute_clip_priority(meta: dict, config: dict, filename: str = "") -> int:
     return 3
 
 
+def cleanup_low_priority_clips(config: dict, pipeline_dir: str = STREAM_PIPELINE_DIR, min_priority: int = 3) -> list[str]:
+    """
+    Removes non-discarded clips in pipeline_dir whose priority is strictly below min_priority (< 3).
+    Returns list of deleted base filenames.
+    """
+    if not os.path.isdir(pipeline_dir):
+        return []
+    deleted = []
+    for fname in os.listdir(pipeline_dir):
+        if not fname.endswith(".json"):
+            continue
+        json_path = os.path.join(pipeline_dir, fname)
+        base = os.path.splitext(fname)[0]
+        mp4_path = os.path.join(pipeline_dir, base + ".mp4")
+        try:
+            meta = _load_json(json_path, {})
+            if meta.get("discarded"):
+                continue
+            prio = compute_clip_priority(meta, config, filename=fname)
+            if 0 < prio < min_priority:
+                print(f"[*] Auto-deleting low-priority clip (P{prio} < P{min_priority}): {base}")
+                for p in (mp4_path, json_path):
+                    if os.path.exists(p):
+                        try:
+                            os.remove(p)
+                        except OSError:
+                            pass
+                deleted.append(base)
+        except Exception as e:
+            print(f"[!] Error checking priority cleanup for {fname}: {e}")
+    return deleted
+
+
 def cleanup_expired_discarded_clips(pipeline_dir: str = STREAM_PIPELINE_DIR, expiry_hours: float = 6.0) -> list[str]:
     """
     Finds clips marked discarded in pipeline_dir where discarded_at >= expiry_hours ago (6 hours).
@@ -1024,10 +1063,12 @@ def trigger_background_clip_generation(config: dict):
     Falls back to running harvest_clips locally if GITHUB_TOKEN is not configured.
     """
     tc = config.get("twitch_clipper", {})
-    max_capacity = int(tc.get("max_pipeline_capacity", 50))
+    max_capacity = min(50, int(tc.get("max_pipeline_capacity", 50)))
+    x_per_gen = max(1, int(tc.get("max_clips_per_vod", 10)))
+    start_threshold = max(0, max_capacity - x_per_gen)
     current_count = get_current_pipeline_count()
-    if current_count >= max_capacity:
-        print(f"[*] Pipeline storage at or above capacity ({current_count}/{max_capacity} clips). Skipping background harvest.")
+    if current_count >= start_threshold:
+        print(f"[*] Pipeline count ({current_count}) is not below {max_capacity}-{x_per_gen} ({start_threshold}). Skipping background harvest.")
         return
 
     token = os.getenv("GITHUB_TOKEN") or os.getenv("GH_TOKEN")
