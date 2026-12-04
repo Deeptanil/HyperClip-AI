@@ -129,7 +129,7 @@
     ytPosts: 3,
     hypeMode: false,
     streamYield: 10,
-    maxPipelineCapacity: 80,
+    maxPipelineCapacity: 50,
     clipSpacing: 300,
     minSpikeSigma: 2.8,
     prioritizedCategories: [],
