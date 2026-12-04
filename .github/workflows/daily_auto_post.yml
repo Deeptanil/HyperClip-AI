@@ -63,6 +63,7 @@ jobs:
           
           # LLM Topic Generation
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
         run: |
           if [ "${{ inputs.force }}" = "true" ]; then
             python auto_poster.py --platforms youtube instagram --force
