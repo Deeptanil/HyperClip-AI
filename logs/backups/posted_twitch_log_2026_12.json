@@ -957,5 +957,21 @@
     "clips_used": [
       "2026-12-03-he_wants_the_payout.mp4"
     ]
+  },
+  {
+    "timestamp": "2026-12-04T16:06:33.307965+00:00",
+    "uploads": {
+      "youtube": "Failed: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})",
+      "instagram_1_regular": "https://www.instagram.com/reel/DgiGFIjhXSM/"
+    },
+    "upload_clip_map": {
+      "instagram_1_regular": "2026-12-02-play_smart_or_lose_everything.mp4"
+    },
+    "upload_captions": {
+      "instagram_1_regular": "Clix and his pro trio are down to the wire needing a massive endgame win to secure their tournament run. Watch him try to keep his cool while screaming comms to play it completely dead. Would you choke under this much pressure? #clix #fortnite #competitive #gaming"
+    },
+    "clips_used": [
+      "2026-12-02-play_smart_or_lose_everything.mp4"
+    ]
   }
 ]
