@@ -10,13 +10,11 @@
   "title": "DEANSOCOOL: MARVEL LORE HAS BROKEN HIM \ud83e\udd2f\ud83c\udf7f",
   "caption": "Trying to figure out the correct chronological order to watch Marvel movies and shows officially broke his brain. Have you ever tried explaining the MCU watch order to a first-timer? #marvel #mcu #deansocool #react",
   "hook": "Bro is entirely lost in the MCU \ud83d\ude2d",
-  "target_accounts": [
-    "ig_1"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_1",
   "post_to_yt": false,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 5,
   "discarded": false,
@@ -49,5 +47,6 @@
   "bleep_segments": [],
   "target": "Instagram (@solvikz) Only",
   "created_at": "2026-12-03T10:17:46.780574+00:00",
-  "timestamp": "2026-12-03T10:17:46.780590+00:00"
+  "timestamp": "2026-12-03T10:17:46.780590+00:00",
+  "instagram_url": "https://www.instagram.com/reel/Dgi0cq8t4do/"
 }

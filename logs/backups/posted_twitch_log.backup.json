@@ -989,5 +989,21 @@
     "clips_used": [
       "2026-12-02-he_hit_the_triple_200.mp4"
     ]
+  },
+  {
+    "timestamp": "2026-12-04T22:51:45.307981+00:00",
+    "uploads": {
+      "youtube": "Failed: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})",
+      "instagram_1_regular": "https://www.instagram.com/reel/Dgi0cq8t4do/"
+    },
+    "upload_clip_map": {
+      "instagram_1_regular": "2026-12-03-bro_is_entirely_lost_in_the_mcu.mp4"
+    },
+    "upload_captions": {
+      "instagram_1_regular": "Trying to figure out the correct chronological order to watch Marvel movies and shows officially broke his brain. Have you ever tried explaining the MCU watch order to a first-timer? #marvel #mcu #deansocool #react"
+    },
+    "clips_used": [
+      "2026-12-03-bro_is_entirely_lost_in_the_mcu.mp4"
+    ]
   }
 ]
