@@ -32,6 +32,7 @@ from src.twitch_clipper.text_censor import sanitize_text_for_reach
 from src.uploaders.youtube_uploader import upload_short, get_optimal_publish_time, format_shorts_title
 from src.uploaders.instagram_uploader import upload_reel, upload_reel_direct
 from src.utils.logger import log_event, backup_critical_logs
+from src.utils.discord_notifier import notify_discord_post
 
 CONFIG_FILE = "config.json"
 STATE_FILE = "clipper_state.json"
@@ -1486,6 +1487,11 @@ def publish_next_clip(
             "clips_used": results.get("clips_used"),
             "youtube_publish_at": results.get("youtube_publish_at")
         })
+        notify_discord_post(
+            results.get("uploads", {}),
+            results.get("upload_clip_map", {}),
+            results.get("clips_used", []),
+        )
 
         upload_map = results.get("upload_clip_map", {})
         yt_url = results.get("uploads", {}).get("youtube")
@@ -1576,14 +1582,19 @@ if __name__ == "__main__":
     args = parser.parse_args()
 
     cfg = load_config()
-    if args.cleanup_posted:
-        c = cleanup_fully_posted_clips(STREAM_PIPELINE_DIR, STREAM_POSTED_DIR, TWITCH_LOG_FILE)
-        print(f"[*] Cleanup complete: {len(c)} fully posted clip(s) had their storage freed.")
-    elif args.check_only:
-        t = find_clippable_targets(cfg)
-        print(json.dumps(t, indent=2))
-    elif args.harvest_only:
-        harvest_clips(cfg)
-    else:
-        kind_arg = None if args.ig_kind == "auto" else args.ig_kind
-        publish_next_clip(cfg, platforms=args.platforms, force=args.force, ig_slot=args.ig_slot, ig_kind=kind_arg)
+    try:
+        if args.cleanup_posted:
+            c = cleanup_fully_posted_clips(STREAM_PIPELINE_DIR, STREAM_POSTED_DIR, TWITCH_LOG_FILE)
+            print(f"[*] Cleanup complete: {len(c)} fully posted clip(s) had their storage freed.")
+        elif args.check_only:
+            t = find_clippable_targets(cfg)
+            print(json.dumps(t, indent=2))
+        elif args.harvest_only:
+            harvest_clips(cfg)
+        else:
+            kind_arg = None if args.ig_kind == "auto" else args.ig_kind
+            publish_next_clip(cfg, platforms=args.platforms, force=args.force, ig_slot=args.ig_slot, ig_kind=kind_arg)
+    except Exception as e:
+        import traceback
+        log_event("CRITICAL", "Runner", "unhandled_exception", {"error": str(e), "traceback": traceback.format_exc()[-1000:]})
+        raise
