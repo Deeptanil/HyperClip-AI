@@ -926,5 +926,20 @@
     "clips_used": [
       "2026-12-02-worst_driver_on_the_highway.mp4"
     ]
+  },
+  {
+    "timestamp": "2026-12-04T07:09:59.672682+00:00",
+    "uploads": {
+      "instagram_1_regular": "https://www.instagram.com/reel/DghIrJHx91c/"
+    },
+    "upload_clip_map": {
+      "instagram_1_regular": "2026-12-02-bro_broke_the_game.mp4"
+    },
+    "upload_captions": {
+      "instagram_1_regular": "DarkViperAU accidentally discovered a completely game-breaking teleportation glitch during his second playthrough of GTA 6. Have you ever seen a speedrun get ruined this fast? #gta6 #speedrun #gaming #glitch"
+    },
+    "clips_used": [
+      "2026-12-02-bro_broke_the_game.mp4"
+    ]
   }
 ]
