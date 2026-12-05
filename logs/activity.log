@@ -121,3 +121,7 @@
 [2026-12-05 12:46:17 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
 [2026-12-05 12:46:17 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_2_regular": "https://www.instagram.com/reel/DgkT3swIhMY/"}, "clips_used": ["2026-12-02-100k_on_red_right_now.mp4"], "youtube_publish_at": null}
 [2026-12-05 12:46:17 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-02-100k_on_red_right_now.mp4"}
+[2026-12-05 20:57:17 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-12-05 20:57:17 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/m3E6QMzME4U", "instagram_1_regular": "https://www.instagram.com/reel/DglMFJMxEQw/"}, "clips_used": ["2026-12-02-play_smart_or_lose_everything.mp4", "2026-11-29-you_want_to_breathe.mp4"], "youtube_publish_at": null}
+[2026-12-05 20:57:18 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-11-29-you_want_to_breathe.mp4"}
+[2026-12-05 20:57:18 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-02-play_smart_or_lose_everything.mp4"}

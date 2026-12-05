@@ -10,13 +10,11 @@
   "title": "JYNXZI: 20 AND 2 STATS INSANE RAGE \ud83d\udd25\ud83c\udfae",
   "caption": "Jynxzi completely loses his mind after dropping an insane 20-2 stat line and starts grilling his terrified opponents. Would you even dare to peak him after this? #jynxzi #r6siege #gamingclips #rage",
   "hook": "YOU WANT TO BREATHE?! \ud83d\udc80",
-  "target_accounts": [
-    "ig_1"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_1",
   "post_to_yt": false,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 5,
   "discarded": false,
@@ -43,5 +41,6 @@
   ],
   "target": "Instagram (@solvikz) Only",
   "created_at": "2026-11-29T02:08:56.963202+00:00",
-  "timestamp": "2026-11-29T02:08:56.963218+00:00"
+  "timestamp": "2026-11-29T02:08:56.963218+00:00",
+  "instagram_url": "https://www.instagram.com/reel/DglMFJMxEQw/"
 }
