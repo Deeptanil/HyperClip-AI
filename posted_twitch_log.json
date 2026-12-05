@@ -1005,5 +1005,21 @@
     "clips_used": [
       "2026-12-03-bro_is_entirely_lost_in_the_mcu.mp4"
     ]
+  },
+  {
+    "timestamp": "2026-12-05T03:46:10.675763+00:00",
+    "uploads": {
+      "youtube": "Failed: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})",
+      "instagram_2_regular": "https://instagram.com/reel/DgjWJOkx33J"
+    },
+    "upload_clip_map": {
+      "instagram_2_regular": "2026-12-03-voter_emoji_broke_matto.mp4"
+    },
+    "upload_captions": {
+      "instagram_2_regular": "DarkViperAU completely loses his mind mid-stream after getting blindsided by chat spamming the voter emoji. His absolute meltdown over a simple text icon will have you crying laughing. What is the dumbest thing that has ever made you laugh this hard? #darkviperau #gta6 #funny #streamermoments"
+    },
+    "clips_used": [
+      "2026-12-03-voter_emoji_broke_matto.mp4"
+    ]
   }
 ]
