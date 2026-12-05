@@ -1040,5 +1040,20 @@
       "2026-12-02-bro_broke_the_game.mp4",
       "2026-11-29-worst_20k_pull_ever.mp4"
     ]
+  },
+  {
+    "timestamp": "2026-12-05T12:45:30.958909+00:00",
+    "uploads": {
+      "instagram_2_regular": "https://www.instagram.com/reel/DgkT3swIhMY/"
+    },
+    "upload_clip_map": {
+      "instagram_2_regular": "2026-12-02-100k_on_red_right_now.mp4"
+    },
+    "upload_captions": {
+      "instagram_2_regular": "After completely fumbling the AK grab and getting swarmed by bandits, xQc instantly pivots to pure degen gambling mode. Would you risk all 100k chips on red right here? #xqc #gambling #robrun #fail"
+    },
+    "clips_used": [
+      "2026-12-02-100k_on_red_right_now.mp4"
+    ]
   }
 ]
