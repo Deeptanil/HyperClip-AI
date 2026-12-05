@@ -62,6 +62,17 @@ def main():
 
     if creds.refresh_token:
         update_env_file(creds.refresh_token)
+        try:
+            import shutil, subprocess
+            if shutil.which("gh"):
+                res = subprocess.run(
+                    ["gh", "secret", "set", "YOUTUBE_REFRESH_TOKEN", "--body", creds.refresh_token],
+                    capture_output=True, text=True
+                )
+                if res.returncode == 0:
+                    print("[+] Automatically updated YOUTUBE_REFRESH_TOKEN in GitHub Actions Secrets!", flush=True)
+        except Exception as e:
+            print(f"[!] Could not auto-update GitHub Secret ({e}). Update YOUTUBE_REFRESH_TOKEN manually in GitHub Secrets.", flush=True)
 
 if __name__ == "__main__":
     main()
