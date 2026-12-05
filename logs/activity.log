@@ -114,3 +114,7 @@
 [2026-12-05 03:46:33 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "Failed: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})", "instagram_2_regular": "https://instagram.com/reel/DgjWJOkx33J"}, "clips_used": ["2026-12-03-voter_emoji_broke_matto.mp4"], "youtube_publish_at": null}
 [2026-12-05 03:46:33 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-03-voter_emoji_broke_matto.mp4"}
 [2026-12-05 03:56:25 UTC] [ERROR] [Publisher] upload_failed: {"uploads": {"youtube": "Failed: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"}}
+[2026-12-05 11:27:07 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-12-05 11:27:07 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/Ggn--2fSt7c", "instagram_1_regular": "https://instagram.com/reel/DgkKzL-xPDV"}, "clips_used": ["2026-12-02-bro_broke_the_game.mp4", "2026-11-29-worst_20k_pull_ever.mp4"], "youtube_publish_at": null}
+[2026-12-05 11:27:07 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-02-bro_broke_the_game.mp4"}
+[2026-12-05 11:27:07 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-11-29-worst_20k_pull_ever.mp4"}
