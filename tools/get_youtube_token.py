@@ -36,15 +36,36 @@ def update_env_file(refresh_token):
     print(f"[+] Successfully saved YOUTUBE_REFRESH_TOKEN to {env_path}", flush=True)
 
 def main():
-    secrets_file = "client_secrets.json"
-    if len(sys.argv) > 1:
-        secrets_file = sys.argv[1]
+    repo_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    default_secrets = os.path.join(repo_root, "client_secrets.json")
+    secrets_file = sys.argv[1] if len(sys.argv) > 1 else (
+        "client_secrets.json" if os.path.exists("client_secrets.json") else default_secrets
+    )
 
-    if not os.path.exists(secrets_file):
-        print(f"[-] Error: {secrets_file} not found.", flush=True)
-        sys.exit(1)
+    if os.path.exists(secrets_file):
+        flow = InstalledAppFlow.from_client_secrets_file(secrets_file, SCOPES)
+    else:
+        try:
+            from dotenv import load_dotenv
+            load_dotenv(os.path.join(repo_root, ".env"))
+        except ImportError:
+            pass
+        cid = os.getenv("YOUTUBE_CLIENT_ID")
+        csec = os.getenv("YOUTUBE_CLIENT_SECRET")
+        if not (cid and csec):
+            print(f"[-] Error: {secrets_file} not found and YOUTUBE_CLIENT_ID/SECRET not in .env.", flush=True)
+            sys.exit(1)
+        client_config = {
+            "installed": {
+                "client_id": cid,
+                "client_secret": csec,
+                "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+                "token_uri": "https://oauth2.googleapis.com/token",
+                "redirect_uris": ["http://localhost"],
+            }
+        }
+        flow = InstalledAppFlow.from_client_config(client_config, SCOPES)
 
-    flow = InstalledAppFlow.from_client_secrets_file(secrets_file, SCOPES)
     print("[*] Starting local OAuth server...", flush=True)
     
     # access_type='offline' and prompt='consent' forces Google to issue a refresh_token
