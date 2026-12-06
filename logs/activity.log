@@ -128,3 +128,7 @@
 [2026-12-05 21:26:32 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
 [2026-12-05 21:26:32 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_2_regular": "https://instagram.com/reel/DglPcJFx5E5"}, "clips_used": ["2026-11-29-fearing_for_my_life.mp4"], "youtube_publish_at": null}
 [2026-12-05 21:26:32 UTC] [INFO] [StorageGovernor] retain_multi_target_video: {"clip": "2026-11-29-fearing_for_my_life.mp4", "remaining_targets": ["youtube"]}
+[2026-12-06 01:59:11 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-12-06 01:59:11 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/1_6rlToUaxQ", "instagram_1_regular": "https://www.instagram.com/reel/Dglun3ItlvP/"}, "clips_used": ["2026-12-03-he_wants_the_payout.mp4", "2026-11-29-that_just_happened.mp4"], "youtube_publish_at": null}
+[2026-12-06 01:59:12 UTC] [INFO] [StorageGovernor] retain_multi_target_video: {"clip": "2026-11-29-that_just_happened.mp4", "remaining_targets": ["youtube"]}
+[2026-12-06 01:59:12 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-03-he_wants_the_payout.mp4"}

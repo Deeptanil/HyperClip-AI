@@ -10,14 +10,12 @@
   "title": "DEANSOCOOL: STREAMER WANTS THAT CHILD SUPPORT PAYOUT \ud83d\udcb8",
   "caption": "Deansocool just discovered a streamer paying $11,000 a month in child support and his reaction was immediate regret. Would you ever risk that kind of bank account damage for a lifestyle? #deansocool #streamerfails #childsupport #funnyclips",
   "hook": "HE WANTS THE PAYOUT \ud83d\udc80",
-  "target_accounts": [
-    "youtube"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_2",
   "post_to_yt": true,
   "post_to_ig": true,
   "posted_to_instagram": true,
-  "posted_to_youtube": false,
+  "posted_to_youtube": true,
   "priority": 5,
   "discarded": false,
   "smart_edited": true,
@@ -40,5 +38,6 @@
   "target": "Instagram (@loopablez) & YouTube",
   "created_at": "2026-12-03T10:16:37.987044+00:00",
   "timestamp": "2026-12-03T10:16:37.987059+00:00",
-  "instagram_url": "https://instagram.com/reel/Dgh7OI9RC2K"
+  "instagram_url": "https://instagram.com/reel/Dgh7OI9RC2K",
+  "youtube_url": "https://youtube.com/shorts/1_6rlToUaxQ"
 }
