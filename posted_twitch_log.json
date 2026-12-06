@@ -1176,5 +1176,20 @@
       "2026-12-06-the_worst_book_ever.mp4",
       "2026-12-06-he_actually_found_it.mp4"
     ]
+  },
+  {
+    "timestamp": "2026-12-06T20:01:20.042642+00:00",
+    "uploads": {
+      "instagram_2_regular": "https://instagram.com/reel/DgnqiW9R3B4"
+    },
+    "upload_clip_map": {
+      "instagram_2_regular": "2026-11-29-fully_geared_to_ttv_snipers.mp4"
+    },
+    "upload_captions": {
+      "instagram_2_regular": "xQc instantly panics and bails out after realizing the entire lobby is fully geared stream snipers hunting him down. Would you have stayed and fought or ran away like a coward? #xqc #robrun #streamsniper #twitchmoments"
+    },
+    "clips_used": [
+      "2026-11-29-fully_geared_to_ttv_snipers.mp4"
+    ]
   }
 ]

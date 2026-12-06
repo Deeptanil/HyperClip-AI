@@ -11,13 +11,12 @@
   "caption": "xQc instantly panics and bails out after realizing the entire lobby is fully geared stream snipers hunting him down. Would you have stayed and fought or ran away like a coward? #xqc #robrun #streamsniper #twitchmoments",
   "hook": "FULLY GEARED TO TTV SNIPERS \ud83d\ude2d",
   "target_accounts": [
-    "ig_2",
     "youtube"
   ],
   "assigned_ig": "ig_2",
   "post_to_yt": true,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 4,
   "discarded": false,
@@ -62,5 +61,6 @@
   ],
   "target": "Instagram (@loopablez) & YouTube",
   "created_at": "2026-11-29T02:04:10.395508+00:00",
-  "timestamp": "2026-11-29T02:04:10.395524+00:00"
+  "timestamp": "2026-11-29T02:04:10.395524+00:00",
+  "instagram_url": "https://instagram.com/reel/DgnqiW9R3B4"
 }
