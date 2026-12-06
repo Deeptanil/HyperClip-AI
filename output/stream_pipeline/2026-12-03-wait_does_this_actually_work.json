@@ -11,13 +11,12 @@
   "caption": "Deansocool accidentally stumbled onto a hilarious financial exploit live on stream and immediately started plotting to test it out. Would you risk it all for a few extra subs? #deansocool #twitchstreamer #streamermoments #funnyclips",
   "hook": "Wait does this actually work?! \ud83e\udd2b",
   "target_accounts": [
-    "ig_2",
     "youtube"
   ],
   "assigned_ig": "ig_2",
   "post_to_yt": true,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 4,
   "discarded": false,
@@ -45,5 +44,6 @@
   "bleep_segments": [],
   "target": "Instagram (@loopablez) & YouTube",
   "created_at": "2026-12-03T10:19:04.815687+00:00",
-  "timestamp": "2026-12-03T10:19:04.815703+00:00"
+  "timestamp": "2026-12-03T10:19:04.815703+00:00",
+  "instagram_url": "https://instagram.com/reel/DgmwWX_RN0U"
 }

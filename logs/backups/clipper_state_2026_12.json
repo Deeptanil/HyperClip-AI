@@ -786,6 +786,64 @@
     "2947999738": {
       "last_scanned_sec": 27476,
       "clipped_peaks": []
+    },
+    "2950148853": {
+      "last_scanned_sec": 8622,
+      "clipped_peaks": []
+    },
+    "2950296697": {
+      "last_scanned_sec": 50046,
+      "clipped_peaks": []
+    },
+    "2949876699": {
+      "last_scanned_sec": 48881,
+      "clipped_peaks": []
+    },
+    "2950537378": {
+      "last_scanned_sec": 23859,
+      "clipped_peaks": [
+        11937
+      ]
+    },
+    "2950142615": {
+      "last_scanned_sec": 17748,
+      "clipped_peaks": [
+        9227
+      ]
+    },
+    "2950421240": {
+      "last_scanned_sec": 12795,
+      "clipped_peaks": [
+        10197,
+        7612,
+        11467,
+        12272,
+        4967,
+        1637,
+        6447,
+        2607,
+        2942,
+        5577
+      ]
+    },
+    "2950363517": {
+      "last_scanned_sec": 16528,
+      "clipped_peaks": [
+        4362,
+        8822
+      ]
+    },
+    "2950535459": {
+      "last_scanned_sec": 24004,
+      "clipped_peaks": [
+        6327
+      ]
+    },
+    "2950170688": {
+      "last_scanned_sec": 30306,
+      "clipped_peaks": [
+        15247
+      ]
     }
   },
   "yt_toggle": false

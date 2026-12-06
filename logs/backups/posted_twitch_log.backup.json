@@ -1142,5 +1142,20 @@
       "2026-11-29-fearing_for_my_life.mp4",
       "2026-12-03-he_really_said_that.mp4"
     ]
+  },
+  {
+    "timestamp": "2026-12-06T11:32:53.024682+00:00",
+    "uploads": {
+      "instagram_2_regular": "https://instagram.com/reel/DgmwWX_RN0U"
+    },
+    "upload_clip_map": {
+      "instagram_2_regular": "2026-12-03-wait_does_this_actually_work.mp4"
+    },
+    "upload_captions": {
+      "instagram_2_regular": "Deansocool accidentally stumbled onto a hilarious financial exploit live on stream and immediately started plotting to test it out. Would you risk it all for a few extra subs? #deansocool #twitchstreamer #streamermoments #funnyclips"
+    },
+    "clips_used": [
+      "2026-12-03-wait_does_this_actually_work.mp4"
+    ]
   }
 ]
