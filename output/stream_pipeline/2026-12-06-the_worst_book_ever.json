@@ -11,14 +11,13 @@
   "caption": "Cinna couldn't believe her eyes when she pulled a 'Reasons to be an Asmongold Viewer' book out of her PO box. Would you actually read this guide or is it just straight trolling? #cinna #asmongold #twitchclips #poopening",
   "hook": "THE WORST BOOK EVER? \ud83d\udcd6",
   "target_accounts": [
-    "ig_1",
-    "youtube"
+    "ig_1"
   ],
   "assigned_ig": "ig_1",
   "post_to_yt": true,
   "post_to_ig": true,
   "posted_to_instagram": false,
-  "posted_to_youtube": false,
+  "posted_to_youtube": true,
   "priority": 5,
   "discarded": false,
   "smart_edited": true,
@@ -45,5 +44,6 @@
   "bleep_segments": [],
   "target": "Instagram (@solvikz) & YouTube",
   "created_at": "2026-12-06T09:50:40.423089+00:00",
-  "timestamp": "2026-12-06T09:50:40.423107+00:00"
+  "timestamp": "2026-12-06T09:50:40.423107+00:00",
+  "youtube_url": "https://youtube.com/shorts/MVBeQysOm5o"
 }

@@ -10,13 +10,11 @@
   "title": "DARKVIPERAU FINALLY FINDS THE COUGAR! \ud83d\udc3e\ud83d\udd25",
   "caption": "After years of GTA trauma, DarkViperAU finally spots a cougar in the wild and instantly loses his mind. Was that actually a cougar or just a bobcat in disguise? #GTA6 #DarkViperAU #Cougar #GamingMoments",
   "hook": "HE ACTUALLY FOUND IT! \ud83e\udd81",
-  "target_accounts": [
-    "ig_1"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_1",
   "post_to_yt": false,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 5,
   "discarded": false,
@@ -49,5 +47,6 @@
   ],
   "target": "Instagram (@solvikz) Only",
   "created_at": "2026-12-06T09:52:47.860798+00:00",
-  "timestamp": "2026-12-06T09:52:47.860817+00:00"
+  "timestamp": "2026-12-06T09:52:47.860817+00:00",
+  "instagram_url": "https://www.instagram.com/reel/DgnevsOAafs/"
 }
