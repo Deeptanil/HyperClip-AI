@@ -1,0 +1,49 @@
+{
+  "streamer": "Lacy",
+  "username": "lacy",
+  "vod_id": "2950170688",
+  "game": "Just Chatting",
+  "peak_sec": 15247,
+  "hype_score": 196.25,
+  "z_score": 4.73,
+  "virality_score": 7.5,
+  "title": "LACY: MARLON THE SCHOOL BUS HERO \ud83d\udc80\ud83d\ude8c",
+  "caption": "Lacy went on an absolute wild ride telling the dramatic, completely fictional story of how Marlon saved a school bus from plunging off a bridge. Would you trust Marlon to save your life? #lacy #justchatting #funny #storytime",
+  "hook": "Bro thinks he's the hero \ud83d\ude2d",
+  "target_accounts": [
+    "ig_1",
+    "youtube"
+  ],
+  "assigned_ig": "ig_1",
+  "post_to_yt": true,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 5,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 4.89,
+      "end": 6.88,
+      "speed": 3.0
+    },
+    {
+      "start": 8.68,
+      "end": 11.14,
+      "speed": 3.0
+    },
+    {
+      "start": 13.88,
+      "end": 22.78,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": false,
+  "bleep_segments": [],
+  "target": "Instagram (@solvikz) & YouTube",
+  "created_at": "2026-12-06T10:07:02.359416+00:00",
+  "timestamp": "2026-12-06T10:07:02.359435+00:00"
+}

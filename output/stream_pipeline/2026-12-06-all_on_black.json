@@ -1,0 +1,38 @@
+{
+  "streamer": "Jynxzi",
+  "username": "jynxzi",
+  "vod_id": "2950537378",
+  "game": "IRL",
+  "peak_sec": 11937,
+  "hype_score": 170.0,
+  "z_score": 3.04,
+  "virality_score": 7.5,
+  "title": "JYNXZI RISKS IT ALL IN VEGAS \ud83c\udfb0\ud83d\udcb8",
+  "caption": "Jynxzi is spiraling in Vegas after a brutal losing streak and is seriously considering a massive 100k gamble to win it all back. Would you risk your entire bankroll on one spin of the wheel? #Jynxzi #VegasGambling #CasinoFail #HighStakes",
+  "hook": "ALL ON BLACK? \ud83d\ude31\ud83d\udd25",
+  "target_accounts": [
+    "ig_1"
+  ],
+  "assigned_ig": "ig_1",
+  "post_to_yt": false,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 3,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 2.8,
+      "end": 9.5,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": false,
+  "bleep_segments": [],
+  "target": "Instagram (@solvikz) Only",
+  "created_at": "2026-12-06T09:48:47.298468+00:00",
+  "timestamp": "2026-12-06T09:48:47.298487+00:00"
+}

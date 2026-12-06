@@ -1,0 +1,49 @@
+{
+  "streamer": "Cinna",
+  "username": "cinna",
+  "vod_id": "2950142615",
+  "game": "Just Chatting",
+  "peak_sec": 9227,
+  "hype_score": 194.75,
+  "z_score": 5.24,
+  "virality_score": 7.5,
+  "title": "CINNA ROASTS ASMONGOLD VIEWERS HARD \ud83d\udc80\ud83d\udd25",
+  "caption": "Cinna couldn't believe her eyes when she pulled a 'Reasons to be an Asmongold Viewer' book out of her PO box. Would you actually read this guide or is it just straight trolling? #cinna #asmongold #twitchclips #poopening",
+  "hook": "THE WORST BOOK EVER? \ud83d\udcd6",
+  "target_accounts": [
+    "ig_1",
+    "youtube"
+  ],
+  "assigned_ig": "ig_1",
+  "post_to_yt": true,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 5,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 6.26,
+      "end": 8.65,
+      "speed": 3.0
+    },
+    {
+      "start": 21.74,
+      "end": 23.6,
+      "speed": 3.0
+    },
+    {
+      "start": 29.05,
+      "end": 31.18,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": false,
+  "bleep_segments": [],
+  "target": "Instagram (@solvikz) & YouTube",
+  "created_at": "2026-12-06T09:50:40.423089+00:00",
+  "timestamp": "2026-12-06T09:50:40.423107+00:00"
+}

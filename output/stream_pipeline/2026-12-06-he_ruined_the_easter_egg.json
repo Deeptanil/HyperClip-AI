@@ -1,0 +1,43 @@
+{
+  "streamer": "DarkViperAU",
+  "username": "darkviperau",
+  "vod_id": "2950421240",
+  "game": "Grand Theft Auto VI",
+  "peak_sec": 2607,
+  "hype_score": 22.5,
+  "z_score": 3.61,
+  "virality_score": 7.5,
+  "title": "DARKVIPERAU: RUINING THE EASTER EGG BY ACCIDENT \ud83d\udc80",
+  "caption": "DarkViperAU accidentally messed up his save file while hunting for rare GTA 6 secrets and completely panicked. Have you ever ruined hours of game progress in seconds? #GTA6 #DarkViperAU #GamingFails #EasterEgg",
+  "hook": "HE RUINED THE EASTER EGG! \ud83d\ude31",
+  "target_accounts": [
+    "ig_1"
+  ],
+  "assigned_ig": "ig_1",
+  "post_to_yt": false,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 4,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 1.5,
+      "end": 8.3,
+      "speed": 3.0
+    },
+    {
+      "start": 12.47,
+      "end": 33.28,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": false,
+  "bleep_segments": [],
+  "target": "Instagram (@solvikz) Only",
+  "created_at": "2026-12-06T10:00:09.565281+00:00",
+  "timestamp": "2026-12-06T10:00:09.565300+00:00"
+}

@@ -1,0 +1,54 @@
+{
+  "streamer": "DarkViperAU",
+  "username": "darkviperau",
+  "vod_id": "2950421240",
+  "game": "Grand Theft Auto VI",
+  "peak_sec": 11467,
+  "hype_score": 29.0,
+  "z_score": 5.04,
+  "virality_score": 7.5,
+  "title": "DARKVIPERAU FINDS THE DREAM BUILDING \ud83d\udc00\ud83d\udc7d",
+  "caption": "DarkViperAU goes unhinged while hunting GTA 6 easter eggs and accidentally discovers way more than he bargained for with a possum. Would you take a picture of it or keep hunting? #DarkViperAU #GTA6 #GamingMoments #EasterEgg",
+  "hook": "THE POSSUM ENCOUNTER \ud83d\udc80",
+  "target_accounts": [
+    "ig_1",
+    "youtube"
+  ],
+  "assigned_ig": "ig_1",
+  "post_to_yt": true,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 5,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 3.47,
+      "end": 4.86,
+      "speed": 3.0
+    },
+    {
+      "start": 7.43,
+      "end": 10.32,
+      "speed": 3.0
+    },
+    {
+      "start": 14.78,
+      "end": 25.88,
+      "speed": 3.0
+    },
+    {
+      "start": 32.04,
+      "end": 33.5,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": false,
+  "bleep_segments": [],
+  "target": "Instagram (@solvikz) & YouTube",
+  "created_at": "2026-12-06T09:54:12.547187+00:00",
+  "timestamp": "2026-12-06T09:54:12.547205+00:00"
+}

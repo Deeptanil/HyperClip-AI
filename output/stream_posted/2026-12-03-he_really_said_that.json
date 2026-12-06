@@ -10,13 +10,11 @@
   "title": "DEANSOCOOL: FAFO IN REAL TIME \ud83d\udc80\ud83d\udd25",
   "caption": "Deansocool just dropped the ultimate truth bomb after seeing someone push their luck way too far. Would you have let it slide or taken the bait? #deansocool #reacts #funny #fafo",
   "hook": "HE REALLY SAID THAT \ud83d\ude33",
-  "target_accounts": [
-    "ig_1"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_1",
   "post_to_yt": false,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 4,
   "discarded": false,
@@ -39,5 +37,6 @@
   ],
   "target": "Instagram (@solvikz) Only",
   "created_at": "2026-12-03T10:20:54.475303+00:00",
-  "timestamp": "2026-12-03T10:20:54.475319+00:00"
+  "timestamp": "2026-12-03T10:20:54.475319+00:00",
+  "instagram_url": "https://www.instagram.com/reel/DgmkGFPBrbO/"
 }
