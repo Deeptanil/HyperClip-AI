@@ -11,14 +11,13 @@
   "caption": "DarkViperAU goes unhinged while hunting GTA 6 easter eggs and accidentally discovers way more than he bargained for with a possum. Would you take a picture of it or keep hunting? #DarkViperAU #GTA6 #GamingMoments #EasterEgg",
   "hook": "THE POSSUM ENCOUNTER \ud83d\udc80",
   "target_accounts": [
-    "ig_1",
-    "youtube"
+    "ig_1"
   ],
   "assigned_ig": "ig_1",
   "post_to_yt": true,
   "post_to_ig": true,
   "posted_to_instagram": false,
-  "posted_to_youtube": false,
+  "posted_to_youtube": true,
   "priority": 5,
   "discarded": false,
   "smart_edited": true,
@@ -50,5 +49,6 @@
   "bleep_segments": [],
   "target": "Instagram (@solvikz) & YouTube",
   "created_at": "2026-12-06T09:54:12.547187+00:00",
-  "timestamp": "2026-12-06T09:54:12.547205+00:00"
+  "timestamp": "2026-12-06T09:54:12.547205+00:00",
+  "youtube_url": "https://youtube.com/shorts/qG5_7ZJs7-c"
 }
