@@ -156,3 +156,7 @@
 [2026-12-07 02:01:30 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
 [2026-12-07 02:01:30 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_2_regular": "https://instagram.com/reel/DgoTtXJRMTM"}, "clips_used": ["2026-11-30-bro_has_no_idea.mp4"], "youtube_publish_at": null}
 [2026-12-07 02:01:31 UTC] [INFO] [StorageGovernor] retain_multi_target_video: {"clip": "2026-11-30-bro_has_no_idea.mp4", "remaining_targets": ["youtube"]}
+[2026-12-07 08:44:17 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-12-07 08:44:17 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/5SDuq3HsjBc", "instagram_1_regular": "https://www.instagram.com/reel/DgpBx4hyUEp/"}, "clips_used": ["2026-12-06-bro_thinks_hes_the_hero.mp4", "2026-12-06-the_possum_encounter.mp4"], "youtube_publish_at": null}
+[2026-12-07 08:44:17 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-06-the_possum_encounter.mp4"}
+[2026-12-07 08:44:17 UTC] [INFO] [StorageGovernor] retain_multi_target_video: {"clip": "2026-12-06-bro_thinks_hes_the_hero.mp4", "remaining_targets": ["ig_1"]}

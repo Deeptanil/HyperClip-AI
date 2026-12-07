@@ -11,14 +11,13 @@
   "caption": "Lacy went on an absolute wild ride telling the dramatic, completely fictional story of how Marlon saved a school bus from plunging off a bridge. Would you trust Marlon to save your life? #lacy #justchatting #funny #storytime",
   "hook": "Bro thinks he's the hero \ud83d\ude2d",
   "target_accounts": [
-    "ig_1",
-    "youtube"
+    "ig_1"
   ],
   "assigned_ig": "ig_1",
   "post_to_yt": true,
   "post_to_ig": true,
   "posted_to_instagram": false,
-  "posted_to_youtube": false,
+  "posted_to_youtube": true,
   "priority": 5,
   "discarded": false,
   "smart_edited": true,
@@ -45,5 +44,6 @@
   "bleep_segments": [],
   "target": "Instagram (@solvikz) & YouTube",
   "created_at": "2026-12-06T10:07:02.359416+00:00",
-  "timestamp": "2026-12-06T10:07:02.359435+00:00"
+  "timestamp": "2026-12-06T10:07:02.359435+00:00",
+  "youtube_url": "https://youtube.com/shorts/5SDuq3HsjBc"
 }
