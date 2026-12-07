@@ -163,3 +163,7 @@
 [2026-12-07 11:21:53 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
 [2026-12-07 11:21:53 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_2_regular": "https://instagram.com/reel/DgpT1n3xZ63"}, "clips_used": ["2026-12-03-he_can_fix_any_twitch_problem.mp4"], "youtube_publish_at": null}
 [2026-12-07 11:21:53 UTC] [INFO] [StorageGovernor] retain_multi_target_video: {"clip": "2026-12-03-he_can_fix_any_twitch_problem.mp4", "remaining_targets": ["youtube"]}
+[2026-12-07 22:09:50 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-12-07 22:09:50 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/YQyhCM41JC0", "instagram_1_regular": "https://www.instagram.com/reel/Dgqd96Lxwfi/"}, "clips_used": ["2026-11-29-he_couldnt_be_saved.mp4", "2026-12-06-he_was_not_supposed_to_be_there.mp4"], "youtube_publish_at": null}
+[2026-12-07 22:09:51 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-11-29-he_couldnt_be_saved.mp4"}
+[2026-12-07 22:09:51 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-06-he_was_not_supposed_to_be_there.mp4"}

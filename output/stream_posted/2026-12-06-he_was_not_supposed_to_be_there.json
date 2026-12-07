@@ -10,13 +10,11 @@
   "title": "DARKVIPERAU: GTA 6 SECRET ENCOUNTER GONE WRONG \ud83d\udc7d",
   "caption": "DarkViperAU was hunting for hidden secrets when a random NPC company suddenly swarmed him out of nowhere. Did Rockstar just hint at something massive, or was this a glitch? Let us know what you think in the comments! #GTA6 #DarkViperAU #GTA6Leaks #GamingMoments",
   "hook": "HE WAS NOT SUPPOSED TO BE THERE \ud83d\ude31",
-  "target_accounts": [
-    "ig_1"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_1",
   "post_to_yt": false,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 5,
   "discarded": false,
@@ -49,5 +47,6 @@
   ],
   "target": "Instagram (@solvikz) Only",
   "created_at": "2026-12-06T09:55:53.742506+00:00",
-  "timestamp": "2026-12-06T09:55:53.742526+00:00"
+  "timestamp": "2026-12-06T09:55:53.742526+00:00",
+  "instagram_url": "https://www.instagram.com/reel/Dgqd96Lxwfi/"
 }

@@ -10,14 +10,12 @@
   "title": "DEANSOCOOL: I TRIED TO SAVE HIM! \ud83d\udc80\ud83c\udf34",
   "caption": "Deansocool totally panicked and desperately tried to save a civilian's life in Vice City, but his efforts ended in absolute tragedy. Have you ever accidentally ruined a rescue attempt in GTA? #GTA6 #Deansocool #ViceCity #GamingMoments",
   "hook": "HE COULDN'T BE SAVED! \ud83d\ude2d",
-  "target_accounts": [
-    "youtube"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_2",
   "post_to_yt": true,
   "post_to_ig": true,
   "posted_to_instagram": true,
-  "posted_to_youtube": false,
+  "posted_to_youtube": true,
   "priority": 4,
   "discarded": false,
   "smart_edited": true,
@@ -40,5 +38,6 @@
   "target": "Instagram (@loopablez) & YouTube",
   "created_at": "2026-11-28T19:11:17.615725+00:00",
   "timestamp": "2026-11-28T19:11:17.615738+00:00",
-  "instagram_url": "https://instagram.com/reel/DglzDL9R46-"
+  "instagram_url": "https://instagram.com/reel/DglzDL9R46-",
+  "youtube_url": "https://youtube.com/shorts/YQyhCM41JC0"
 }
