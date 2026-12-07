@@ -1244,5 +1244,20 @@
       "2026-12-06-bro_thinks_hes_the_hero.mp4",
       "2026-12-06-the_possum_encounter.mp4"
     ]
+  },
+  {
+    "timestamp": "2026-12-07T11:21:28.593305+00:00",
+    "uploads": {
+      "instagram_2_regular": "https://instagram.com/reel/DgpT1n3xZ63"
+    },
+    "upload_clip_map": {
+      "instagram_2_regular": "2026-12-03-he_can_fix_any_twitch_problem.mp4"
+    },
+    "upload_captions": {
+      "instagram_2_regular": "Deansocool claims he has a degree in literally everything and dares chat to bring him their worst streaming problems. Drop your biggest platform issues in the comments and let's see if he actually has a fix. #Deansocool #TwitchStreamer #JustChatting #StreamerMoments"
+    },
+    "clips_used": [
+      "2026-12-03-he_can_fix_any_twitch_problem.mp4"
+    ]
   }
 ]
