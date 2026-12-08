@@ -1346,5 +1346,20 @@
       "2026-12-03-wait_does_this_actually_work.mp4",
       "2026-12-06-how_did_he_find_this.mp4"
     ]
+  },
+  {
+    "timestamp": "2026-12-08T23:17:28.480548+00:00",
+    "uploads": {
+      "instagram_2_regular": "https://instagram.com/reel/DgtKkocxtom"
+    },
+    "upload_clip_map": {
+      "instagram_2_regular": "2026-11-21-what_did_i_even_hit.mp4"
+    },
+    "upload_captions": {
+      "instagram_2_regular": "Deansocool was just cruising through Vice City when he violently crashed into what appears to be an entirely invisible vehicle out of nowhere. Have you run into any wild GTA VI launch bugs yet? #gtavi #deansocool #gamingmoments #fail"
+    },
+    "clips_used": [
+      "2026-11-21-what_did_i_even_hit.mp4"
+    ]
   }
 ]

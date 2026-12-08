@@ -1,0 +1,43 @@
+{
+  "streamer": "Jynxzi",
+  "username": "jynxzi",
+  "vod_id": "2953110888",
+  "game": "Rainbow Six Siege",
+  "peak_sec": 9067,
+  "hype_score": 190.5,
+  "z_score": 3.29,
+  "virality_score": 7.5,
+  "title": "CHESS MASTER JYNXZI CLAIMS VALHALLA \u265f\ufe0f\ud83d\ude02",
+  "caption": "Jynxzi completely loses his mind mid-match and compares a crazy Siege round-winning checkmate to a grandmaster chess move. Would you have clutched this insane play or panicked? #jynxzi #r6siege #gamingmoments #funny",
+  "hook": "SEE YOU IN VALHALLA BRO \u2694\ufe0f",
+  "target_accounts": [
+    "ig_1"
+  ],
+  "assigned_ig": "ig_1",
+  "post_to_yt": false,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 4,
+  "discarded": false,
+  "smart_edited": false,
+  "fast_forward_segments": [],
+  "nsfw_censored": true,
+  "nsfw_segments": [
+    {
+      "start_sec": 13.4,
+      "end_sec": 34.6,
+      "reason": "streamer exposing buttocks to the camera"
+    }
+  ],
+  "profanity_bleeped": true,
+  "bleep_segments": [
+    [
+      32.5,
+      33.04
+    ]
+  ],
+  "target": "Instagram (@solvikz) Only",
+  "created_at": "2026-12-08T23:29:36.639715+00:00",
+  "timestamp": "2026-12-08T23:29:36.639736+00:00"
+}

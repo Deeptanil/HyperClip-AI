@@ -1,0 +1,58 @@
+{
+  "streamer": "Jynxzi",
+  "username": "jynxzi",
+  "vod_id": "2953110888",
+  "game": "Rainbow Six Siege",
+  "peak_sec": 13527,
+  "hype_score": 179.75,
+  "z_score": 3.04,
+  "virality_score": 7.5,
+  "title": "JYNXZI: MEETING THE ANGRIEST R6 PLAYER EVER \ud83d\ude21\ud83d\udc80",
+  "caption": "Jynxzi runs into the most unhinged, screaming teammate in Siege history and completely loses his mind. Have you ever dealt with a lobby this toxic? #jynxzi #r6 #rainbowsixsiege #gaming",
+  "hook": "HE MIGHT ACTUALLY KILL ME \ud83d\ude2d",
+  "target_accounts": [
+    "ig_2",
+    "youtube"
+  ],
+  "assigned_ig": "ig_2",
+  "post_to_yt": true,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 3,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 7.84,
+      "end": 13.12,
+      "speed": 3.0
+    },
+    {
+      "start": 18.26,
+      "end": 19.64,
+      "speed": 3.0
+    },
+    {
+      "start": 21.74,
+      "end": 24.37,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": true,
+  "bleep_segments": [
+    [
+      19.62,
+      20.14
+    ],
+    [
+      20.6,
+      21.0
+    ]
+  ],
+  "target": "Instagram (@loopablez) & YouTube",
+  "created_at": "2026-12-08T23:31:47.487446+00:00",
+  "timestamp": "2026-12-08T23:31:47.487466+00:00"
+}

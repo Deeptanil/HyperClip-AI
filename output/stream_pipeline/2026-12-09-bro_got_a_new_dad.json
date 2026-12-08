@@ -1,0 +1,45 @@
+{
+  "streamer": "stableronaldo",
+  "username": "stableronaldo",
+  "vod_id": "2953114413",
+  "game": "Just Chatting",
+  "peak_sec": 14092,
+  "hype_score": 225.0,
+  "z_score": 3.12,
+  "virality_score": 7.5,
+  "title": "STABLERONALDO: NEW BOYFRIEND AND DAD REVEAL?! \ud83d\udc80\ud83d\ude97",
+  "caption": "StableRonaldo went IRL car shopping and ended up getting way more than he bargained for with a fan in chat. Would you let chat hook you up with a new family? #stableronaldo #irlstream #funny #carguy",
+  "hook": "BRO GOT A NEW DAD?! \ud83d\ude2d",
+  "target_accounts": [
+    "ig_1"
+  ],
+  "assigned_ig": "ig_1",
+  "post_to_yt": false,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 3,
+  "discarded": false,
+  "smart_edited": false,
+  "fast_forward_segments": [],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": true,
+  "bleep_segments": [
+    [
+      5.53,
+      5.65
+    ],
+    [
+      20.19,
+      20.55
+    ],
+    [
+      27.85,
+      28.17
+    ]
+  ],
+  "target": "Instagram (@solvikz) Only",
+  "created_at": "2026-12-08T23:39:14.205283+00:00",
+  "timestamp": "2026-12-08T23:39:14.205305+00:00"
+}

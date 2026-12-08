@@ -1,0 +1,65 @@
+{
+  "streamer": "Jynxzi",
+  "username": "jynxzi",
+  "vod_id": "2953110888",
+  "game": "Rainbow Six Siege",
+  "peak_sec": 4952,
+  "hype_score": 230.0,
+  "z_score": 4.2,
+  "virality_score": 7.5,
+  "title": "JYNXZI: PLAYING LIKE A COPPER IN 600 ELO \ud83d\udc80",
+  "caption": "Jynxzi completely loses his mind trying to process how much material he was down in a disastrous 600 Elo lobby. Can you even make a comeback from this absolute disaster? #jynxzi #r6siege #gaming #funny",
+  "hook": "DOWN 600 ELO MATERIAL \ud83d\ude2d",
+  "target_accounts": [
+    "ig_2",
+    "youtube"
+  ],
+  "assigned_ig": "ig_2",
+  "post_to_yt": true,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 4,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 1.2,
+      "end": 10.16,
+      "speed": 3.0
+    },
+    {
+      "start": 24.21,
+      "end": 26.01,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": true,
+  "nsfw_segments": [
+    {
+      "start_sec": 3.4,
+      "end_sec": 6.6,
+      "reason": "streamer background shows exposed buttocks and explicit clothing/nudity"
+    },
+    {
+      "start_sec": 9.4,
+      "end_sec": 17.6,
+      "reason": "streamer background shows exposed buttocks and partial nudity"
+    },
+    {
+      "start_sec": 19.4,
+      "end_sec": 24.6,
+      "reason": "streamer background shows exposed buttocks and partial nudity"
+    }
+  ],
+  "profanity_bleeped": true,
+  "bleep_segments": [
+    [
+      19.97,
+      20.47
+    ]
+  ],
+  "target": "Instagram (@loopablez) & YouTube",
+  "created_at": "2026-12-08T23:25:16.272417+00:00",
+  "timestamp": "2026-12-08T23:25:16.272439+00:00"
+}
