@@ -1293,5 +1293,24 @@
     "clips_used": [
       "2026-12-06-hes_still_here.mp4"
     ]
+  },
+  {
+    "timestamp": "2026-12-08T07:40:03.986569+00:00",
+    "uploads": {
+      "youtube": "https://youtube.com/shorts/gSSJalYxsmI",
+      "instagram_1_regular": "https://www.instagram.com/reel/DgrfTQktNoH/"
+    },
+    "upload_clip_map": {
+      "youtube": "2026-11-29-that_just_happened.mp4",
+      "instagram_1_regular": "2026-12-06-bro_thinks_hes_the_hero.mp4"
+    },
+    "upload_captions": {
+      "youtube": "Deansocool completely lost his mind after pulling off an insane play right at the end of the game. Can you believe that actually worked? Drop your reaction in the comments! #sports #gaming #clutch #collegefootball",
+      "instagram_1_regular": "Lacy went on an absolute wild ride telling the dramatic, completely fictional story of how Marlon saved a school bus from plunging off a bridge. Would you trust Marlon to save your life? #lacy #justchatting #funny #storytime"
+    },
+    "clips_used": [
+      "2026-11-29-that_just_happened.mp4",
+      "2026-12-06-bro_thinks_hes_the_hero.mp4"
+    ]
   }
 ]

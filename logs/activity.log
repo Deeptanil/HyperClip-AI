@@ -170,3 +170,7 @@
 [2026-12-08 00:43:13 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
 [2026-12-08 00:43:13 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_2_regular": "https://instagram.com/reel/DgqvihhRYT-"}, "clips_used": ["2026-12-06-hes_still_here.mp4"], "youtube_publish_at": null}
 [2026-12-08 00:43:14 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-06-hes_still_here.mp4"}
+[2026-12-08 07:40:43 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-12-08 07:40:43 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/gSSJalYxsmI", "instagram_1_regular": "https://www.instagram.com/reel/DgrfTQktNoH/"}, "clips_used": ["2026-11-29-that_just_happened.mp4", "2026-12-06-bro_thinks_hes_the_hero.mp4"], "youtube_publish_at": null}
+[2026-12-08 07:40:43 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-06-bro_thinks_hes_the_hero.mp4"}
+[2026-12-08 07:40:43 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-11-29-that_just_happened.mp4"}
