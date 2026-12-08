@@ -10,13 +10,11 @@
   "title": "JASONTHEWEEN: JASON HAS A TOTAL MELTDOWN \ud83d\udc80\ud83d\ude2d",
   "caption": "Jason completely lost it when a sudden reminder brought back memories of a legendary stream moment. Would you have reacted the same way if you were in his shoes? #jasontheween #funnyclips #streamermoments #viral",
   "hook": "HE\u2019S STILL HERE?! \ud83d\ude31\ud83d\udd25",
-  "target_accounts": [
-    "ig_2"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_2",
   "post_to_yt": false,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 4,
   "discarded": false,
@@ -28,5 +26,6 @@
   "bleep_segments": [],
   "target": "Instagram (@loopablez) Only",
   "created_at": "2026-12-06T10:04:41.530572+00:00",
-  "timestamp": "2026-12-06T10:04:41.530617+00:00"
+  "timestamp": "2026-12-06T10:04:41.530617+00:00",
+  "instagram_url": "https://instagram.com/reel/DgqvihhRYT-"
 }
