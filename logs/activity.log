@@ -177,3 +177,7 @@
 [2026-12-08 11:44:47 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
 [2026-12-08 11:44:47 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_2_regular": "https://instagram.com/reel/Dgr7NPAx2HU"}, "clips_used": ["2026-11-30-bro_thought_he_was_iron_man.mp4"], "youtube_publish_at": null}
 [2026-12-08 11:44:47 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-11-30-bro_thought_he_was_iron_man.mp4"}
+[2026-12-08 20:10:56 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-12-08 20:10:56 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/4cKpFq0kpQA", "instagram_1_regular": "https://www.instagram.com/reel/Dgs1KFfBDc-/"}, "clips_used": ["2026-12-03-wait_does_this_actually_work.mp4", "2026-12-06-how_did_he_find_this.mp4"], "youtube_publish_at": null}
+[2026-12-08 20:10:57 UTC] [INFO] [StorageGovernor] retain_multi_target_video: {"clip": "2026-12-06-how_did_he_find_this.mp4", "remaining_targets": ["youtube"]}
+[2026-12-08 20:10:57 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-03-wait_does_this_actually_work.mp4"}
