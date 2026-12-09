@@ -11,13 +11,12 @@
   "caption": "Jynxzi is spiraling out of control while attempting the impossible challenge of speedrunning from Champion down to Copper. Watching him absolutely lose his mind over terrible ladder positioning is pure comedy. Would you survive this toxic lobby? #jynxzi #r6siege #gaming #rage",
   "hook": "FROM CHAMP TO COPPER \ud83d\udcc9",
   "target_accounts": [
-    "ig_2",
     "youtube"
   ],
   "assigned_ig": "ig_2",
   "post_to_yt": true,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 4,
   "discarded": false,
@@ -50,5 +49,6 @@
   "bleep_segments": [],
   "target": "Instagram (@loopablez) & YouTube",
   "created_at": "2026-12-08T23:27:35.170974+00:00",
-  "timestamp": "2026-12-08T23:27:35.170996+00:00"
+  "timestamp": "2026-12-08T23:27:35.170996+00:00",
+  "instagram_url": "https://instagram.com/reel/DgvuyGRRY5Y"
 }

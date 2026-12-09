@@ -195,3 +195,7 @@
 [2026-12-09 18:10:05 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/Vv6pvscknOk", "instagram_1_regular": "https://www.instagram.com/reel/DgvMHnYzTZx/"}, "clips_used": ["2026-11-29-fully_geared_to_ttv_snipers.mp4", "2026-12-02-accused_of_cheating_live.mp4"], "youtube_publish_at": null}
 [2026-12-09 18:10:05 UTC] [INFO] [StorageGovernor] retain_multi_target_video: {"clip": "2026-12-02-accused_of_cheating_live.mp4", "remaining_targets": ["youtube"]}
 [2026-12-09 18:10:05 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-11-29-fully_geared_to_ttv_snipers.mp4"}
+[2026-12-09 23:12:48 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-12-09 23:12:48 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/WyzyGDK4el8", "instagram_2_regular": "https://instagram.com/reel/DgvuyGRRY5Y"}, "clips_used": ["2026-12-06-how_did_he_find_this.mp4", "2026-12-09-from_champ_to_copper.mp4"], "youtube_publish_at": null}
+[2026-12-09 23:12:48 UTC] [INFO] [StorageGovernor] retain_multi_target_video: {"clip": "2026-12-09-from_champ_to_copper.mp4", "remaining_targets": ["youtube"]}
+[2026-12-09 23:12:48 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-06-how_did_he_find_this.mp4"}
