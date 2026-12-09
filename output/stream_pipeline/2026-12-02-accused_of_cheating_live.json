@@ -11,13 +11,12 @@
   "caption": "Jynxzi completely loses it after getting accused of walling just because of a burner name in the new Siege ranked mode. Would you have hit report or let it slide? #jynxzi #r6siege #rainbowsixsiege #gaming",
   "hook": "ACCUSED OF CHEATING LIVE \ud83d\udea8",
   "target_accounts": [
-    "ig_1",
     "youtube"
   ],
   "assigned_ig": "ig_1",
   "post_to_yt": true,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 4,
   "discarded": false,
@@ -35,5 +34,6 @@
   "bleep_segments": [],
   "target": "Instagram (@solvikz) & YouTube",
   "created_at": "2026-12-02T08:23:14.161597+00:00",
-  "timestamp": "2026-12-02T08:23:14.161612+00:00"
+  "timestamp": "2026-12-02T08:23:14.161612+00:00",
+  "instagram_url": "https://www.instagram.com/reel/DgvMHnYzTZx/"
 }

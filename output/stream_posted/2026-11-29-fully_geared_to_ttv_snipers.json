@@ -10,14 +10,12 @@
   "title": "XQC: WHATSAPP SNIPERS RUIN EVERYTHING YET AGAIN \ud83d\udc80",
   "caption": "xQc instantly panics and bails out after realizing the entire lobby is fully geared stream snipers hunting him down. Would you have stayed and fought or ran away like a coward? #xqc #robrun #streamsniper #twitchmoments",
   "hook": "FULLY GEARED TO TTV SNIPERS \ud83d\ude2d",
-  "target_accounts": [
-    "youtube"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_2",
   "post_to_yt": true,
   "post_to_ig": true,
   "posted_to_instagram": true,
-  "posted_to_youtube": false,
+  "posted_to_youtube": true,
   "priority": 4,
   "discarded": false,
   "smart_edited": true,
@@ -62,5 +60,6 @@
   "target": "Instagram (@loopablez) & YouTube",
   "created_at": "2026-11-29T02:04:10.395508+00:00",
   "timestamp": "2026-11-29T02:04:10.395524+00:00",
-  "instagram_url": "https://instagram.com/reel/DgnqiW9R3B4"
+  "instagram_url": "https://instagram.com/reel/DgnqiW9R3B4",
+  "youtube_url": "https://youtube.com/shorts/Vv6pvscknOk"
 }
