@@ -854,8 +854,17 @@
       "clipped_peaks": []
     },
     "2953110888": {
-      "last_scanned_sec": 3606,
-      "clipped_peaks": []
+      "last_scanned_sec": 14820,
+      "clipped_peaks": [
+        4952,
+        14647,
+        10122,
+        9067,
+        11037,
+        10617,
+        13527,
+        11482
+      ]
     },
     "2952297832": {
       "last_scanned_sec": 23459,
@@ -866,17 +875,50 @@
       "clipped_peaks": []
     },
     "2953114413": {
-      "last_scanned_sec": 3354,
-      "clipped_peaks": []
+      "last_scanned_sec": 14568,
+      "clipped_peaks": [
+        14092,
+        12542,
+        10107
+      ]
     },
     "2952629697": {
       "last_scanned_sec": 3177,
       "clipped_peaks": []
     },
     "2952883305": {
-      "last_scanned_sec": 21852,
+      "last_scanned_sec": 24376,
       "clipped_peaks": []
+    },
+    "2952485563": {
+      "last_scanned_sec": 2859,
+      "clipped_peaks": []
+    },
+    "2953199074": {
+      "last_scanned_sec": 8400,
+      "clipped_peaks": []
+    },
+    "2953249371": {
+      "last_scanned_sec": 4476,
+      "clipped_peaks": [
+        3252,
+        3762
+      ]
+    },
+    "2953246995": {
+      "last_scanned_sec": 4638,
+      "clipped_peaks": [
+        3447,
+        4147
+      ]
+    },
+    "2953195818": {
+      "last_scanned_sec": 8652,
+      "clipped_peaks": [
+        9217,
+        7207
+      ]
     }
   },
-  "yt_toggle": false
+  "yt_toggle": true
 }

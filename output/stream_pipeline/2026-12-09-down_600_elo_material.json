@@ -11,14 +11,13 @@
   "caption": "Jynxzi completely loses his mind trying to process how much material he was down in a disastrous 600 Elo lobby. Can you even make a comeback from this absolute disaster? #jynxzi #r6siege #gaming #funny",
   "hook": "DOWN 600 ELO MATERIAL \ud83d\ude2d",
   "target_accounts": [
-    "ig_2",
-    "youtube"
+    "ig_2"
   ],
   "assigned_ig": "ig_2",
   "post_to_yt": true,
   "post_to_ig": true,
   "posted_to_instagram": false,
-  "posted_to_youtube": false,
+  "posted_to_youtube": true,
   "priority": 4,
   "discarded": false,
   "smart_edited": true,
@@ -61,5 +60,6 @@
   ],
   "target": "Instagram (@loopablez) & YouTube",
   "created_at": "2026-12-08T23:25:16.272417+00:00",
-  "timestamp": "2026-12-08T23:25:16.272439+00:00"
+  "timestamp": "2026-12-08T23:25:16.272439+00:00",
+  "youtube_url": "https://youtube.com/shorts/qrN5vnSnnAQ"
 }
