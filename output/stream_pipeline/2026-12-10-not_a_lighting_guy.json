@@ -1,0 +1,53 @@
+{
+  "streamer": "DarkViperAU",
+  "username": "darkviperau",
+  "vod_id": "2954164779",
+  "game": "Grand Theft Auto VI",
+  "peak_sec": 5172,
+  "hype_score": 29.5,
+  "z_score": 7.36,
+  "virality_score": 7.5,
+  "title": "DARKVIPERAU LOSES HIS MIND OVER LIGHTING \ud83d\udca1\ud83d\udca2",
+  "caption": "DarkViperAU completely breaks down trying to rate GTA 6 cosplay outfits while struggling with basic game engine lighting. Why do streamers always torture themselves with chat challenges? Drop a comment if you'd survive this meltdown! #DarkViperAU #GTA6 #StreamerMoments #GamingHumor",
+  "hook": "NOT A LIGHTING GUY \ud83d\ude2d",
+  "target_accounts": [
+    "ig_1"
+  ],
+  "assigned_ig": "ig_1",
+  "post_to_yt": false,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 5,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 6.32,
+      "end": 7.94,
+      "speed": 3.0
+    },
+    {
+      "start": 9.22,
+      "end": 10.86,
+      "speed": 3.0
+    },
+    {
+      "start": 12.7,
+      "end": 21.1,
+      "speed": 3.0
+    },
+    {
+      "start": 24.04,
+      "end": 31.48,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": false,
+  "bleep_segments": [],
+  "target": "Instagram (@solvikz) Only",
+  "created_at": "2026-12-10T12:10:23.941580+00:00",
+  "timestamp": "2026-12-10T12:10:23.941599+00:00"
+}

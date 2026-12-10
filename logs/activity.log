@@ -203,3 +203,6 @@
 [2026-12-10 07:35:57 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/pHj9iWuEM2M", "instagram_1_regular": "https://www.instagram.com/reel/DgwoV_NOFI8/"}, "clips_used": ["2026-11-30-were_actually_winning_this.mp4", "2026-12-06-he_ruined_the_easter_egg.mp4"], "youtube_publish_at": null}
 [2026-12-10 07:35:58 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-06-he_ruined_the_easter_egg.mp4"}
 [2026-12-10 07:35:58 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-11-30-were_actually_winning_this.mp4"}
+[2026-12-10 11:31:28 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-12-10 11:31:28 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_2_regular": "https://instagram.com/reel/DgxDRgNRmQ0"}, "clips_used": ["2026-11-21-he_blamed_everyone_else.mp4"], "youtube_publish_at": null}
+[2026-12-10 11:31:29 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-11-21-he_blamed_everyone_else.mp4"}

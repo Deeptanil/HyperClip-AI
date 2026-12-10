@@ -1,0 +1,43 @@
+{
+  "streamer": "Jynxzi",
+  "username": "jynxzi",
+  "vod_id": "2954130203",
+  "game": "Rainbow Six Siege",
+  "peak_sec": 6062,
+  "hype_score": 225.75,
+  "z_score": 4.07,
+  "virality_score": 7.5,
+  "title": "JYNXZI: I'M NOT GIVING UP YET \ud83d\udd25\ud83c\udfae",
+  "caption": "Jynxzi was completely losing his mind trying to clutch up the round during his insane Diamond rank grind. Would you have kept your cool in this chaotic situation? #jynxzi #r6 #rainbowsixsiege #gaming",
+  "hook": "HE WENT WHERE?! \ud83e\udd2f",
+  "target_accounts": [
+    "ig_1"
+  ],
+  "assigned_ig": "ig_1",
+  "post_to_yt": false,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 4,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 4.94,
+      "end": 6.5,
+      "speed": 3.0
+    },
+    {
+      "start": 15.8,
+      "end": 19.22,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": false,
+  "bleep_segments": [],
+  "target": "Instagram (@solvikz) Only",
+  "created_at": "2026-12-10T12:00:38.228097+00:00",
+  "timestamp": "2026-12-10T12:00:38.228117+00:00"
+}

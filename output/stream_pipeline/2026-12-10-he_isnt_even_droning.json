@@ -1,0 +1,58 @@
+{
+  "streamer": "Jynxzi",
+  "username": "jynxzi",
+  "vod_id": "2954130203",
+  "game": "Rainbow Six Siege",
+  "peak_sec": 9392,
+  "hype_score": 189.0,
+  "z_score": 3.17,
+  "virality_score": 7.5,
+  "title": "JYNXZI: EXPOSING OBVIOUS WALLBANGERS IN R6 \ud83d\udc80\ud83c\udfae",
+  "caption": "Jynxzi completely loses his mind over another suspicious player ruining the Diamond rank grind with zero game sense. Do you think this guy was actually cheating or just lucky? #jynxzi #rainbowsixsiege #r6clips #gamingmoments",
+  "hook": "HE ISN'T EVEN DRONING \ud83e\udd2f",
+  "target_accounts": [
+    "ig_1"
+  ],
+  "assigned_ig": "ig_1",
+  "post_to_yt": false,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 3,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 5.25,
+      "end": 7.0,
+      "speed": 3.0
+    },
+    {
+      "start": 16.12,
+      "end": 20.18,
+      "speed": 3.0
+    },
+    {
+      "start": 24.74,
+      "end": 26.54,
+      "speed": 3.0
+    },
+    {
+      "start": 30.8,
+      "end": 33.42,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": true,
+  "bleep_segments": [
+    [
+      8.82,
+      9.16
+    ]
+  ],
+  "target": "Instagram (@solvikz) Only",
+  "created_at": "2026-12-10T12:04:44.003080+00:00",
+  "timestamp": "2026-12-10T12:04:44.003098+00:00"
+}

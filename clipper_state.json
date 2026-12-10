@@ -918,6 +918,56 @@
         9217,
         7207
       ]
+    },
+    "2954217358": {
+      "last_scanned_sec": 44772,
+      "clipped_peaks": [
+        44342
+      ]
+    },
+    "2954414925": {
+      "last_scanned_sec": 14013,
+      "clipped_peaks": []
+    },
+    "2954257006": {
+      "last_scanned_sec": 33331,
+      "clipped_peaks": [
+        24417,
+        18057,
+        8912,
+        4577
+      ]
+    },
+    "2954163191": {
+      "last_scanned_sec": 16736,
+      "clipped_peaks": [
+        3742,
+        14112,
+        4557
+      ]
+    },
+    "2954130203": {
+      "last_scanned_sec": 20742,
+      "clipped_peaks": [
+        6062,
+        5432,
+        542,
+        2857,
+        7552,
+        9392,
+        2022,
+        15742,
+        2507,
+        3537
+      ]
+    },
+    "2954164779": {
+      "last_scanned_sec": 22210,
+      "clipped_peaks": [
+        6562,
+        2022,
+        5172
+      ]
     }
   },
   "yt_toggle": true
