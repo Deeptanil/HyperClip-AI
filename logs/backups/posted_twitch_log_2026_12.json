@@ -1433,5 +1433,24 @@
       "2026-12-06-how_did_he_find_this.mp4",
       "2026-12-09-from_champ_to_copper.mp4"
     ]
+  },
+  {
+    "timestamp": "2026-12-10T07:35:18.877080+00:00",
+    "uploads": {
+      "youtube": "https://youtube.com/shorts/pHj9iWuEM2M",
+      "instagram_1_regular": "https://www.instagram.com/reel/DgwoV_NOFI8/"
+    },
+    "upload_clip_map": {
+      "youtube": "2026-11-30-were_actually_winning_this.mp4",
+      "instagram_1_regular": "2026-12-06-he_ruined_the_easter_egg.mp4"
+    },
+    "upload_captions": {
+      "youtube": "Jason went absolutely mental during the biggest Valorant creator tournament after pulling off an insane clutch. Who knew he actually had pro-level shooter skills? Drop a W in the chat if you believed in him! #jasontheween #valorant #gaming #clutch",
+      "instagram_1_regular": "DarkViperAU accidentally messed up his save file while hunting for rare GTA 6 secrets and completely panicked. Have you ever ruined hours of game progress in seconds? #GTA6 #DarkViperAU #GamingFails #EasterEgg"
+    },
+    "clips_used": [
+      "2026-11-30-were_actually_winning_this.mp4",
+      "2026-12-06-he_ruined_the_easter_egg.mp4"
+    ]
   }
 ]

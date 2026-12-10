@@ -10,13 +10,11 @@
   "title": "DARKVIPERAU: RUINING THE EASTER EGG BY ACCIDENT \ud83d\udc80",
   "caption": "DarkViperAU accidentally messed up his save file while hunting for rare GTA 6 secrets and completely panicked. Have you ever ruined hours of game progress in seconds? #GTA6 #DarkViperAU #GamingFails #EasterEgg",
   "hook": "HE RUINED THE EASTER EGG! \ud83d\ude31",
-  "target_accounts": [
-    "ig_1"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_1",
   "post_to_yt": false,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 4,
   "discarded": false,
@@ -39,5 +37,6 @@
   "bleep_segments": [],
   "target": "Instagram (@solvikz) Only",
   "created_at": "2026-12-06T10:00:09.565281+00:00",
-  "timestamp": "2026-12-06T10:00:09.565300+00:00"
+  "timestamp": "2026-12-06T10:00:09.565300+00:00",
+  "instagram_url": "https://www.instagram.com/reel/DgwoV_NOFI8/"
 }
