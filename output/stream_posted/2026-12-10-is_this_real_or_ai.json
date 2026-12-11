@@ -10,13 +10,11 @@
   "title": "DARKVIPERAU: GTA 6 COSPLAY GOT US BAMBOOZLED \ud83d\udc80",
   "caption": "DarkViperAU completely loses his mind after realizing a hyper-realistic GTA 6 Jason cosplay is actually just AI generated. Would you have fallen for this trick? #gta6 #darkviperau #cosplayfail #gaming",
   "hook": "IS THIS REAL OR AI?! \ud83e\udd2f",
-  "target_accounts": [
-    "ig_2"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_2",
   "post_to_yt": true,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": true,
   "priority": 5,
   "discarded": false,
@@ -55,5 +53,6 @@
   "target": "Instagram (@loopablez) & YouTube",
   "created_at": "2026-12-10T12:08:50.506940+00:00",
   "timestamp": "2026-12-10T12:08:50.506958+00:00",
-  "youtube_url": "https://youtube.com/shorts/WUkY6tWzRaY"
+  "youtube_url": "https://youtube.com/shorts/WUkY6tWzRaY",
+  "instagram_url": "https://instagram.com/reel/Dgy5J5uxkvI"
 }
