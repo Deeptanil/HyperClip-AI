@@ -10,13 +10,11 @@
   "title": "JYNXZI: I'M NOT GIVING UP YET \ud83d\udd25\ud83c\udfae",
   "caption": "Jynxzi was completely losing his mind trying to clutch up the round during his insane Diamond rank grind. Would you have kept your cool in this chaotic situation? #jynxzi #r6 #rainbowsixsiege #gaming",
   "hook": "HE WENT WHERE?! \ud83e\udd2f",
-  "target_accounts": [
-    "ig_1"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_1",
   "post_to_yt": false,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 4,
   "discarded": false,
@@ -39,5 +37,6 @@
   "bleep_segments": [],
   "target": "Instagram (@solvikz) Only",
   "created_at": "2026-12-10T12:00:38.228097+00:00",
-  "timestamp": "2026-12-10T12:00:38.228117+00:00"
+  "timestamp": "2026-12-10T12:00:38.228117+00:00",
+  "instagram_url": "https://www.instagram.com/reel/Dg0Fa1KzQrC/"
 }

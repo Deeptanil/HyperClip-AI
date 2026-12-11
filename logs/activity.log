@@ -213,3 +213,7 @@
 [2026-12-11 04:41:08 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
 [2026-12-11 04:41:08 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_2_regular": "https://instagram.com/reel/Dgy5J5uxkvI"}, "clips_used": ["2026-12-10-is_this_real_or_ai.mp4"], "youtube_publish_at": null}
 [2026-12-11 04:41:08 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-10-is_this_real_or_ai.mp4"}
+[2026-12-11 15:47:44 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-12-11 15:47:44 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/UHvS9JEbYVE", "instagram_1_regular": "https://www.instagram.com/reel/Dg0Fa1KzQrC/"}, "clips_used": ["2026-11-30-bro_has_no_idea.mp4", "2026-12-10-he_went_where.mp4"], "youtube_publish_at": null}
+[2026-12-11 15:47:46 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-10-he_went_where.mp4"}
+[2026-12-11 15:47:46 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-11-30-bro_has_no_idea.mp4"}
