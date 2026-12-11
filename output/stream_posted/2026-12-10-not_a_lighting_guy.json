@@ -10,13 +10,11 @@
   "title": "DARKVIPERAU LOSES HIS MIND OVER LIGHTING \ud83d\udca1\ud83d\udca2",
   "caption": "DarkViperAU completely breaks down trying to rate GTA 6 cosplay outfits while struggling with basic game engine lighting. Why do streamers always torture themselves with chat challenges? Drop a comment if you'd survive this meltdown! #DarkViperAU #GTA6 #StreamerMoments #GamingHumor",
   "hook": "NOT A LIGHTING GUY \ud83d\ude2d",
-  "target_accounts": [
-    "ig_1"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_1",
   "post_to_yt": false,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 5,
   "discarded": false,
@@ -49,5 +47,6 @@
   "bleep_segments": [],
   "target": "Instagram (@solvikz) Only",
   "created_at": "2026-12-10T12:10:23.941580+00:00",
-  "timestamp": "2026-12-10T12:10:23.941599+00:00"
+  "timestamp": "2026-12-10T12:10:23.941599+00:00",
+  "instagram_url": "https://www.instagram.com/reel/DgydoM3P6zr/"
 }
