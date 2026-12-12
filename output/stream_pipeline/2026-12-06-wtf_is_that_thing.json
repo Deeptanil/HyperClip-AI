@@ -11,13 +11,12 @@
   "caption": "DarkViperAU stumbled upon one of the most cursed and unexpected Easter eggs in GTA 6 and immediately regretted looking at it. Would you pull out the shotgun or run away from this abomination? #GTA6 #DarkViperAU #EasterEgg #GamingMoments",
   "hook": "WTF IS THAT THING \ud83d\udc80",
   "target_accounts": [
-    "ig_1",
     "youtube"
   ],
   "assigned_ig": "ig_1",
   "post_to_yt": true,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 4,
   "discarded": false,
@@ -59,5 +58,6 @@
   ],
   "target": "Instagram (@solvikz) & YouTube",
   "created_at": "2026-12-06T10:02:02.375040+00:00",
-  "timestamp": "2026-12-06T10:02:02.375060+00:00"
+  "timestamp": "2026-12-06T10:02:02.375060+00:00",
+  "instagram_url": "https://www.instagram.com/reel/Dg10WzBpuqd/"
 }
