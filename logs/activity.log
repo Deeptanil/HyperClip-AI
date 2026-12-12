@@ -225,3 +225,6 @@
 [2026-12-12 07:57:06 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/kvTrJLR0h4s", "instagram_1_regular": "https://www.instagram.com/reel/Dg10WzBpuqd/"}, "clips_used": ["2026-12-02-accused_of_cheating_live.mp4", "2026-12-06-wtf_is_that_thing.mp4"], "youtube_publish_at": null}
 [2026-12-12 07:57:07 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-02-accused_of_cheating_live.mp4"}
 [2026-12-12 07:57:07 UTC] [INFO] [StorageGovernor] retain_multi_target_video: {"clip": "2026-12-06-wtf_is_that_thing.mp4", "remaining_targets": ["youtube"]}
+[2026-12-12 11:46:38 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-12-12 11:46:38 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_2_regular": "https://instagram.com/reel/Dg2OmNaxyx9"}, "clips_used": ["2026-12-10-little_man_finally_got_bored.mp4"], "youtube_publish_at": null}
+[2026-12-12 11:46:38 UTC] [INFO] [StorageGovernor] retain_multi_target_video: {"clip": "2026-12-10-little_man_finally_got_bored.mp4", "remaining_targets": ["youtube"]}
