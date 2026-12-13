@@ -232,3 +232,7 @@
 [2026-12-12 23:29:22 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/6jrznFYpQFk", "instagram_1_regular": "https://www.instagram.com/reel/Dg3fCexB_mI/"}, "clips_used": ["2026-12-06-wtf_is_that_thing.mp4", "2026-12-09-he_got_called_fat.mp4"], "youtube_publish_at": null}
 [2026-12-12 23:29:23 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-09-he_got_called_fat.mp4"}
 [2026-12-12 23:29:23 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-06-wtf_is_that_thing.mp4"}
+[2026-12-13 04:03:39 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-12-13 04:03:39 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/pyAUN9-if10", "instagram_2_regular": "https://instagram.com/reel/Dg3-c6CRvs2"}, "clips_used": ["2026-12-10-jynxzi_exposes_lavi_right_now.mp4", "2026-11-21-survived_the_impossible_crash.mp4"], "youtube_publish_at": null}
+[2026-12-13 04:03:39 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-10-jynxzi_exposes_lavi_right_now.mp4"}
+[2026-12-13 04:03:39 UTC] [INFO] [StorageGovernor] retain_multi_target_video: {"clip": "2026-11-21-survived_the_impossible_crash.mp4", "remaining_targets": ["youtube"]}
