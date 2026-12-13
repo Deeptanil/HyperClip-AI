@@ -1,0 +1,53 @@
+{
+  "streamer": "DarkViperAU",
+  "username": "darkviperau",
+  "vod_id": "2957058753",
+  "game": "Grand Theft Auto VI",
+  "peak_sec": 3417,
+  "hype_score": 21.25,
+  "z_score": 3.23,
+  "virality_score": 7.5,
+  "title": "DARKVIPERAU ACTUALLY SHAKING OVER GTA 6 \ud83e\udd2f\ud83c\udfae",
+  "caption": "DarkViperAU completely loses his mind mid-stream while testing out game-breaking speedrun strats in GTA 6. Have you ever seen a streamer this hyped over a mechanic? #DarkViperAU #GTA6 #Speedrun #GamingMoments",
+  "hook": "HE'S LITERALLY SHAKING RIGHT NOW \ud83d\udc80",
+  "target_accounts": [
+    "ig_2"
+  ],
+  "assigned_ig": "ig_2",
+  "post_to_yt": false,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 4,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 2.0,
+      "end": 10.0,
+      "speed": 3.0
+    },
+    {
+      "start": 12.81,
+      "end": 18.68,
+      "speed": 3.0
+    },
+    {
+      "start": 22.13,
+      "end": 31.06,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": true,
+  "bleep_segments": [
+    [
+      11.12,
+      11.56
+    ]
+  ],
+  "target": "Instagram (@loopablez) Only",
+  "created_at": "2026-12-13T10:14:32.908589+00:00",
+  "timestamp": "2026-12-13T10:14:32.908606+00:00"
+}
