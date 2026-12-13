@@ -968,7 +968,47 @@
         2022,
         5172
       ]
+    },
+    "2956741889": {
+      "last_scanned_sec": 9871,
+      "clipped_peaks": []
+    },
+    "2956929865": {
+      "last_scanned_sec": 16581,
+      "clipped_peaks": []
+    },
+    "2956889035": {
+      "last_scanned_sec": 22592,
+      "clipped_peaks": []
+    },
+    "2957058753": {
+      "last_scanned_sec": 4871,
+      "clipped_peaks": [
+        907,
+        2037,
+        3417
+      ]
+    },
+    "2957041362": {
+      "last_scanned_sec": 25841,
+      "clipped_peaks": [
+        6517
+      ]
+    },
+    "2956641545": {
+      "last_scanned_sec": 25396,
+      "clipped_peaks": [
+        7267,
+        10197,
+        9237,
+        5477,
+        6057,
+        4167,
+        12007,
+        6847,
+        11667
+      ]
     }
   },
-  "yt_toggle": true
+  "yt_toggle": false
 }

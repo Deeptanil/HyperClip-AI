@@ -1630,5 +1630,24 @@
       "2026-12-09-from_champ_to_copper.mp4",
       "2026-12-09-this_is_not_jigsy_bro.mp4"
     ]
+  },
+  {
+    "timestamp": "2026-12-13T19:25:01.153757+00:00",
+    "uploads": {
+      "youtube": "https://youtube.com/shorts/WgYwkJGHRpI",
+      "instagram_2_regular": "https://instagram.com/reel/Dg5n8tpRSxB"
+    },
+    "upload_clip_map": {
+      "youtube": "2026-12-13-he_went_beyond_the_map.mp4",
+      "instagram_2_regular": "2026-12-13-hes_literally_shaking_right_now.mp4"
+    },
+    "upload_captions": {
+      "youtube": "DarkViperAU completely loses his mind when an NPC phases straight through the game map during a forgotten mission. Would you follow this guy into the void? #GTA6 #DarkViperAU #GamingMoments #Glitch",
+      "instagram_2_regular": "DarkViperAU completely loses his mind mid-stream while testing out game-breaking speedrun strats in GTA 6. Have you ever seen a streamer this hyped over a mechanic? #DarkViperAU #GTA6 #Speedrun #GamingMoments"
+    },
+    "clips_used": [
+      "2026-12-13-he_went_beyond_the_map.mp4",
+      "2026-12-13-hes_literally_shaking_right_now.mp4"
+    ]
   }
 ]
