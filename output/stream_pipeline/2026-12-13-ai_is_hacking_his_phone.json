@@ -11,14 +11,13 @@
   "caption": "Deansocool realized that giving AI access to his home router might accidentally expose his private phone photos to the internet. Would you trust AI with your entire digital life? #Deansocool #AI #StreamerMoments #TechFail",
   "hook": "AI IS HACKING HIS PHONE?! \ud83d\uded1",
   "target_accounts": [
-    "ig_1",
-    "youtube"
+    "ig_1"
   ],
   "assigned_ig": "ig_1",
   "post_to_yt": true,
   "post_to_ig": true,
   "posted_to_instagram": false,
-  "posted_to_youtube": false,
+  "posted_to_youtube": true,
   "priority": 4,
   "discarded": false,
   "smart_edited": true,
@@ -45,5 +44,6 @@
   ],
   "target": "Instagram (@solvikz) & YouTube",
   "created_at": "2026-12-13T10:21:30.457947+00:00",
-  "timestamp": "2026-12-13T10:21:30.457965+00:00"
+  "timestamp": "2026-12-13T10:21:30.457965+00:00",
+  "youtube_url": "https://youtube.com/shorts/mo_yKhCkzOM"
 }
