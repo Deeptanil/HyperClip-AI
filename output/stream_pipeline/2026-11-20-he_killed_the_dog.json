@@ -10,13 +10,12 @@
   "caption": "Kai Cenat completely loses his mind in Vice City after an NPC takes out his dog during a heated confrontation. Would you have gone this feral over a virtual pet? #GTA6 #KaiCenat #GamingMoments #Funny",
   "hook": "HE KILLED THE DOG?! \ud83d\ude2d",
   "target_accounts": [
-    "ig_2",
     "youtube"
   ],
   "assigned_ig": "ig_2",
   "post_to_yt": true,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 4,
   "discarded": false,
@@ -59,5 +58,6 @@
   ],
   "target": "Instagram (@loopablez) & YouTube",
   "created_at": "2026-11-20T09:52:37.327992+00:00",
-  "timestamp": "2026-11-20T09:52:37.328008+00:00"
+  "timestamp": "2026-11-20T09:52:37.328008+00:00",
+  "instagram_url": "https://instagram.com/reel/Dg7DMqkR5jj"
 }

@@ -248,3 +248,7 @@
 [2026-12-14 01:52:27 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/mo_yKhCkzOM", "instagram_1_regular": "https://www.instagram.com/reel/Dg6UNuvsivK/"}, "clips_used": ["2026-12-13-ai_is_hacking_his_phone.mp4", "2026-12-13-he_went_beyond_the_map.mp4"], "youtube_publish_at": null}
 [2026-12-14 01:52:27 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-13-he_went_beyond_the_map.mp4"}
 [2026-12-14 01:52:27 UTC] [INFO] [StorageGovernor] retain_multi_target_video: {"clip": "2026-12-13-ai_is_hacking_his_phone.mp4", "remaining_targets": ["ig_1"]}
+[2026-12-14 08:43:14 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-12-14 08:43:14 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/MxJQVvsvs2g", "instagram_2_regular": "https://instagram.com/reel/Dg7DMqkR5jj"}, "clips_used": ["2026-12-10-little_man_finally_got_bored.mp4", "2026-11-20-he_killed_the_dog.mp4"], "youtube_publish_at": null}
+[2026-12-14 08:43:15 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-10-little_man_finally_got_bored.mp4"}
+[2026-12-14 08:43:15 UTC] [INFO] [StorageGovernor] retain_multi_target_video: {"clip": "2026-11-20-he_killed_the_dog.mp4", "remaining_targets": ["youtube"]}
