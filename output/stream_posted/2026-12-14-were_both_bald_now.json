@@ -10,13 +10,11 @@
   "title": "CINNA: SHE WENT COMPLETELY BALD FOR JASON \ud83d\udc80",
   "caption": "Cinna completely lost her mind on stream and decided if Jason wasn't going to look cute, she would ruin her hair too. Would you still eat waffles with her after this drastic makeover? #cinna #justchatting #twitchmoments #waffles",
   "hook": "WE'RE BOTH BALD NOW \ud83d\ude2d",
-  "target_accounts": [
-    "ig_2"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_2",
   "post_to_yt": false,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 5,
   "discarded": false,
@@ -44,5 +42,6 @@
   "bleep_segments": [],
   "target": "Instagram (@loopablez) Only",
   "created_at": "2026-12-14T09:02:53.347437+00:00",
-  "timestamp": "2026-12-14T09:02:53.347456+00:00"
+  "timestamp": "2026-12-14T09:02:53.347456+00:00",
+  "instagram_url": "https://instagram.com/reel/Dg9Xkjdx9HR"
 }
