@@ -260,3 +260,7 @@
 [2026-12-15 06:19:18 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/z_LPiMaJW-g", "instagram_2_regular": "https://instagram.com/reel/Dg9Xkjdx9HR"}, "clips_used": ["2026-12-14-oody_no_stop_touching_that.mp4", "2026-12-14-were_both_bald_now.mp4"], "youtube_publish_at": null}
 [2026-12-15 06:19:20 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-14-were_both_bald_now.mp4"}
 [2026-12-15 06:19:20 UTC] [INFO] [StorageGovernor] retain_multi_target_video: {"clip": "2026-12-14-oody_no_stop_touching_that.mp4", "remaining_targets": ["ig_2"]}
+[2026-12-15 12:57:05 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-12-15 12:57:05 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/OPfSLjhVtLk", "instagram_1_regular": "https://www.instagram.com/reel/Dg-FEHgt6QC/"}, "clips_used": ["2026-11-21-survived_the_impossible_crash.mp4", "2026-12-13-ai_is_hacking_his_phone.mp4"], "youtube_publish_at": null}
+[2026-12-15 12:57:06 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-13-ai_is_hacking_his_phone.mp4"}
+[2026-12-15 12:57:06 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-11-21-survived_the_impossible_crash.mp4"}

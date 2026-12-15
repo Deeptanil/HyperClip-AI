@@ -1725,5 +1725,24 @@
       "2026-12-14-oody_no_stop_touching_that.mp4",
       "2026-12-14-were_both_bald_now.mp4"
     ]
+  },
+  {
+    "timestamp": "2026-12-15T12:56:24.262785+00:00",
+    "uploads": {
+      "youtube": "https://youtube.com/shorts/OPfSLjhVtLk",
+      "instagram_1_regular": "https://www.instagram.com/reel/Dg-FEHgt6QC/"
+    },
+    "upload_clip_map": {
+      "youtube": "2026-11-21-survived_the_impossible_crash.mp4",
+      "instagram_1_regular": "2026-12-13-ai_is_hacking_his_phone.mp4"
+    },
+    "upload_captions": {
+      "youtube": "Jason completely loses his mind after somehow cheating death during a chaotic vehicle pileup in GTA 6. Would you have survived that insane crash or panicked like him? #gtavi #jasontheween #gamingmoments #clutch",
+      "instagram_1_regular": "Deansocool realized that giving AI access to his home router might accidentally expose his private phone photos to the internet. Would you trust AI with your entire digital life? #Deansocool #AI #StreamerMoments #TechFail"
+    },
+    "clips_used": [
+      "2026-11-21-survived_the_impossible_crash.mp4",
+      "2026-12-13-ai_is_hacking_his_phone.mp4"
+    ]
   }
 ]
