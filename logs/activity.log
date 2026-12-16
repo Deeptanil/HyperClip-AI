@@ -282,3 +282,6 @@
 [2026-12-16 22:18:22 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/Bm1o3rjL5M0", "instagram_2_regular": "https://instagram.com/reel/DhBqEhtxH-B"}, "clips_used": ["2026-12-16-bro_went_full_coach_mode.mp4", "2026-12-14-oody_no_stop_touching_that.mp4"], "youtube_publish_at": null}
 [2026-12-16 22:18:22 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-16-bro_went_full_coach_mode.mp4"}
 [2026-12-16 22:18:22 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-14-oody_no_stop_touching_that.mp4"}
+[2026-12-16 23:26:46 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-12-16 23:26:46 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_1_regular": "https://www.instagram.com/reel/DhBx6yszbvj/"}, "clips_used": ["2026-12-14-she_is_not_having_it.mp4"], "youtube_publish_at": null}
+[2026-12-16 23:26:46 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-14-she_is_not_having_it.mp4"}
