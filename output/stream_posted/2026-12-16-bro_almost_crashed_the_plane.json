@@ -10,14 +10,12 @@
   "title": "JASONTHEWEEN: JASON GOTTA CHILL ON THE RADIO \ud83d\udc80\u2708\ufe0f",
   "caption": "Jason decided to hop on the comms and immediately started trolling actual pilots in Utah. Would you let him fly your plane after hearing this? #jasontheween #flightsim #funny #foryou",
   "hook": "BRO ALMOST CRASHED THE PLANE \ud83d\ude2d",
-  "target_accounts": [
-    "youtube"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_1",
   "post_to_yt": true,
   "post_to_ig": true,
   "posted_to_instagram": true,
-  "posted_to_youtube": false,
+  "posted_to_youtube": true,
   "priority": 5,
   "discarded": false,
   "smart_edited": true,
@@ -45,5 +43,6 @@
   "target": "Instagram (@solvikz) & YouTube",
   "created_at": "2026-12-16T03:00:39.279326+00:00",
   "timestamp": "2026-12-16T03:00:39.279341+00:00",
-  "instagram_url": "https://www.instagram.com/reel/Dg_7oIsuHBs/"
+  "instagram_url": "https://www.instagram.com/reel/Dg_7oIsuHBs/",
+  "youtube_url": "https://youtube.com/shorts/zFXwWILIxoQ"
 }
