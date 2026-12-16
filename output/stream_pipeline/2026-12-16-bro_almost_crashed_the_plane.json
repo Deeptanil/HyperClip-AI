@@ -1,0 +1,49 @@
+{
+  "streamer": "jasontheween",
+  "username": "jasontheween",
+  "vod_id": "2959707788",
+  "game": "Just Chatting",
+  "peak_sec": 3972,
+  "hype_score": 185.0,
+  "z_score": 4.7,
+  "virality_score": 7.5,
+  "title": "JASONTHEWEEN: JASON GOTTA CHILL ON THE RADIO \ud83d\udc80\u2708\ufe0f",
+  "caption": "Jason decided to hop on the comms and immediately started trolling actual pilots in Utah. Would you let him fly your plane after hearing this? #jasontheween #flightsim #funny #foryou",
+  "hook": "BRO ALMOST CRASHED THE PLANE \ud83d\ude2d",
+  "target_accounts": [
+    "ig_1",
+    "youtube"
+  ],
+  "assigned_ig": "ig_1",
+  "post_to_yt": true,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 5,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 11.38,
+      "end": 15.79,
+      "speed": 3.0
+    },
+    {
+      "start": 26.49,
+      "end": 28.92,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": true,
+  "bleep_segments": [
+    [
+      15.73,
+      16.01
+    ]
+  ],
+  "target": "Instagram (@solvikz) & YouTube",
+  "created_at": "2026-12-16T03:00:39.279326+00:00",
+  "timestamp": "2026-12-16T03:00:39.279341+00:00"
+}

@@ -1,0 +1,53 @@
+{
+  "streamer": "Jynxzi",
+  "username": "jynxzi",
+  "vod_id": "2959698980",
+  "game": "Rainbow Six Siege",
+  "peak_sec": 8882,
+  "hype_score": 203.0,
+  "z_score": 3.68,
+  "virality_score": 7.5,
+  "title": "JYNXZI ABSOLUTELY LOSES HIS MIND \ud83e\udd2f\ud83d\udd25",
+  "caption": "Jynxzi completely snaps and starts yelling after pulling off an insane start to his esports match. Would you have hit those shots or panicked instantly? #jynxzi #r6siege #gamingmoments #rainbowsix",
+  "hook": "HE THINKS HE'S ACTUALLY GOD \ud83d\udc80",
+  "target_accounts": [
+    "ig_2"
+  ],
+  "assigned_ig": "ig_2",
+  "post_to_yt": false,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 4,
+  "discarded": false,
+  "smart_edited": false,
+  "fast_forward_segments": [],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": true,
+  "bleep_segments": [
+    [
+      0.96,
+      1.26
+    ],
+    [
+      6.34,
+      6.86
+    ],
+    [
+      13.84,
+      14.36
+    ],
+    [
+      21.2,
+      21.52
+    ],
+    [
+      29.74,
+      30.08
+    ]
+  ],
+  "target": "Instagram (@loopablez) Only",
+  "created_at": "2026-12-16T02:47:16.626734+00:00",
+  "timestamp": "2026-12-16T02:47:16.626750+00:00"
+}

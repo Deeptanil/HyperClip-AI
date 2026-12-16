@@ -10,13 +10,11 @@
   "title": "CINNA IS ABSOLUTELY DONE WITH THIS \ud83d\udc80",
   "caption": "Cinna finally recovered from being sick only to be immediately blindsided by the most questionable outfit choice she's ever seen. Would you have the guts to wear that out in public? #Cinna #JustChatting #FashionFail #StreamerMoments",
   "hook": "WHAT IS THAT LOOK?! \ud83e\udd28",
-  "target_accounts": [
-    "ig_2"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_2",
   "post_to_yt": true,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": true,
   "priority": 5,
   "discarded": false,
@@ -45,5 +43,6 @@
   "target": "Instagram (@loopablez) & YouTube",
   "created_at": "2026-12-14T09:04:24.423098+00:00",
   "timestamp": "2026-12-14T09:04:24.423116+00:00",
-  "youtube_url": "https://youtube.com/shorts/EQBDqrFjKa4"
+  "youtube_url": "https://youtube.com/shorts/EQBDqrFjKa4",
+  "instagram_url": "https://instagram.com/reel/Dg_iqmkRMPw"
 }

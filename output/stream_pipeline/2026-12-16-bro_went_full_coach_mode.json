@@ -1,0 +1,54 @@
+{
+  "streamer": "Jynxzi",
+  "username": "jynxzi",
+  "vod_id": "2959698980",
+  "game": "Rainbow Six Siege",
+  "peak_sec": 16187,
+  "hype_score": 205.75,
+  "z_score": 3.74,
+  "virality_score": 7.5,
+  "title": "JYNXZI LOSES HIS MIND OVER TEAM MISTAKES \ud83d\udc80",
+  "caption": "Jynxzi completely snaps on his teammates after a disastrous round where nothing went according to plan. Hindsight is 20/20, but hearing him ranting about the setup is pure comedy. Would you be able to stay calm in this lobby? #jynxzi #r6s #gamingmoments #rage",
+  "hook": "BRO WENT FULL COACH MODE \ud83d\ude2d",
+  "target_accounts": [
+    "ig_1",
+    "youtube"
+  ],
+  "assigned_ig": "ig_1",
+  "post_to_yt": true,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 4,
+  "discarded": false,
+  "smart_edited": false,
+  "fast_forward_segments": [],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": true,
+  "bleep_segments": [
+    [
+      0.98,
+      1.34
+    ],
+    [
+      3.84,
+      4.2
+    ],
+    [
+      5.08,
+      5.48
+    ],
+    [
+      9.28,
+      9.86
+    ],
+    [
+      19.02,
+      19.64
+    ]
+  ],
+  "target": "Instagram (@solvikz) & YouTube",
+  "created_at": "2026-12-16T02:45:35.897606+00:00",
+  "timestamp": "2026-12-16T02:45:35.897622+00:00"
+}

@@ -1,0 +1,57 @@
+{
+  "streamer": "Jynxzi",
+  "username": "jynxzi",
+  "vod_id": "2959698980",
+  "game": "Rainbow Six Siege",
+  "peak_sec": 3107,
+  "hype_score": 182.75,
+  "z_score": 3.18,
+  "virality_score": 7.5,
+  "title": "JYNXZI: BRO CALLED CHECKMATE IN 3 SECONDS \u265f\ufe0f\ud83d\udc80",
+  "caption": "Jynxzi completely loses his mind on Rainbow Six Siege after pulling off the ultimate prediction and shouting out checkmate. Would you have panicked under this kind of insane pressure? #jynxzi #rainbowsixsiege #r6 #gamingmoments",
+  "hook": "CHECKMATE IN THREE SECONDS! \u265f\ufe0f",
+  "target_accounts": [
+    "ig_2"
+  ],
+  "assigned_ig": "ig_2",
+  "post_to_yt": false,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 3,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 2.09,
+      "end": 14.24,
+      "speed": 3.0
+    },
+    {
+      "start": 20.72,
+      "end": 25.32,
+      "speed": 3.0
+    },
+    {
+      "start": 27.44,
+      "end": 30.0,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": true,
+  "bleep_segments": [
+    [
+      9.49,
+      9.61
+    ],
+    [
+      9.81,
+      10.43
+    ]
+  ],
+  "target": "Instagram (@loopablez) Only",
+  "created_at": "2026-12-16T02:53:07.065304+00:00",
+  "timestamp": "2026-12-16T02:53:07.065321+00:00"
+}
