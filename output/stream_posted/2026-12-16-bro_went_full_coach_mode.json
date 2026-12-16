@@ -10,14 +10,12 @@
   "title": "JYNXZI LOSES HIS MIND OVER TEAM MISTAKES \ud83d\udc80",
   "caption": "Jynxzi completely snaps on his teammates after a disastrous round where nothing went according to plan. Hindsight is 20/20, but hearing him ranting about the setup is pure comedy. Would you be able to stay calm in this lobby? #jynxzi #r6s #gamingmoments #rage",
   "hook": "BRO WENT FULL COACH MODE \ud83d\ude2d",
-  "target_accounts": [
-    "youtube"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_1",
   "post_to_yt": true,
   "post_to_ig": true,
   "posted_to_instagram": true,
-  "posted_to_youtube": false,
+  "posted_to_youtube": true,
   "priority": 4,
   "discarded": false,
   "smart_edited": false,
@@ -50,5 +48,6 @@
   "target": "Instagram (@solvikz) & YouTube",
   "created_at": "2026-12-16T02:45:35.897606+00:00",
   "timestamp": "2026-12-16T02:45:35.897622+00:00",
-  "instagram_url": "https://instagram.com/reel/DhBGoBPx_Rs"
+  "instagram_url": "https://instagram.com/reel/DhBGoBPx_Rs",
+  "youtube_url": "https://youtube.com/shorts/Bm1o3rjL5M0"
 }
