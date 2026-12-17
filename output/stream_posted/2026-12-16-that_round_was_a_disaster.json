@@ -10,13 +10,11 @@
   "title": "JYNXZI: THAT BORDER DISASTER WAS UNREAL \ud83d\udc80",
   "caption": "Jynxzi completely loses his mind reviewing a horribly botched team play on Border where his teammate got absolutely ego-challenged. Would you have benched this entire team on the spot? #jynxzi #r6 #rainbowsixsiege #gaming",
   "hook": "THAT ROUND WAS A DISASTER \ud83d\ude2d",
-  "target_accounts": [
-    "ig_1"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_1",
   "post_to_yt": true,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": true,
   "priority": 4,
   "discarded": false,
@@ -48,5 +46,6 @@
   "target": "Instagram (@solvikz) & YouTube",
   "created_at": "2026-12-16T02:49:27.230453+00:00",
   "timestamp": "2026-12-16T02:49:27.230468+00:00",
-  "youtube_url": "https://youtube.com/shorts/Ua3uJ_QqM3A"
+  "youtube_url": "https://youtube.com/shorts/Ua3uJ_QqM3A",
+  "instagram_url": "https://www.instagram.com/reel/DhC2b5gTmwE/"
 }
