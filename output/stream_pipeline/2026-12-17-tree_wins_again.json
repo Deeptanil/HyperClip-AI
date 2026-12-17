@@ -1,0 +1,53 @@
+{
+  "streamer": "DarkViperAU",
+  "username": "darkviperau",
+  "vod_id": "2960708297",
+  "game": "Grand Theft Auto VI",
+  "peak_sec": 3267,
+  "hype_score": 16.75,
+  "z_score": 3.34,
+  "virality_score": 7.5,
+  "title": "DARKVIPERAU: FIGHTING FOR MY LIFE AGAINST A TREE \ud83c\udf33\ud83d\udc80",
+  "caption": "DarkViperAU completely loses his mind while violently screaming at a stationary tree in the middle of nowhere. Have you ever lost a boss fight to foliage? #DarkViperAU #GTA6 #StreamerFails #FunnyMoments",
+  "hook": "TREE WINS AGAIN \ud83c\udf32\ud83d\ude02",
+  "target_accounts": [
+    "ig_1"
+  ],
+  "assigned_ig": "ig_1",
+  "post_to_yt": false,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 4,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 2.88,
+      "end": 7.64,
+      "speed": 3.0
+    },
+    {
+      "start": 10.4,
+      "end": 11.9,
+      "speed": 3.0
+    },
+    {
+      "start": 16.34,
+      "end": 18.18,
+      "speed": 3.0
+    },
+    {
+      "start": 21.48,
+      "end": 25.36,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": false,
+  "bleep_segments": [],
+  "target": "Instagram (@solvikz) Only",
+  "created_at": "2026-12-17T16:56:13.097475+00:00",
+  "timestamp": "2026-12-17T16:56:13.097490+00:00"
+}

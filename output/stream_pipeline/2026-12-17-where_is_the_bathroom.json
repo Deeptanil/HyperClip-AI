@@ -1,0 +1,54 @@
+{
+  "streamer": "DarkViperAU",
+  "username": "darkviperau",
+  "vod_id": "2960708297",
+  "game": "Grand Theft Auto VI",
+  "peak_sec": 2802,
+  "hype_score": 20.0,
+  "z_score": 4.24,
+  "virality_score": 7.5,
+  "title": "DARKVIPERAU: APPLYING MAKEUP TO BE A ROCKSTAR \ud83c\udfb8\ud83d\udc84",
+  "caption": "DarkViperAU completely loses his mind trying to figure out how Rockstar logic works for putting on makeup. Would you stop to fix your face before a heist? Drop a comment below! #DarkViperAU #GTA6 #StreamerMoments #GamingHumor",
+  "hook": "WHERE IS THE BATHROOM?! \ud83d\udc80",
+  "target_accounts": [
+    "ig_2",
+    "youtube"
+  ],
+  "assigned_ig": "ig_2",
+  "post_to_yt": true,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 4,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 1.5,
+      "end": 8.32,
+      "speed": 3.0
+    },
+    {
+      "start": 10.14,
+      "end": 15.17,
+      "speed": 3.0
+    },
+    {
+      "start": 18.05,
+      "end": 21.16,
+      "speed": 3.0
+    },
+    {
+      "start": 24.62,
+      "end": 34.01,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": false,
+  "bleep_segments": [],
+  "target": "Instagram (@loopablez) & YouTube",
+  "created_at": "2026-12-17T16:53:18.848896+00:00",
+  "timestamp": "2026-12-17T16:53:18.848910+00:00"
+}

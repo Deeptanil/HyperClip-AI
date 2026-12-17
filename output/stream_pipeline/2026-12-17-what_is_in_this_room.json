@@ -1,0 +1,65 @@
+{
+  "streamer": "DarkViperAU",
+  "username": "darkviperau",
+  "vod_id": "2960708297",
+  "game": "Grand Theft Auto VI",
+  "peak_sec": 3692,
+  "hype_score": 23.0,
+  "z_score": 5.08,
+  "virality_score": 7.5,
+  "title": "DARKVIPERAU FINDS WILD EASTER EGG \ud83d\udcbb\ud83d\udd1e",
+  "caption": "DarkViperAU was casually exploring an Easter egg in GTA 6 when he stumbled upon a hilariously unexpected item in the room. You won't believe what the developers hid in there! What is the weirdest secret you've found in a game? #DarkViperAU #GTA6 #EasterEgg #GamingMoments",
+  "hook": "WHAT IS IN THIS ROOM?! \ud83d\ude33",
+  "target_accounts": [
+    "ig_2",
+    "youtube"
+  ],
+  "assigned_ig": "ig_2",
+  "post_to_yt": true,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 5,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 1.2,
+      "end": 3.57,
+      "speed": 3.0
+    },
+    {
+      "start": 4.76,
+      "end": 6.18,
+      "speed": 3.0
+    },
+    {
+      "start": 6.98,
+      "end": 8.86,
+      "speed": 3.0
+    },
+    {
+      "start": 17.0,
+      "end": 26.3,
+      "speed": 3.0
+    },
+    {
+      "start": 28.6,
+      "end": 32.9,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": true,
+  "nsfw_segments": [
+    {
+      "start_sec": 8.4,
+      "end_sec": 13.6,
+      "reason": "full nudity character visible walking and interacting inside the house"
+    }
+  ],
+  "profanity_bleeped": false,
+  "bleep_segments": [],
+  "target": "Instagram (@loopablez) & YouTube",
+  "created_at": "2026-12-17T16:43:57.908629+00:00",
+  "timestamp": "2026-12-17T16:43:57.908643+00:00"
+}

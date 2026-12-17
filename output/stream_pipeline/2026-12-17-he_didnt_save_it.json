@@ -1,0 +1,54 @@
+{
+  "streamer": "DarkViperAU",
+  "username": "darkviperau",
+  "vod_id": "2960708297",
+  "game": "Grand Theft Auto VI",
+  "peak_sec": 7212,
+  "hype_score": 39.5,
+  "z_score": 9.68,
+  "virality_score": 7.5,
+  "title": "DARKVIPERAU VS HIS OWN CHAT \ud83d\udc80\ud83c\udfae",
+  "caption": "DarkViperAU was moments away from a potential disaster while hunting for GTA VI easter eggs, but his chat wouldn't stop backseat gaming. Would you have risked the jump or played it safe? #GTA6 #DarkViperAU #GamingFails #EasterEggHunt",
+  "hook": "HE DIDN'T SAVE IT! \ud83d\ude31",
+  "target_accounts": [
+    "ig_2",
+    "youtube"
+  ],
+  "assigned_ig": "ig_2",
+  "post_to_yt": true,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 5,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 1.5,
+      "end": 4.32,
+      "speed": 3.0
+    },
+    {
+      "start": 9.84,
+      "end": 16.04,
+      "speed": 3.0
+    },
+    {
+      "start": 19.81,
+      "end": 21.98,
+      "speed": 3.0
+    },
+    {
+      "start": 23.36,
+      "end": 34.01,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": false,
+  "bleep_segments": [],
+  "target": "Instagram (@loopablez) & YouTube",
+  "created_at": "2026-12-17T16:40:02.044650+00:00",
+  "timestamp": "2026-12-17T16:40:02.044665+00:00"
+}

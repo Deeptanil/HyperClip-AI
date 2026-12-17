@@ -1,0 +1,48 @@
+{
+  "streamer": "DarkViperAU",
+  "username": "darkviperau",
+  "vod_id": "2960708297",
+  "game": "Grand Theft Auto VI",
+  "peak_sec": 522,
+  "hype_score": 26.75,
+  "z_score": 6.12,
+  "virality_score": 7.5,
+  "title": "DARKVIPERAU: HOW DARE I EAT A BAT \ud83e\udd87\ud83d\ude21",
+  "caption": "DarkViperAU completely loses his mind at chat after getting judged for simply taking a bite of his food during a stream. Would you survive chat's endless roasting over a snack? #DarkViperAU #GTA6 #StreamerMoments #FunnyStreamer",
+  "hook": "CAUGHT EATING A BAT?! \ud83e\udd87\ud83d\ude31",
+  "target_accounts": [
+    "ig_1"
+  ],
+  "assigned_ig": "ig_1",
+  "post_to_yt": false,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 5,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 1.21,
+      "end": 18.4,
+      "speed": 3.0
+    },
+    {
+      "start": 19.22,
+      "end": 20.57,
+      "speed": 3.0
+    },
+    {
+      "start": 26.16,
+      "end": 30.0,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": false,
+  "bleep_segments": [],
+  "target": "Instagram (@solvikz) Only",
+  "created_at": "2026-12-17T16:41:22.550514+00:00",
+  "timestamp": "2026-12-17T16:41:22.550528+00:00"
+}
