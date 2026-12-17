@@ -296,3 +296,7 @@
 [2026-12-17 10:13:50 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
 [2026-12-17 10:13:50 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_2_regular": "https://www.instagram.com/reel/DhC7-Rygi9Z/"}, "clips_used": ["2026-12-16-bro_gave_up_on_chess.mp4"], "youtube_publish_at": null}
 [2026-12-17 10:13:51 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-16-bro_gave_up_on_chess.mp4"}
+[2026-12-17 15:59:55 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-12-17 15:59:55 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/Jyv-e6s2T4s", "instagram_1_regular": "https://www.instagram.com/reel/DhDjlNgNBl1/"}, "clips_used": ["2026-11-20-he_killed_the_dog.mp4", "2026-12-09-see_you_in_valhalla_bro.mp4"], "youtube_publish_at": null}
+[2026-12-17 15:59:56 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-09-see_you_in_valhalla_bro.mp4"}
+[2026-12-17 15:59:56 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-11-20-he_killed_the_dog.mp4"}

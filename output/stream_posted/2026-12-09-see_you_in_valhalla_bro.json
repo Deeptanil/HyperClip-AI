@@ -10,13 +10,11 @@
   "title": "CHESS MASTER JYNXZI CLAIMS VALHALLA \u265f\ufe0f\ud83d\ude02",
   "caption": "Jynxzi completely loses his mind mid-match and compares a crazy Siege round-winning checkmate to a grandmaster chess move. Would you have clutched this insane play or panicked? #jynxzi #r6siege #gamingmoments #funny",
   "hook": "SEE YOU IN VALHALLA BRO \u2694\ufe0f",
-  "target_accounts": [
-    "ig_1"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_1",
   "post_to_yt": false,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 4,
   "discarded": false,
@@ -39,5 +37,6 @@
   ],
   "target": "Instagram (@solvikz) Only",
   "created_at": "2026-12-08T23:29:36.639715+00:00",
-  "timestamp": "2026-12-08T23:29:36.639736+00:00"
+  "timestamp": "2026-12-08T23:29:36.639736+00:00",
+  "instagram_url": "https://www.instagram.com/reel/DhDjlNgNBl1/"
 }
