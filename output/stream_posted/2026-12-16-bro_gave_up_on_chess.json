@@ -10,13 +10,11 @@
   "title": "JYNXZI: WORST CHESS RAGE EVER \ud83d\udc80\u265f\ufe0f",
   "caption": "Jynxzi completely losing his mind over a terrible chess session before instantly rage-quitting to play Siege instead. Have you ever tilted this hard in a strategy game? #jynxzi #chess #rager #gamingmoments",
   "hook": "BRO GAVE UP ON CHESS \ud83d\ude2d",
-  "target_accounts": [
-    "ig_2"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_2",
   "post_to_yt": false,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 4,
   "discarded": false,
@@ -63,5 +61,6 @@
   ],
   "target": "Instagram (@loopablez) Only",
   "created_at": "2026-12-16T02:50:27.784809+00:00",
-  "timestamp": "2026-12-16T02:50:27.784825+00:00"
+  "timestamp": "2026-12-16T02:50:27.784825+00:00",
+  "instagram_url": "https://www.instagram.com/reel/DhC7-Rygi9Z/"
 }

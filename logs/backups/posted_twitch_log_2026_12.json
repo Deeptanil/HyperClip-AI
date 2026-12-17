@@ -1884,5 +1884,20 @@
       "2026-12-16-bro_is_saying_what.mp4",
       "2026-12-16-that_round_was_a_disaster.mp4"
     ]
+  },
+  {
+    "timestamp": "2026-12-17T10:13:12.281645+00:00",
+    "uploads": {
+      "instagram_2_regular": "https://www.instagram.com/reel/DhC7-Rygi9Z/"
+    },
+    "upload_clip_map": {
+      "instagram_2_regular": "2026-12-16-bro_gave_up_on_chess.mp4"
+    },
+    "upload_captions": {
+      "instagram_2_regular": "Jynxzi completely losing his mind over a terrible chess session before instantly rage-quitting to play Siege instead. Have you ever tilted this hard in a strategy game? #jynxzi #chess #rager #gamingmoments"
+    },
+    "clips_used": [
+      "2026-12-16-bro_gave_up_on_chess.mp4"
+    ]
   }
 ]

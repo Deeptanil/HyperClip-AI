@@ -293,3 +293,6 @@
 [2026-12-17 09:25:26 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/4dfyS0zN_Lc", "instagram_1_regular": "https://www.instagram.com/reel/DhC2b5gTmwE/"}, "clips_used": ["2026-12-16-bro_is_saying_what.mp4", "2026-12-16-that_round_was_a_disaster.mp4"], "youtube_publish_at": null}
 [2026-12-17 09:25:27 UTC] [INFO] [StorageGovernor] retain_multi_target_video: {"clip": "2026-12-16-bro_is_saying_what.mp4", "remaining_targets": ["ig_1"]}
 [2026-12-17 09:25:27 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-16-that_round_was_a_disaster.mp4"}
+[2026-12-17 10:13:50 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-12-17 10:13:50 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_2_regular": "https://www.instagram.com/reel/DhC7-Rygi9Z/"}, "clips_used": ["2026-12-16-bro_gave_up_on_chess.mp4"], "youtube_publish_at": null}
+[2026-12-17 10:13:51 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-16-bro_gave_up_on_chess.mp4"}
