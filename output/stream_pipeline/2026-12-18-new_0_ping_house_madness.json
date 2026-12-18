@@ -1,0 +1,66 @@
+{
+  "streamer": "Clix",
+  "username": "clix",
+  "vod_id": "2961589090",
+  "game": "Fortnite",
+  "peak_sec": 7472,
+  "hype_score": 200.5,
+  "z_score": 8.36,
+  "virality_score": 7.5,
+  "title": "CLIX FREAKS OUT IN NEW HOUSE \ud83e\udd2f\ud83c\udfe0",
+  "caption": "Clix was completely losing his mind trying to coordinate his team in the brand new zero ping house. Would you be able to handle this insane level of comms chaos? #clix #fortnite #gaming #streamer",
+  "hook": "NEW 0 PING HOUSE MADNESS \ud83d\udd25",
+  "target_accounts": [
+    "ig_2",
+    "youtube"
+  ],
+  "assigned_ig": "ig_2",
+  "post_to_yt": true,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 5,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 10.98,
+      "end": 12.34,
+      "speed": 3.0
+    },
+    {
+      "start": 14.04,
+      "end": 15.34,
+      "speed": 3.0
+    },
+    {
+      "start": 22.06,
+      "end": 30.93,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": true,
+  "bleep_segments": [
+    [
+      14.38,
+      14.9
+    ],
+    [
+      15.7,
+      16.56
+    ],
+    [
+      18.56,
+      18.88
+    ],
+    [
+      20.16,
+      20.34
+    ]
+  ],
+  "target": "Instagram (@loopablez) & YouTube",
+  "created_at": "2026-12-18T17:10:39.741943+00:00",
+  "timestamp": "2026-12-18T17:10:39.741958+00:00"
+}

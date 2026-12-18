@@ -1,0 +1,48 @@
+{
+  "streamer": "xQc",
+  "username": "xqc",
+  "vod_id": "2961588394",
+  "game": "Just Chatting",
+  "peak_sec": 9617,
+  "hype_score": 211.0,
+  "z_score": 2.96,
+  "virality_score": 7.5,
+  "title": "XQC: CS MAJORS COULD NEVER BUILD THIS \ud83d\udc80",
+  "caption": "xQc is completely mind-blown watching a solo dev cook up an insanely optimized project that should take months to build. Would you survive trying to code something like this by yourself? #xqc #coding #programming #gaming",
+  "hook": "HOW DID HE CODE THIS?! \ud83e\udd2f",
+  "target_accounts": [
+    "ig_1"
+  ],
+  "assigned_ig": "ig_1",
+  "post_to_yt": false,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 3,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 1.5,
+      "end": 4.86,
+      "speed": 3.0
+    },
+    {
+      "start": 20.78,
+      "end": 27.06,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": true,
+  "bleep_segments": [
+    [
+      17.96,
+      18.36
+    ]
+  ],
+  "target": "Instagram (@solvikz) Only",
+  "created_at": "2026-12-18T16:59:07.634279+00:00",
+  "timestamp": "2026-12-18T16:59:07.634295+00:00"
+}

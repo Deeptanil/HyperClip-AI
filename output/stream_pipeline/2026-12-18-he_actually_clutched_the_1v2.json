@@ -1,0 +1,64 @@
+{
+  "streamer": "Clix",
+  "username": "clix",
+  "vod_id": "2961589090",
+  "game": "Fortnite",
+  "peak_sec": 11517,
+  "hype_score": 247.5,
+  "z_score": 10.53,
+  "virality_score": 7.5,
+  "title": "CLIX GOES ABSOLUTELY INSANE IN 1V2 \ud83e\udd2f\ud83d\udd25",
+  "caption": "Clix completely loses his mind after pulling off an insane 1v2 clutch while screaming calls with his duo. How do you even react when your teammate hits you with that crazy energy? #Clix #FortniteClutch #GamingMoments #FortniteHighlights",
+  "hook": "HE ACTUALLY CLUTCHED THE 1V2! \ud83d\udc80\ud83d\udd25",
+  "target_accounts": [
+    "ig_2",
+    "youtube"
+  ],
+  "assigned_ig": "ig_2",
+  "post_to_yt": true,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 5,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 1.2,
+      "end": 11.28,
+      "speed": 3.0
+    },
+    {
+      "start": 12.48,
+      "end": 15.38,
+      "speed": 3.0
+    },
+    {
+      "start": 19.72,
+      "end": 21.72,
+      "speed": 3.0
+    },
+    {
+      "start": 23.16,
+      "end": 25.6,
+      "speed": 3.0
+    },
+    {
+      "start": 30.0,
+      "end": 32.98,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": true,
+  "bleep_segments": [
+    [
+      18.9,
+      19.02
+    ]
+  ],
+  "target": "Instagram (@loopablez) & YouTube",
+  "created_at": "2026-12-18T17:03:13.617418+00:00",
+  "timestamp": "2026-12-18T17:03:13.617433+00:00"
+}
