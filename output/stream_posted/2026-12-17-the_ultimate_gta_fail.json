@@ -10,13 +10,11 @@
   "title": "DARKVIPERAU: CAR BOMB KARMA HITS HARD! \ud83d\udca3\ud83d\udca5",
   "caption": "DarkViperAU tried to pull a sneaky car bomb prank, but the game had a much more explosive surprise waiting for him. Have you ever been caught in your own trap while playing GTA? #GTA6 #DarkViperAU #GamingFails #EasterEggHunt",
   "hook": "THE ULTIMATE GTA FAIL \ud83d\ude97\ud83d\udd25",
-  "target_accounts": [
-    "ig_1"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_1",
   "post_to_yt": false,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 5,
   "discarded": false,
@@ -54,5 +52,6 @@
   "bleep_segments": [],
   "target": "Instagram (@solvikz) Only",
   "created_at": "2026-12-17T16:46:30.956168+00:00",
-  "timestamp": "2026-12-17T16:46:30.956183+00:00"
+  "timestamp": "2026-12-17T16:46:30.956183+00:00",
+  "instagram_url": "https://www.instagram.com/reel/DhE1EqwIva8/"
 }

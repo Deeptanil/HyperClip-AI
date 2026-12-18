@@ -11,14 +11,13 @@
   "caption": "Lacy had no idea what was inside the PO Box gift until he opened it live and completely lost his mind. Would you actually hang this wild present up in your room? #Lacy #StreamerMoments #Christmas #POBox",
   "hook": "CHAT WENT TOO FAR \ud83d\ude2d",
   "target_accounts": [
-    "ig_2",
-    "youtube"
+    "ig_2"
   ],
   "assigned_ig": "ig_2",
   "post_to_yt": true,
   "post_to_ig": true,
   "posted_to_instagram": false,
-  "posted_to_youtube": false,
+  "posted_to_youtube": true,
   "priority": 5,
   "discarded": false,
   "smart_edited": true,
@@ -40,5 +39,6 @@
   "bleep_segments": [],
   "target": "Instagram (@loopablez) & YouTube",
   "created_at": "2026-12-17T17:00:18.606792+00:00",
-  "timestamp": "2026-12-17T17:00:18.606807+00:00"
+  "timestamp": "2026-12-17T17:00:18.606807+00:00",
+  "youtube_url": "https://youtube.com/shorts/djfNKn8wKBk"
 }
