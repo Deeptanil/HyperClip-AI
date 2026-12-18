@@ -2035,5 +2035,24 @@
     "clips_used": [
       "2026-12-17-what_is_in_this_room.mp4"
     ]
+  },
+  {
+    "timestamp": "2026-12-18T16:13:24.911335+00:00",
+    "uploads": {
+      "youtube": "https://youtube.com/shorts/bHYwb5cCnBE",
+      "instagram_1_regular": "https://www.instagram.com/reel/DhGJ_vbQ-Nf/"
+    },
+    "upload_clip_map": {
+      "youtube": "2026-12-17-where_is_the_bathroom.mp4",
+      "instagram_1_regular": "2026-12-17-tree_wins_again.mp4"
+    },
+    "upload_captions": {
+      "youtube": "DarkViperAU completely loses his mind trying to figure out how Rockstar logic works for putting on makeup. Would you stop to fix your face before a heist? Drop a comment below! #DarkViperAU #GTA6 #StreamerMoments #GamingHumor",
+      "instagram_1_regular": "DarkViperAU completely loses his mind while violently screaming at a stationary tree in the middle of nowhere. Have you ever lost a boss fight to foliage? #DarkViperAU #GTA6 #StreamerFails #FunnyMoments"
+    },
+    "clips_used": [
+      "2026-12-17-where_is_the_bathroom.mp4",
+      "2026-12-17-tree_wins_again.mp4"
+    ]
   }
 ]
