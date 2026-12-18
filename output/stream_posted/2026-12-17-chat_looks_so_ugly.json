@@ -10,13 +10,11 @@
   "title": "BURN: CALLING OUT FRIENDS AND MODS \ud83d\udc80\ud83d\udd25",
   "caption": "Burn completely loses his mind on stream, shouting out chat while violently roasting Sierra's outfit out of nowhere. Would you let your streamer friends talk to you like this? #IRLInn #Burn #StreamerMoments #Funny",
   "hook": "CHAT LOOKS SO UGLY \ud83d\ude2d",
-  "target_accounts": [
-    "ig_1"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_1",
   "post_to_yt": false,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 4,
   "discarded": false,
@@ -28,5 +26,6 @@
   "bleep_segments": [],
   "target": "Instagram (@solvikz) Only",
   "created_at": "2026-12-17T17:01:53.018678+00:00",
-  "timestamp": "2026-12-17T17:01:53.018702+00:00"
+  "timestamp": "2026-12-17T17:01:53.018702+00:00",
+  "instagram_url": "https://www.instagram.com/reel/DhFgTAIB4Ni/"
 }
