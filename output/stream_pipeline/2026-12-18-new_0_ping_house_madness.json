@@ -11,14 +11,13 @@
   "caption": "Clix was completely losing his mind trying to coordinate his team in the brand new zero ping house. Would you be able to handle this insane level of comms chaos? #clix #fortnite #gaming #streamer",
   "hook": "NEW 0 PING HOUSE MADNESS \ud83d\udd25",
   "target_accounts": [
-    "ig_2",
-    "youtube"
+    "ig_2"
   ],
   "assigned_ig": "ig_2",
   "post_to_yt": true,
   "post_to_ig": true,
   "posted_to_instagram": false,
-  "posted_to_youtube": false,
+  "posted_to_youtube": true,
   "priority": 5,
   "discarded": false,
   "smart_edited": true,
@@ -62,5 +61,6 @@
   ],
   "target": "Instagram (@loopablez) & YouTube",
   "created_at": "2026-12-18T17:10:39.741943+00:00",
-  "timestamp": "2026-12-18T17:10:39.741958+00:00"
+  "timestamp": "2026-12-18T17:10:39.741958+00:00",
+  "youtube_url": "https://youtube.com/shorts/falF2z742ac"
 }
