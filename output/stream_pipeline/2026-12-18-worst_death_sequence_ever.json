@@ -11,14 +11,13 @@
   "caption": "Jynxzi completely loses his mind after getting caught in the most ridiculous chain of unlucky deaths by a silver player. Would you have uninstalled right there? #jynxzi #rainbowsixsiege #r6 #gamingmoments",
   "hook": "WORST DEATH SEQUENCE EVER \ud83d\ude2d",
   "target_accounts": [
-    "ig_2",
-    "youtube"
+    "ig_2"
   ],
   "assigned_ig": "ig_2",
   "post_to_yt": true,
   "post_to_ig": true,
   "posted_to_instagram": false,
-  "posted_to_youtube": false,
+  "posted_to_youtube": true,
   "priority": 4,
   "discarded": false,
   "smart_edited": true,
@@ -40,5 +39,6 @@
   "bleep_segments": [],
   "target": "Instagram (@loopablez) & YouTube",
   "created_at": "2026-12-18T17:22:48.963772+00:00",
-  "timestamp": "2026-12-18T17:22:48.963788+00:00"
+  "timestamp": "2026-12-18T17:22:48.963788+00:00",
+  "youtube_url": "https://youtube.com/shorts/iAPj1ORRNbc"
 }

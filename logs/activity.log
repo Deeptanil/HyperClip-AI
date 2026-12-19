@@ -352,3 +352,7 @@
 [2026-12-19 11:40:33 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
 [2026-12-19 11:40:33 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_2_regular": "https://instagram.com/reel/DhIPg-0Rwku"}, "clips_used": ["2026-12-18-the_red_hank_jumpscare.mp4"], "youtube_publish_at": null}
 [2026-12-19 11:40:34 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-18-the_red_hank_jumpscare.mp4"}
+[2026-12-19 14:42:25 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-12-19 14:42:25 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/iAPj1ORRNbc", "instagram_1_regular": "https://instagram.com/reel/DhIkVKSRTQs"}, "clips_used": ["2026-12-18-worst_death_sequence_ever.mp4", "2026-12-18-the_ultimate_siege_meltdown.mp4"], "youtube_publish_at": null}
+[2026-12-19 14:42:26 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-18-the_ultimate_siege_meltdown.mp4"}
+[2026-12-19 14:42:26 UTC] [INFO] [StorageGovernor] retain_multi_target_video: {"clip": "2026-12-18-worst_death_sequence_ever.mp4", "remaining_targets": ["ig_2"]}
