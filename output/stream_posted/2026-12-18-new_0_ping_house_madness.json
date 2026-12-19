@@ -10,13 +10,11 @@
   "title": "CLIX FREAKS OUT IN NEW HOUSE \ud83e\udd2f\ud83c\udfe0",
   "caption": "Clix was completely losing his mind trying to coordinate his team in the brand new zero ping house. Would you be able to handle this insane level of comms chaos? #clix #fortnite #gaming #streamer",
   "hook": "NEW 0 PING HOUSE MADNESS \ud83d\udd25",
-  "target_accounts": [
-    "ig_2"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_2",
   "post_to_yt": true,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": true,
   "priority": 5,
   "discarded": false,
@@ -62,5 +60,6 @@
   "target": "Instagram (@loopablez) & YouTube",
   "created_at": "2026-12-18T17:10:39.741943+00:00",
   "timestamp": "2026-12-18T17:10:39.741958+00:00",
-  "youtube_url": "https://youtube.com/shorts/falF2z742ac"
+  "youtube_url": "https://youtube.com/shorts/falF2z742ac",
+  "instagram_url": "https://instagram.com/reel/DhHmHRVxcvJ"
 }
