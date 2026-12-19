@@ -1,0 +1,43 @@
+{
+  "streamer": "Deansocool",
+  "username": "deansocool",
+  "vod_id": "2963075742",
+  "game": "Just Chatting",
+  "peak_sec": 6072,
+  "hype_score": 24.0,
+  "z_score": 3.29,
+  "virality_score": 7.5,
+  "title": "DEANSOCOOL: DAD THOUGHT AI DEPORTATION WAS REAL \ud83d\udc80",
+  "caption": "Deansocool shares the wild moment his dad panicked after seeing a fake AI image and genuinely believed ICE was coming for him. Would you have been able to keep a straight face? \ud83d\ude02 #deansocool #funny #ai #storytime",
+  "hook": "DAD THOUGHT HE WAS GETTING DEPORTED \u2708\ufe0f",
+  "target_accounts": [
+    "ig_1"
+  ],
+  "assigned_ig": "ig_1",
+  "post_to_yt": false,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 4,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 6.35,
+      "end": 7.9,
+      "speed": 3.0
+    },
+    {
+      "start": 27.54,
+      "end": 32.3,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": false,
+  "bleep_segments": [],
+  "target": "Instagram (@solvikz) Only",
+  "created_at": "2026-12-19T21:52:23.480429+00:00",
+  "timestamp": "2026-12-19T21:52:23.480449+00:00"
+}
