@@ -10,13 +10,11 @@
   "title": "JYNXZI LOSES HIS MIND OVER WEIRD TRASH TALK \ud83d\udc80",
   "caption": "Jynxzi completely loses his composure mid-match after hearing the most unhinged trash talk imaginable from a teammate. Would you actually be able to keep a straight face if someone said this to you in lobby? #jynxzi #r6s #rainbowsixsiege #gaming",
   "hook": "BRO IS SAYING WHAT?! \ud83d\ude2d",
-  "target_accounts": [
-    "ig_1"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_1",
   "post_to_yt": true,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": true,
   "priority": 4,
   "discarded": false,
@@ -35,5 +33,6 @@
   "target": "Instagram (@solvikz) & YouTube",
   "created_at": "2026-12-16T02:52:05.172474+00:00",
   "timestamp": "2026-12-16T02:52:05.172489+00:00",
-  "youtube_url": "https://youtube.com/shorts/4dfyS0zN_Lc"
+  "youtube_url": "https://youtube.com/shorts/4dfyS0zN_Lc",
+  "instagram_url": "https://www.instagram.com/reel/DhJJWaBJBOx/"
 }
