@@ -10,13 +10,11 @@
   "title": "JASONTHEWEEN: PAYING FOR GRANDMAS GROCERIES YALL \ud83d\udc75\ud83d\udcb8",
   "caption": "Jasontheween unexpectedly runs into a wealthy grandma at the store and decides to buy her stuff to do a good deed. Would you let him pay for your cart? #jasontheween #gooddeed #wholesome #twitch",
   "hook": "GRANDMA ACTUALLY PULLED UP \ud83d\uded2\ud83d\udc80",
-  "target_accounts": [
-    "ig_2"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_2",
   "post_to_yt": false,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 4,
   "discarded": false,
@@ -28,5 +26,6 @@
   "bleep_segments": [],
   "target": "Instagram (@loopablez) Only",
   "created_at": "2026-12-20T15:42:55.634690+00:00",
-  "timestamp": "2026-12-20T15:42:55.634706+00:00"
+  "timestamp": "2026-12-20T15:42:55.634706+00:00",
+  "instagram_url": "https://www.instagram.com/reel/DhLRjiRtIeP/"
 }

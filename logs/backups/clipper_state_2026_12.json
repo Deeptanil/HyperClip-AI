@@ -1204,24 +1204,45 @@
       "clipped_peaks": []
     },
     "2963322763": {
-      "last_scanned_sec": 8028,
-      "clipped_peaks": []
+      "last_scanned_sec": 38405,
+      "clipped_peaks": [
+        11712,
+        32182
+      ]
     },
     "2963221088": {
-      "last_scanned_sec": 14640,
-      "clipped_peaks": []
+      "last_scanned_sec": 19689,
+      "clipped_peaks": [
+        19657,
+        17837,
+        18452,
+        15142
+      ]
     },
     "2962481455": {
       "last_scanned_sec": 14664,
       "clipped_peaks": []
     },
     "2963385658": {
-      "last_scanned_sec": 3822,
-      "clipped_peaks": []
+      "last_scanned_sec": 26417,
+      "clipped_peaks": [
+        26357,
+        22442,
+        23362,
+        5562,
+        4797,
+        25187,
+        12117,
+        21112,
+        5227,
+        10667
+      ]
     },
     "2963399343": {
-      "last_scanned_sec": 2862,
-      "clipped_peaks": []
+      "last_scanned_sec": 25410,
+      "clipped_peaks": [
+        24092
+      ]
     },
     "2962574391": {
       "last_scanned_sec": 14755,
@@ -1239,6 +1260,23 @@
         7292,
         6072,
         6422
+      ]
+    },
+    "2963591977": {
+      "last_scanned_sec": 19773,
+      "clipped_peaks": [
+        19377,
+        3402,
+        7427,
+        6302,
+        5372,
+        17792
+      ]
+    },
+    "2963449589": {
+      "last_scanned_sec": 684,
+      "clipped_peaks": [
+        272
       ]
     }
   },
