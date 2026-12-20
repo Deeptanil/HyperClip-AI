@@ -387,3 +387,6 @@
 [2026-12-20 15:56:22 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
 [2026-12-20 15:56:22 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_2_regular": "https://www.instagram.com/reel/DhLRjiRtIeP/"}, "clips_used": ["2026-12-20-grandma_actually_pulled_up.mp4"], "youtube_publish_at": null}
 [2026-12-20 15:56:22 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-20-grandma_actually_pulled_up.mp4"}
+[2026-12-20 19:42:24 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-12-20 19:42:24 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/Tdc9WJtG61o", "instagram_1_regular": "https://www.instagram.com/reel/DhLraa_qJSe/"}, "clips_used": ["2026-12-20-room_slushy_machine.mp4", "2026-12-20-room_slushy_machine.mp4"], "youtube_publish_at": null}
+[2026-12-20 19:42:24 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-20-room_slushy_machine.mp4"}

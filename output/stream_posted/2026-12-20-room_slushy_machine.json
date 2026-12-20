@@ -10,15 +10,12 @@
   "title": "STABLERONALDO: THE SLUSHY MACHINE STAYS IN MY ROOM \ud83e\udd64\ud83e\udd76",
   "caption": "StableRonaldo casually announces that an entire slushy machine is permanently living in his bedroom for the chat to use. Would you trust him with a slush machine in your house? #stableronaldo #justchatting #twitchmoments #funny",
   "hook": "ROOM SLUSHY MACHINE?? \ud83e\udd76\ud83d\udc80",
-  "target_accounts": [
-    "ig_1",
-    "youtube"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_1",
   "post_to_yt": true,
   "post_to_ig": true,
-  "posted_to_instagram": false,
-  "posted_to_youtube": false,
+  "posted_to_instagram": true,
+  "posted_to_youtube": true,
   "priority": 4,
   "discarded": false,
   "smart_edited": false,
@@ -29,5 +26,7 @@
   "bleep_segments": [],
   "target": "Instagram (@solvikz) & YouTube",
   "created_at": "2026-12-20T15:53:40.994656+00:00",
-  "timestamp": "2026-12-20T15:53:40.994674+00:00"
+  "timestamp": "2026-12-20T15:53:40.994674+00:00",
+  "youtube_url": "https://youtube.com/shorts/Tdc9WJtG61o",
+  "instagram_url": "https://www.instagram.com/reel/DhLraa_qJSe/"
 }

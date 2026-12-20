@@ -2341,5 +2341,24 @@
     "clips_used": [
       "2026-12-20-grandma_actually_pulled_up.mp4"
     ]
+  },
+  {
+    "timestamp": "2026-12-20T19:41:36.219936+00:00",
+    "uploads": {
+      "youtube": "https://youtube.com/shorts/Tdc9WJtG61o",
+      "instagram_1_regular": "https://www.instagram.com/reel/DhLraa_qJSe/"
+    },
+    "upload_clip_map": {
+      "youtube": "2026-12-20-room_slushy_machine.mp4",
+      "instagram_1_regular": "2026-12-20-room_slushy_machine.mp4"
+    },
+    "upload_captions": {
+      "youtube": "StableRonaldo casually announces that an entire slushy machine is permanently living in his bedroom for the chat to use. Would you trust him with a slush machine in your house? #stableronaldo #justchatting #twitchmoments #funny",
+      "instagram_1_regular": "StableRonaldo casually announces that an entire slushy machine is permanently living in his bedroom for the chat to use. Would you trust him with a slush machine in your house? #stableronaldo #justchatting #twitchmoments #funny"
+    },
+    "clips_used": [
+      "2026-12-20-room_slushy_machine.mp4",
+      "2026-12-20-room_slushy_machine.mp4"
+    ]
   }
 ]
