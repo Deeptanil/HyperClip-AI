@@ -377,3 +377,6 @@
 [2026-12-20 08:39:18 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/KAHAJ_oed1g", "instagram_1_regular": "https://www.instagram.com/reel/DhKfismhk03/"}, "clips_used": ["2026-12-20-cod_lobbies_vs_twitter.mp4", "2026-12-20-dad_thought_he_was_getting_deported.mp4"], "youtube_publish_at": null}
 [2026-12-20 08:39:18 UTC] [INFO] [StorageGovernor] retain_multi_target_video: {"clip": "2026-12-20-cod_lobbies_vs_twitter.mp4", "remaining_targets": ["ig_2"]}
 [2026-12-20 08:39:18 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-20-dad_thought_he_was_getting_deported.mp4"}
+[2026-12-20 10:30:39 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-12-20 10:30:39 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_2_regular": "https://www.instagram.com/reel/DhKsR-HNCO3/"}, "clips_used": ["2026-12-20-cod_lobbies_vs_twitter.mp4"], "youtube_publish_at": null}
+[2026-12-20 10:30:39 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-20-cod_lobbies_vs_twitter.mp4"}
