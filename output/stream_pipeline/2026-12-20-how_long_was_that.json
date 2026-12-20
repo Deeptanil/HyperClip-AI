@@ -1,0 +1,43 @@
+{
+  "streamer": "Jynxzi",
+  "username": "jynxzi",
+  "vod_id": "2963221088",
+  "game": "Just Chatting",
+  "peak_sec": 15142,
+  "hype_score": 105.5,
+  "z_score": 2.94,
+  "virality_score": 7.5,
+  "title": "JYNXZI: EXPOSING HIS CRAZY CHILDHOOD HYGIENE SECRETS \ud83d\udc80",
+  "caption": "Jynxzi casually admits to the most foul sleepover habit from his childhood without hesitation. How many days is your absolute limit before doing laundry? #jynxzi #streamermoments #funny #gaming",
+  "hook": "HOW LONG WAS THAT?! \ud83e\udd22",
+  "target_accounts": [
+    "ig_2"
+  ],
+  "assigned_ig": "ig_2",
+  "post_to_yt": false,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 3,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 1.2,
+      "end": 8.32,
+      "speed": 3.0
+    },
+    {
+      "start": 27.84,
+      "end": 30.02,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": false,
+  "bleep_segments": [],
+  "target": "Instagram (@loopablez) Only",
+  "created_at": "2026-12-20T15:34:38.321503+00:00",
+  "timestamp": "2026-12-20T15:34:38.321518+00:00"
+}

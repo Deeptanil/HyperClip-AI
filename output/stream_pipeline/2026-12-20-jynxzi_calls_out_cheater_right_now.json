@@ -1,0 +1,49 @@
+{
+  "streamer": "Jynxzi",
+  "username": "jynxzi",
+  "vod_id": "2963221088",
+  "game": "Just Chatting",
+  "peak_sec": 18452,
+  "hype_score": 130.0,
+  "z_score": 4.02,
+  "virality_score": 7.5,
+  "title": "JYNXZI CALLS OUT CHEATER RIGHT NOW \ud83d\udc80",
+  "caption": "JYNXZI CALLS OUT CHEATER RIGHT NOW \ud83d\udc80\n\nWatch what happens when Jynxzi encounters this insane moment on Just Chatting!\n\n#jynxzi #justchatting #twitch #streamer #gaming #viral #shorts #reels #fyp #funny",
+  "hook": "JYNXZI CALLS OUT CHEATER RIGHT NOW \ud83d\udc80",
+  "target_accounts": [
+    "ig_1",
+    "youtube"
+  ],
+  "assigned_ig": "ig_1",
+  "post_to_yt": true,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 4,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 2.7,
+      "end": 6.6,
+      "speed": 3.0
+    },
+    {
+      "start": 22.02,
+      "end": 24.04,
+      "speed": 3.0
+    },
+    {
+      "start": 29.8,
+      "end": 34.03,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": false,
+  "bleep_segments": [],
+  "target": "Instagram (@solvikz) & YouTube",
+  "created_at": "2026-12-20T15:33:39.893053+00:00",
+  "timestamp": "2026-12-20T15:33:39.893068+00:00"
+}

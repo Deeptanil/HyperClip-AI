@@ -1,0 +1,38 @@
+{
+  "streamer": "jasontheween",
+  "username": "jasontheween",
+  "vod_id": "2963385658",
+  "game": "Just Chatting",
+  "peak_sec": 5227,
+  "hype_score": 134.0,
+  "z_score": 3.7,
+  "virality_score": 7.5,
+  "title": "JASONTHEWEEN: WHY IS THIS ON TIKTOK SHOP \ud83d\udc80\ud83d\udecd\ufe0f",
+  "caption": "Jason was casually scrolling through TikTok Shop when he stumbled upon the most out-of-pocket product imaginable. Completely stunned, he had to call Lacy over to see what he just found. Would you actually buy this? #jasontheween #tiktokshop #lacy #streamermoments",
+  "hook": "IS THIS TIKTOK SHOP RACIST?! \ud83d\ude2d",
+  "target_accounts": [
+    "ig_2"
+  ],
+  "assigned_ig": "ig_2",
+  "post_to_yt": false,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 4,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 28.07,
+      "end": 29.63,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": false,
+  "bleep_segments": [],
+  "target": "Instagram (@loopablez) Only",
+  "created_at": "2026-12-20T15:46:39.248945+00:00",
+  "timestamp": "2026-12-20T15:46:39.248961+00:00"
+}

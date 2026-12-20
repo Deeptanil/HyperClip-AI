@@ -1,0 +1,38 @@
+{
+  "streamer": "KaiCenat",
+  "username": "kaicenat",
+  "vod_id": "2963591977",
+  "game": "Just Chatting",
+  "peak_sec": 17792,
+  "hype_score": 243.25,
+  "z_score": 2.83,
+  "virality_score": 7.5,
+  "title": "KAICENAT: KAI THREATENS A FRIENDLY HORSE \ud83d\udc0e\ud83d\udc80",
+  "caption": "Kai Cenat completely loses his mind while talking down a horse, dropping the most unhinged threats out of nowhere. Would you survive a conversation with him? \ud83d\ude02\ud83d\udd25 #KaiCenat #FunnyMoments #StreamerHighlights #Viral",
+  "hook": "Bro had beef with a horse \ud83d\udc80",
+  "target_accounts": [
+    "ig_1",
+    "youtube"
+  ],
+  "assigned_ig": "ig_1",
+  "post_to_yt": true,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 3,
+  "discarded": false,
+  "smart_edited": false,
+  "fast_forward_segments": [],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": true,
+  "bleep_segments": [
+    [
+      27.64,
+      27.92
+    ]
+  ],
+  "target": "Instagram (@solvikz) & YouTube",
+  "created_at": "2026-12-20T15:18:03.151110+00:00",
+  "timestamp": "2026-12-20T15:18:03.151125+00:00"
+}

@@ -11,14 +11,13 @@
   "caption": "Deansocool loses his mind reacting to Megan Kelly slamming Kim Kardashian over North West's magazine cover. Would you let your kid do this? Drop your thoughts below! \ud83d\udc47 #Deansocool #Drama #KimKardashian #React",
   "hook": "Worst parents ever exposed?! \ud83e\udd2f",
   "target_accounts": [
-    "ig_2",
-    "youtube"
+    "ig_2"
   ],
   "assigned_ig": "ig_2",
   "post_to_yt": true,
   "post_to_ig": true,
   "posted_to_instagram": false,
-  "posted_to_youtube": false,
+  "posted_to_youtube": true,
   "priority": 4,
   "discarded": false,
   "smart_edited": true,
@@ -40,5 +39,6 @@
   "bleep_segments": [],
   "target": "Instagram (@loopablez) & YouTube",
   "created_at": "2026-12-19T21:53:08.582851+00:00",
-  "timestamp": "2026-12-19T21:53:08.582870+00:00"
+  "timestamp": "2026-12-19T21:53:08.582870+00:00",
+  "youtube_url": "https://youtube.com/shorts/eTF0HmL3nAo"
 }
