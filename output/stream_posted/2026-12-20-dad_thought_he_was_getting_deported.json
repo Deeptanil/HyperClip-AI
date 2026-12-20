@@ -10,13 +10,11 @@
   "title": "DEANSOCOOL: DAD THOUGHT AI DEPORTATION WAS REAL \ud83d\udc80",
   "caption": "Deansocool shares the wild moment his dad panicked after seeing a fake AI image and genuinely believed ICE was coming for him. Would you have been able to keep a straight face? \ud83d\ude02 #deansocool #funny #ai #storytime",
   "hook": "DAD THOUGHT HE WAS GETTING DEPORTED \u2708\ufe0f",
-  "target_accounts": [
-    "ig_1"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_1",
   "post_to_yt": false,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 4,
   "discarded": false,
@@ -39,5 +37,6 @@
   "bleep_segments": [],
   "target": "Instagram (@solvikz) Only",
   "created_at": "2026-12-19T21:52:23.480429+00:00",
-  "timestamp": "2026-12-19T21:52:23.480449+00:00"
+  "timestamp": "2026-12-19T21:52:23.480449+00:00",
+  "instagram_url": "https://www.instagram.com/reel/DhKfismhk03/"
 }
