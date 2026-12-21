@@ -410,3 +410,7 @@
 [2026-12-21 18:45:24 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
 [2026-12-21 18:45:24 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_1_regular": "https://instagram.com/reel/DhOJrRJRJ-5"}, "clips_used": ["2026-12-20-worst_gift_ever.mp4"], "youtube_publish_at": null}
 [2026-12-21 18:45:24 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-20-worst_gift_ever.mp4"}
+[2026-12-21 23:43:00 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-12-21 23:43:00 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/KTeg1f_uXmE", "instagram_2_regular": "https://www.instagram.com/reel/DhOrwd6BgQr/"}, "clips_used": ["2026-11-20-bro_chose_valhalla_in_gta_6.mp4", "2026-12-20-what_is_he_cooking.mp4"], "youtube_publish_at": null}
+[2026-12-21 23:43:01 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-20-what_is_he_cooking.mp4"}
+[2026-12-21 23:43:01 UTC] [INFO] [StorageGovernor] retain_multi_target_video: {"clip": "2026-11-20-bro_chose_valhalla_in_gta_6.mp4", "remaining_targets": ["ig_1"]}

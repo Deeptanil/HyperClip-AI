@@ -10,13 +10,11 @@
   "title": "XQC: THE ABSOLUTE WORST DRAFT EVER \ud83d\udc80",
   "caption": "xQc completely loses his mind while live-building a completely unhinged team lineup and immediately regrets his own awful choices. Would you let him cook or ban him from gaming forever? #xqc #twitchmoments #gaming #fail",
   "hook": "WHAT IS HE COOKING \ud83d\ude2d",
-  "target_accounts": [
-    "ig_2"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_2",
   "post_to_yt": false,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 4,
   "discarded": false,
@@ -39,5 +37,6 @@
   "bleep_segments": [],
   "target": "Instagram (@loopablez) Only",
   "created_at": "2026-12-20T15:28:32.416184+00:00",
-  "timestamp": "2026-12-20T15:28:32.416207+00:00"
+  "timestamp": "2026-12-20T15:28:32.416207+00:00",
+  "instagram_url": "https://www.instagram.com/reel/DhOrwd6BgQr/"
 }
