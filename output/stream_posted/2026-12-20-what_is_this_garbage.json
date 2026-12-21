@@ -10,15 +10,12 @@
   "title": "JASONTHEWEEN: UNBOXING THE WORST TIKTOK SHOP GIFT \ud83d\udce6\ud83d\udc80",
   "caption": "Jasontheween completely loses his mind unboxing a horrific mystery gift from the TikTok shop. Would you have kept unboxing or thrown it straight in the trash? #jasontheween #tiktokshop #funny #twitch",
   "hook": "WHAT IS THIS GARBAGE?! \ud83d\ude2d",
-  "target_accounts": [
-    "ig_1",
-    "youtube"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_1",
   "post_to_yt": true,
   "post_to_ig": true,
-  "posted_to_instagram": false,
-  "posted_to_youtube": false,
+  "posted_to_instagram": true,
+  "posted_to_youtube": true,
   "priority": 4,
   "discarded": false,
   "smart_edited": false,
@@ -38,5 +35,7 @@
   ],
   "target": "Instagram (@solvikz) & YouTube",
   "created_at": "2026-12-20T15:41:30.839284+00:00",
-  "timestamp": "2026-12-20T15:41:30.839301+00:00"
+  "timestamp": "2026-12-20T15:41:30.839301+00:00",
+  "youtube_url": "https://youtube.com/shorts/PuCVsyYB_1s",
+  "instagram_url": "https://www.instagram.com/reel/DhMUeaiCMDq/"
 }

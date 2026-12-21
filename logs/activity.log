@@ -393,3 +393,6 @@
 [2026-12-20 22:45:33 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
 [2026-12-20 22:45:33 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_2_regular": "https://instagram.com/reel/DhMAaAYRjX4"}, "clips_used": ["2026-12-20-is_this_tiktok_shop_racist.mp4"], "youtube_publish_at": null}
 [2026-12-20 22:45:34 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-20-is_this_tiktok_shop_racist.mp4"}
+[2026-12-21 01:41:08 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-12-21 01:41:08 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/PuCVsyYB_1s", "instagram_1_regular": "https://www.instagram.com/reel/DhMUeaiCMDq/"}, "clips_used": ["2026-12-20-what_is_this_garbage.mp4", "2026-12-20-what_is_this_garbage.mp4"], "youtube_publish_at": null}
+[2026-12-21 01:41:08 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-20-what_is_this_garbage.mp4"}
