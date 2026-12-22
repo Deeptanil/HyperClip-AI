@@ -1,0 +1,75 @@
+{
+  "streamer": "KaiCenat",
+  "username": "kaicenat",
+  "vod_id": "2965099067",
+  "game": "Just Chatting",
+  "peak_sec": 10457,
+  "hype_score": 218.25,
+  "z_score": 3.74,
+  "virality_score": 7.5,
+  "title": "KAICENAT: KAI CENA'S WILD REACTION TO GROSS VIDEO \ud83e\udd2e",
+  "caption": "Kai completely lost his mind live on stream after stumbling across the most foul and unhinged clip imaginable. Would you keep eating after seeing something this nasty? Drop your thoughts below! #KaiCenat #StreamerMoments #JustChatting #Viral",
+  "hook": "HE DID NOT JUST SEE THAT \ud83d\udc80",
+  "target_accounts": [
+    "ig_1",
+    "youtube"
+  ],
+  "assigned_ig": "ig_1",
+  "post_to_yt": true,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 4,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 4.0,
+      "end": 7.14,
+      "speed": 3.0
+    },
+    {
+      "start": 17.04,
+      "end": 19.0,
+      "speed": 3.0
+    },
+    {
+      "start": 23.54,
+      "end": 30.0,
+      "speed": 3.0
+    },
+    {
+      "start": 31.26,
+      "end": 34.02,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": true,
+  "bleep_segments": [
+    [
+      3.18,
+      3.52
+    ],
+    [
+      6.9,
+      7.9
+    ],
+    [
+      8.92,
+      9.36
+    ],
+    [
+      10.8,
+      11.04
+    ],
+    [
+      16.54,
+      16.96
+    ]
+  ],
+  "target": "Instagram (@solvikz) & YouTube",
+  "created_at": "2026-12-22T01:23:56.705056+00:00",
+  "timestamp": "2026-12-22T01:23:56.705071+00:00"
+}

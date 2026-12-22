@@ -10,13 +10,11 @@
   "title": "KAICENAT: KAI LOSES CONTROL OF THE CHAT \ud83d\udc80",
   "caption": "Kai completely lost his patience trying to regain control of the room during a chaotic debate. Drop a comment if you would've listened to him! #KaiCenat #StreamerMoments #JustChatting #Viral",
   "hook": "BRO HAD ENOUGH OF THE FIGHTING \ud83d\ude2d",
-  "target_accounts": [
-    "ig_1"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_1",
   "post_to_yt": false,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 4,
   "discarded": false,
@@ -34,5 +32,6 @@
   "bleep_segments": [],
   "target": "Instagram (@solvikz) Only",
   "created_at": "2026-12-20T15:15:35.574529+00:00",
-  "timestamp": "2026-12-20T15:15:35.574549+00:00"
+  "timestamp": "2026-12-20T15:15:35.574549+00:00",
+  "instagram_url": "https://www.instagram.com/reel/DhO2V-uOKPY/"
 }

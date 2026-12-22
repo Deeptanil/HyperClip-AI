@@ -1,0 +1,53 @@
+{
+  "streamer": "Jynxzi",
+  "username": "jynxzi",
+  "vod_id": "2965210245",
+  "game": "Rainbow Six Siege",
+  "peak_sec": 992,
+  "hype_score": 217.0,
+  "z_score": 3.13,
+  "virality_score": 7.5,
+  "title": "JYNXZI LOSES HIS MIND ON BERNARD \ud83d\udc80\ud83c\udfae",
+  "caption": "Things got completely out of hand when Jynxzi demanded a virtual hand kiss and got way too comfortable live on stream. How do you even respond to that kind of unhinged energy? \ud83d\ude02\ud83d\udd25 #jynxzi #r6s #twitchmoments #funny",
+  "hook": "BRO WENT WAY TOO FAR \ud83d\ude2d",
+  "target_accounts": [
+    "ig_2"
+  ],
+  "assigned_ig": "ig_2",
+  "post_to_yt": false,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 3,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 7.37,
+      "end": 8.74,
+      "speed": 3.0
+    },
+    {
+      "start": 13.44,
+      "end": 15.19,
+      "speed": 3.0
+    },
+    {
+      "start": 18.19,
+      "end": 19.58,
+      "speed": 3.0
+    },
+    {
+      "start": 21.71,
+      "end": 23.11,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": false,
+  "bleep_segments": [],
+  "target": "Instagram (@loopablez) Only",
+  "created_at": "2026-12-22T01:42:54.853102+00:00",
+  "timestamp": "2026-12-22T01:42:54.853117+00:00"
+}

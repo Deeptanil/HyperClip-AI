@@ -1,0 +1,54 @@
+{
+  "streamer": "DarkViperAU",
+  "username": "darkviperau",
+  "vod_id": "2965290810",
+  "game": "Grand Theft Auto VI",
+  "peak_sec": 7327,
+  "hype_score": 37.75,
+  "z_score": 8.34,
+  "virality_score": 7.5,
+  "title": "DARKVIPERAU: CHAT GASLIGHTS ME ABOUT CHEESE \ud83e\uddc0\ud83d\udc80",
+  "caption": "DarkViperAU completely loses his mind when his chat convinces him he was talking about cheese instead of video game cheats. Did he actually say cheese or is chat just trolling him? #DarkViperAU #GTA6 #StreamerMoments #FunnyChat",
+  "hook": "CHEATS OR CHEESE?! \ud83e\uddc0",
+  "target_accounts": [
+    "ig_1",
+    "youtube"
+  ],
+  "assigned_ig": "ig_1",
+  "post_to_yt": true,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 5,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 6.92,
+      "end": 11.65,
+      "speed": 3.0
+    },
+    {
+      "start": 18.06,
+      "end": 19.87,
+      "speed": 3.0
+    },
+    {
+      "start": 26.44,
+      "end": 30.12,
+      "speed": 3.0
+    },
+    {
+      "start": 32.5,
+      "end": 34.02,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": false,
+  "bleep_segments": [],
+  "target": "Instagram (@solvikz) & YouTube",
+  "created_at": "2026-12-22T01:51:56.453266+00:00",
+  "timestamp": "2026-12-22T01:51:56.453280+00:00"
+}
