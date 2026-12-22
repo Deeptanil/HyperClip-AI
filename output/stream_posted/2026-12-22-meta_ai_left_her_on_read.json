@@ -10,13 +10,11 @@
   "title": "CINNA: ROASTING META AI LIVE ON STREAM \ud83d\udc80\ud83e\udd16",
   "caption": "Cinna tried to flex her smarts on Meta AI by asking for a complex square root, only to get completely ghosted mid-sentence. Have you ever been pied by a robot before? #cinna #metaai #funny #streamermoments",
   "hook": "META AI LEFT HER ON READ \ud83d\ude2d",
-  "target_accounts": [
-    "ig_2"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_2",
   "post_to_yt": false,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 4,
   "discarded": false,
@@ -28,5 +26,6 @@
   "bleep_segments": [],
   "target": "Instagram (@loopablez) Only",
   "created_at": "2026-12-22T01:48:59.632193+00:00",
-  "timestamp": "2026-12-22T01:48:59.632207+00:00"
+  "timestamp": "2026-12-22T01:48:59.632207+00:00",
+  "instagram_url": "https://instagram.com/reel/DhQqanXR0Wd"
 }
