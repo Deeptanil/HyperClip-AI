@@ -11,14 +11,13 @@
   "caption": "DarkViperAU completely loses his mind when his chat convinces him he was talking about cheese instead of video game cheats. Did he actually say cheese or is chat just trolling him? #DarkViperAU #GTA6 #StreamerMoments #FunnyChat",
   "hook": "CHEATS OR CHEESE?! \ud83e\uddc0",
   "target_accounts": [
-    "ig_1",
-    "youtube"
+    "ig_1"
   ],
   "assigned_ig": "ig_1",
   "post_to_yt": true,
   "post_to_ig": true,
   "posted_to_instagram": false,
-  "posted_to_youtube": false,
+  "posted_to_youtube": true,
   "priority": 5,
   "discarded": false,
   "smart_edited": true,
@@ -50,5 +49,6 @@
   "bleep_segments": [],
   "target": "Instagram (@solvikz) & YouTube",
   "created_at": "2026-12-22T01:51:56.453266+00:00",
-  "timestamp": "2026-12-22T01:51:56.453280+00:00"
+  "timestamp": "2026-12-22T01:51:56.453280+00:00",
+  "youtube_url": "https://youtube.com/shorts/-UAxWxMq1Js"
 }
