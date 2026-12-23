@@ -2685,5 +2685,20 @@
       "2026-12-23-can_i_be_an_ai_pimp.mp4",
       "2026-12-23-he_actually_showed_up.mp4"
     ]
+  },
+  {
+    "timestamp": "2026-12-23T16:56:17.580968+00:00",
+    "uploads": {
+      "instagram_1_regular": "https://www.instagram.com/reel/DhTG3z6N2hj/"
+    },
+    "upload_clip_map": {
+      "instagram_1_regular": "2026-12-23-can_i_be_an_ai_pimp.mp4"
+    },
+    "upload_captions": {
+      "instagram_1_regular": "Deansocool loses his mind after discovering creators are losing massive profits to AI models, immediately plotting how to cash in on the trend. Would you invest in an AI streamer empire? #deansocool #ai #streamermoments #twitchclips"
+    },
+    "clips_used": [
+      "2026-12-23-can_i_be_an_ai_pimp.mp4"
+    ]
   }
 ]
