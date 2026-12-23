@@ -31,6 +31,7 @@ from src.twitch_clipper.smart_editor import fast_forward_dead_air
 from src.twitch_clipper.text_censor import sanitize_text_for_reach
 from src.uploaders.youtube_uploader import upload_short, get_optimal_publish_time, format_shorts_title
 from src.uploaders.instagram_uploader import upload_reel, upload_reel_direct
+from src.uploaders.facebook_uploader import upload_facebook_reel
 from src.utils.logger import log_event, backup_critical_logs
 from src.utils.discord_notifier import notify_discord_post
 
@@ -1479,6 +1480,18 @@ def publish_next_clip(
                 results["upload_clip_map"][f"instagram_{slot}_{action_kind}"] = cname
                 results["upload_captions"][f"instagram_{slot}_{action_kind}"] = caption
                 results["clips_used"].append(cname)
+
+                # Automatically cross-post to matching Facebook Page if configured
+                fb_page_id = os.getenv(f"FB_PAGE_ID_{slot}" if slot > 1 else "FB_PAGE_ID")
+                if fb_page_id:
+                    try:
+                        fb_url = upload_facebook_reel(cpath, caption, account_slot=slot, page_id=fb_page_id)
+                        results["uploads"][f"facebook_{slot}"] = fb_url
+                        results["upload_clip_map"][f"facebook_{slot}"] = cname
+                    except Exception as fb_err:
+                        print(f"[!] Facebook cross-post (slot {slot}) warning: {fb_err}")
+                        results["uploads"][f"facebook_{slot}"] = f"Failed: {fb_err}"
+
                 # Rule 7: Only 1 Instagram upload per runner execution (minimum cross-account separation)
                 break
             except Exception as e:
