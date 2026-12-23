@@ -58,6 +58,8 @@ CENSOR_REPLACEMENTS = [
     (r"\bdildo\b", "toy"),
     (r"\btits\b", "chest"),
     (r"\bboobs\b", "chest"),
+    (r"\bbomb(?:ing|ed)?\b", "blast"),
+    (r"\bchild support\b", "payout"),
     
     # Violence & Self-Harm (Trigger words for sensitivity flags)
     (r"\bsuicid[a-z]*\b", "self-harm"),

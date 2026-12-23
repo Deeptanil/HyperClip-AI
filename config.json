@@ -35,7 +35,7 @@
       "jasontheween",
       "stableronaldo",
       "lacy",
-      "deansocool",
+      "ishowspeed",
       "anthonyz",
       "burn"
     ],
@@ -45,7 +45,8 @@
         "streamers": [
           "kaicenat",
           "caseoh_",
-          "ishowspeed"
+          "ishowspeed",
+          "cinna"
         ]
       },
       "tier_2": {
@@ -54,7 +55,7 @@
           "xqc",
           "clix",
           "jynxzi",
-          "cinna"
+          "jasontheween"
         ]
       },
       "tier_3": {
@@ -64,10 +65,8 @@
           "lord_kebun",
           "tgg",
           "technogamerz",
-          "jasontheween",
           "stableronaldo",
           "lacy",
-          "deansocool",
           "anthonyz",
           "burn"
         ]
@@ -79,9 +78,9 @@
     "outro_skip_sec": 360,
     "check_past_vods_if_offline": true,
     "past_vod_max_age_hours": 24,
-    "clip_duration_sec": 35,
-    "pre_peak_sec": 22,
-    "post_peak_sec": 13,
+    "clip_duration_sec": 20,
+    "pre_peak_sec": 11,
+    "post_peak_sec": 9,
     "max_clips_per_vod": 10,
     "max_pipeline_capacity": 50,
     "min_clip_spacing_sec": 300,
