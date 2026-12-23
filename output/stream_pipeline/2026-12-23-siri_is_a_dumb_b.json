@@ -1,0 +1,49 @@
+{
+  "streamer": "stableronaldo",
+  "username": "stableronaldo",
+  "vod_id": "2966161020",
+  "game": "Just Chatting",
+  "peak_sec": 3747,
+  "hype_score": 148.25,
+  "z_score": 3.07,
+  "virality_score": 7.5,
+  "title": "STABLERONALDO ROASTS HIS OWN SIRI \ud83d\udcf1\ud83d\udd25",
+  "caption": "StableRonaldo completely lost his mind when Siri failed to answer his simple question about the sunset. He didn't hold back and started a full-blown argument with his own phone. Would you have reacted the same way to a glitchy AI? #stableronaldo #siri #funnyclips #streamerfails",
+  "hook": "SIRI IS A DUMB B***",
+  "target_accounts": [
+    "ig_1",
+    "youtube"
+  ],
+  "assigned_ig": "ig_1",
+  "post_to_yt": true,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 3,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 9.52,
+      "end": 11.34,
+      "speed": 3.0
+    },
+    {
+      "start": 28.78,
+      "end": 32.18,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": true,
+  "bleep_segments": [
+    [
+      18.06,
+      18.48
+    ]
+  ],
+  "target": "Instagram (@solvikz) & YouTube",
+  "created_at": "2026-12-23T10:05:24.183939+00:00",
+  "timestamp": "2026-12-23T10:05:24.183957+00:00"
+}

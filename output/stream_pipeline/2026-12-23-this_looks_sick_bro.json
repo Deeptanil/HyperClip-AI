@@ -1,0 +1,38 @@
+{
+  "streamer": "Clix",
+  "username": "clix",
+  "vod_id": "2966153456",
+  "game": "Just Chatting",
+  "peak_sec": 4197,
+  "hype_score": 189.75,
+  "z_score": 4.57,
+  "virality_score": 7.5,
+  "title": "CLIX REACTS TO INSANE IRL DROP \ud83e\udd76\ud83d\udd25",
+  "caption": "Clix completely loses his mind seeing the brand new merch drop live in NJ with Lacy. Would you pull up to this exclusive pop-up? #Clix #IRL #TapCap #Streamer",
+  "hook": "THIS LOOKS SICK BRO! \ud83e\udd76",
+  "target_accounts": [
+    "ig_2"
+  ],
+  "assigned_ig": "ig_2",
+  "post_to_yt": false,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 5,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 1.48,
+      "end": 2.86,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": false,
+  "bleep_segments": [],
+  "target": "Instagram (@loopablez) Only",
+  "created_at": "2026-12-23T09:56:46.339718+00:00",
+  "timestamp": "2026-12-23T09:56:46.339737+00:00"
+}

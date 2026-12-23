@@ -1,0 +1,43 @@
+{
+  "streamer": "Deansocool",
+  "username": "deansocool",
+  "vod_id": "2965834944",
+  "game": "Just Chatting",
+  "peak_sec": 11177,
+  "hype_score": 26.5,
+  "z_score": 4.27,
+  "virality_score": 7.5,
+  "title": "DEANSOCOOL ACCIDENTALLY EXPOSES HIMSELF TO MOM \ud83d\udc80",
+  "caption": "Deansocool got caught in the worst possible misunderstanding when his mom walked in right as he was talking about prostitutes. Would you be able to talk your way out of this one? #deansocool #streamerfails #caughtin4k #awkwardmoments",
+  "hook": "MOM HEARD THE WRONG THING \ud83d\ude33",
+  "target_accounts": [
+    "ig_2"
+  ],
+  "assigned_ig": "ig_2",
+  "post_to_yt": false,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 4,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 24.64,
+      "end": 29.04,
+      "speed": 3.0
+    },
+    {
+      "start": 29.58,
+      "end": 33.1,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": false,
+  "bleep_segments": [],
+  "target": "Instagram (@loopablez) Only",
+  "created_at": "2026-12-23T10:13:15.564950+00:00",
+  "timestamp": "2026-12-23T10:13:15.564969+00:00"
+}

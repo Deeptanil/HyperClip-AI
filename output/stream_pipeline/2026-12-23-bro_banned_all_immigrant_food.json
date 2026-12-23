@@ -1,0 +1,63 @@
+{
+  "streamer": "Deansocool",
+  "username": "deansocool",
+  "vod_id": "2965834944",
+  "game": "Just Chatting",
+  "peak_sec": 9317,
+  "hype_score": 25.0,
+  "z_score": 3.95,
+  "virality_score": 7.5,
+  "title": "DEANSOCOOL: ONLY AMERICAN HOT DOGS AND POTATOES \ud83c\udf2d\ud83c\uddfa\ud83c\uddf8",
+  "caption": "Deansocool went off the deep end with the most unhinged dietary restrictions, banning everything except hot dogs and potatoes. What's your absolute go-to comfort food? #Deansocool #FunnyMoments #StreamerHighlights #FoodTakes",
+  "hook": "Bro banned all immigrant food \ud83d\ude2d",
+  "target_accounts": [
+    "ig_1",
+    "youtube"
+  ],
+  "assigned_ig": "ig_1",
+  "post_to_yt": true,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 4,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 14.78,
+      "end": 17.26,
+      "speed": 3.0
+    },
+    {
+      "start": 19.12,
+      "end": 20.48,
+      "speed": 3.0
+    },
+    {
+      "start": 25.05,
+      "end": 26.56,
+      "speed": 3.0
+    },
+    {
+      "start": 31.25,
+      "end": 32.63,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": true,
+  "bleep_segments": [
+    [
+      23.16,
+      24.6
+    ],
+    [
+      26.68,
+      27.14
+    ]
+  ],
+  "target": "Instagram (@solvikz) & YouTube",
+  "created_at": "2026-12-23T10:14:22.020136+00:00",
+  "timestamp": "2026-12-23T10:14:22.020164+00:00"
+}

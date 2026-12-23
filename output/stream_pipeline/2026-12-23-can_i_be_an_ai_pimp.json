@@ -1,0 +1,65 @@
+{
+  "streamer": "Deansocool",
+  "username": "deansocool",
+  "vod_id": "2965834944",
+  "game": "Just Chatting",
+  "peak_sec": 6402,
+  "hype_score": 32.75,
+  "z_score": 5.58,
+  "virality_score": 7.5,
+  "title": "DEANSOCOOL: BECOMING AN AI GIRL PIMP?! \ud83e\udd16\ud83d\udcb8",
+  "caption": "Deansocool loses his mind after discovering creators are losing massive profits to AI models, immediately plotting how to cash in on the trend. Would you invest in an AI streamer empire? #deansocool #ai #streamermoments #twitchclips",
+  "hook": "CAN I BE AN AI PIMP? \ud83d\udc80",
+  "target_accounts": [
+    "ig_1",
+    "youtube"
+  ],
+  "assigned_ig": "ig_1",
+  "post_to_yt": true,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 5,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 1.2,
+      "end": 3.22,
+      "speed": 3.0
+    },
+    {
+      "start": 15.86,
+      "end": 17.66,
+      "speed": 3.0
+    },
+    {
+      "start": 19.34,
+      "end": 23.72,
+      "speed": 3.0
+    },
+    {
+      "start": 24.85,
+      "end": 33.89,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": true,
+  "nsfw_segments": [
+    {
+      "start_sec": 0.0,
+      "end_sec": 11.6,
+      "reason": "OnlyFans model/content preview in image thumbnail showing suggestive poses/bikini"
+    }
+  ],
+  "profanity_bleeped": true,
+  "bleep_segments": [
+    [
+      23.11,
+      23.43
+    ]
+  ],
+  "target": "Instagram (@solvikz) & YouTube",
+  "created_at": "2026-12-23T10:09:21.134768+00:00",
+  "timestamp": "2026-12-23T10:09:21.134788+00:00"
+}
