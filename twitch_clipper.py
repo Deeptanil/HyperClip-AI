@@ -314,8 +314,8 @@ def harvest_clips(config: dict, max_total_new: int = None) -> list:
 
         moments = detect_hype_moments(
             chat_json,
-            pre_peak_sec=tc.get("pre_peak_sec", 22),
-            post_peak_sec=tc.get("post_peak_sec", 13),
+            pre_peak_sec=tc.get("pre_peak_sec", 11),
+            post_peak_sec=tc.get("post_peak_sec", 9),
             max_clips=tc.get("max_clips_per_vod", 10),
             min_spacing_sec=tc.get("min_clip_spacing_sec", 300),
             min_spike_sigma=tc.get("min_spike_sigma", 2.8),
@@ -1187,8 +1187,9 @@ def publish_next_clip(
         except (ValueError, TypeError):
             hype_val = 0.0
 
-        # Higher priority posts first (-priority), highest virality (-virality_val), highest z-score (-z_val), highest chat spike (-hype_val), then FIFO (ts_val)
-        return (-priority, -virality_val, -z_val, -hype_val, ts_val)
+        # Higher priority posts first (-priority), clean (non-NSFW-blurred) before blurred, highest virality, z-score, chat spike, FIFO
+        nsfw_penalty = 1 if meta.get("nsfw_censored") else 0
+        return (-priority, nsfw_penalty, -virality_val, -z_val, -hype_val, ts_val)
 
     all_mp4s = [f for f in os.listdir(STREAM_PIPELINE_DIR) if f.endswith(".mp4")]
     publishable = [
