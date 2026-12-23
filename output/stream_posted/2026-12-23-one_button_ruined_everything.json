@@ -10,13 +10,11 @@
   "title": "DARKVIPERAU LOSES HIS MIND SPEEDRUNNING \ud83e\udd2c\ud83c\udfae",
   "caption": "One wrong button press just cost DarkViperAU an entire hour of intense speedrun progress. Would you have rage quit or kept going after a disaster like this? #GTA6 #SpeedrunFail #DarkViperAU #GamingMoments",
   "hook": "ONE BUTTON RUINED EVERYTHING \ud83d\udc80",
-  "target_accounts": [
-    "ig_2"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_2",
   "post_to_yt": false,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 5,
   "discarded": false,
@@ -53,5 +51,6 @@
   ],
   "target": "Instagram (@loopablez) Only",
   "created_at": "2026-12-23T10:02:57.338302+00:00",
-  "timestamp": "2026-12-23T10:02:57.338322+00:00"
+  "timestamp": "2026-12-23T10:02:57.338322+00:00",
+  "instagram_url": "https://www.instagram.com/reel/DhTkaPoiPID/"
 }

@@ -2700,5 +2700,26 @@
     "clips_used": [
       "2026-12-23-can_i_be_an_ai_pimp.mp4"
     ]
+  },
+  {
+    "timestamp": "2026-12-23T21:14:20.922445+00:00",
+    "uploads": {
+      "youtube": "https://youtube.com/shorts/xcMCuxJqobI",
+      "instagram_2_regular": "https://www.instagram.com/reel/DhTkaPoiPID/",
+      "facebook_2": "https://www.facebook.com/reel/1703777994864120"
+    },
+    "upload_clip_map": {
+      "youtube": "2026-12-23-why_is_it_so_expensive.mp4",
+      "instagram_2_regular": "2026-12-23-one_button_ruined_everything.mp4",
+      "facebook_2": "2026-12-23-one_button_ruined_everything.mp4"
+    },
+    "upload_captions": {
+      "youtube": "Deansocool loses his mind live on stream after seeing the absurd price jump for the new iPhone, right before getting blessed with a massive sub blast. Would you still upgrade if the price doubled? #deansocool #apple #iphone17 #streamermoments",
+      "instagram_2_regular": "One wrong button press just cost DarkViperAU an entire hour of intense speedrun progress. Would you have rage quit or kept going after a disaster like this? #GTA6 #SpeedrunFail #DarkViperAU #GamingMoments"
+    },
+    "clips_used": [
+      "2026-12-23-why_is_it_so_expensive.mp4",
+      "2026-12-23-one_button_ruined_everything.mp4"
+    ]
   }
 ]
