@@ -1037,7 +1037,7 @@ def check_any_platform_can_post(
             if ig_slot is not None and slot != ig_slot:
                 continue
             suffix = "" if slot == 1 else f"_{slot}"
-            meta_token = os.getenv("META_ACCESS_TOKEN")
+            meta_token = (os.getenv("META_ACCESS_TOKEN_2") or os.getenv("META_ACCESS_TOKEN")) if slot == 2 else os.getenv("META_ACCESS_TOKEN")
             ig_id = os.getenv(f"INSTAGRAM_ACCOUNT_ID{suffix}") if suffix else os.getenv("INSTAGRAM_ACCOUNT_ID")
             has_meta = bool(meta_token and ig_id)
             has_instagrapi = bool(os.getenv(f"INSTA_USERNAME{suffix}") and os.getenv(f"INSTA_PASSWORD{suffix}"))
@@ -1434,7 +1434,7 @@ def publish_next_clip(
             if ig_slot is not None and slot != ig_slot:
                 continue
             suffix = "" if slot == 1 else f"_{slot}"
-            meta_token = os.getenv("META_ACCESS_TOKEN")
+            meta_token = (os.getenv("META_ACCESS_TOKEN_2") or os.getenv("META_ACCESS_TOKEN")) if slot == 2 else os.getenv("META_ACCESS_TOKEN")
             ig_id = os.getenv(f"INSTAGRAM_ACCOUNT_ID{suffix}") if suffix else os.getenv("INSTAGRAM_ACCOUNT_ID")
             has_meta = bool(meta_token and ig_id)
             has_instagrapi = bool(os.getenv(f"INSTA_USERNAME{suffix}") and os.getenv(f"INSTA_PASSWORD{suffix}"))
@@ -1464,6 +1464,14 @@ def publish_next_clip(
             raw_caption = meta.get("caption", f"{raw_title} #reels #twitch #gaming")
             title = sanitize_text_for_reach(raw_title)
             caption = sanitize_text_for_reach(raw_caption)
+            # Strip cross-platform tags (#shorts, #fyp, #tiktok) and cap hashtags at 5 for Instagram Reels
+            words = caption.split()
+            non_tags = [w for w in words if not w.startswith("#")]
+            ig_tags = [
+                w for w in words
+                if w.startswith("#") and w.lower() not in {"#shorts", "#short", "#youtubeshorts", "#fyp", "#foryou", "#foryoupage", "#tiktok"}
+            ][:5]
+            caption = " ".join(non_tags + ig_tags).strip()
 
             try:
                 permalink = upload_reel(cpath, caption, account_slot=slot, trial=(action_kind == "trial"))

@@ -23,10 +23,11 @@ def upload_reel_meta_graph(video_path_or_url: str, caption: str, account_slot: i
       3. Native Meta Graph scheduling via scheduled_publish_time (Unix timestamp).
     Returns (media_id, permalink_or_url).
     """
-    token = access_token or os.getenv("META_ACCESS_TOKEN")
     if account_slot == 2:
+        token = access_token or os.getenv("META_ACCESS_TOKEN_2") or os.getenv("META_ACCESS_TOKEN")
         user_id = ig_user_id or os.getenv("INSTAGRAM_ACCOUNT_ID_2") or os.getenv("INSTAGRAM_ACCOUNT_ID")
     else:
+        token = access_token or os.getenv("META_ACCESS_TOKEN")
         user_id = ig_user_id or os.getenv("INSTAGRAM_ACCOUNT_ID")
 
     if not all([user_id, token]):
@@ -46,6 +47,8 @@ def upload_reel_meta_graph(video_path_or_url: str, caption: str, account_slot: i
             "media_type": "REELS",
             "upload_type": "resumable",
             "caption": caption,
+            "share_to_feed": "true",
+            "thumb_offset": 2000,
             "access_token": token,
         }
         if scheduled_publish_time:
@@ -73,6 +76,8 @@ def upload_reel_meta_graph(video_path_or_url: str, caption: str, account_slot: i
             "media_type": "REELS",
             "video_url": video_path_or_url,
             "caption": caption,
+            "share_to_feed": "true",
+            "thumb_offset": 2000,
             "access_token": token,
         }
         if scheduled_publish_time:
@@ -134,7 +139,7 @@ def upload_reel(video_path: str, caption: str, account_slot: int = 1, trial: boo
     1. Primary: Official Meta Graph API for standard public reels (resumable local file upload) - Zero bot blocks.
     2. Trial Reels & Direct Fallback: instagrapi session-based uploader (Meta Graph API does not support Trial Reels).
     """
-    token = os.getenv("META_ACCESS_TOKEN")
+    token = (os.getenv("META_ACCESS_TOKEN_2") or os.getenv("META_ACCESS_TOKEN")) if account_slot == 2 else os.getenv("META_ACCESS_TOKEN")
     ig_id = os.getenv("INSTAGRAM_ACCOUNT_ID_2" if account_slot == 2 else "INSTAGRAM_ACCOUNT_ID")
     if not trial and token and ig_id:
         try:
@@ -147,6 +152,9 @@ def upload_reel(video_path: str, caption: str, account_slot: int = 1, trial: boo
             return permalink
         except Exception as e:
             print(f"[!] Meta Graph API upload attempt failed ({e}). Falling back to direct session...")
+    elif not trial:
+        missing = [k for k, v in (("META_ACCESS_TOKEN", token), (f"INSTAGRAM_ACCOUNT_ID{'_2' if account_slot == 2 else ''}", ig_id)) if not v]
+        print(f"[!] Meta Graph API skipped for Slot {account_slot} (missing {', '.join(missing)}). Falling back to instagrapi...")
 
     code = upload_reel_direct(video_path, caption, account_slot=account_slot, trial=trial)
     return f"https://instagram.com/reel/{code}"
