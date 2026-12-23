@@ -10,13 +10,11 @@
   "title": "DEANSOCOOL: FAN SHOWS UP AT MY HOUSE \ud83d\udc80\ud83c\udfe0",
   "caption": "Deansocool completely loses his mind realizing a random viewer actually pulled up to his city and slid into his DMs to crash at his place. Would you ever let a random internet fan sleep on your couch? #deansocool #justchatting #streamermoments #wild",
   "hook": "HE ACTUALLY SHOWED UP \ud83d\ude33",
-  "target_accounts": [
-    "ig_2"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_2",
   "post_to_yt": false,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 5,
   "discarded": false,
@@ -44,5 +42,6 @@
   ],
   "target": "Instagram (@loopablez) Only",
   "created_at": "2026-12-23T10:07:57.958780+00:00",
-  "timestamp": "2026-12-23T10:07:57.958798+00:00"
+  "timestamp": "2026-12-23T10:07:57.958798+00:00",
+  "instagram_url": "https://instagram.com/reel/DhTAOyMxPyf"
 }
