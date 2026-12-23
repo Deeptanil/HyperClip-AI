@@ -80,7 +80,7 @@
     "background_color": "#000000",
     "enable_captions": true,
     "whisper_model": "tiny.en",
-    "default_hashtags": "#twitch #streamer #gaming #viral #shorts #reels #fyp #funny"
+    "default_hashtags": "#twitch #streamer #gaming #viral #reels #funny"
   },
   "publishing_schedule": {
     "min_cross_account_gap_minutes": 25,

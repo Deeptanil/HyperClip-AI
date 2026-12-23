@@ -59,7 +59,9 @@ jobs:
           INSTA_PASSWORD_2: ${{ secrets.INSTA_PASSWORD_2 }}
           INSTA_SESSION_DATA_2: ${{ secrets.INSTA_SESSION_DATA_2 }}
           INSTAGRAM_ACCOUNT_ID: ${{ secrets.INSTAGRAM_ACCOUNT_ID }}
+          INSTAGRAM_ACCOUNT_ID_2: ${{ secrets.INSTAGRAM_ACCOUNT_ID_2 }}
           META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          META_ACCESS_TOKEN_2: ${{ secrets.META_ACCESS_TOKEN_2 }}
           
           # LLM Topic Generation
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

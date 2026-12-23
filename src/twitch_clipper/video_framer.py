@@ -290,7 +290,7 @@ def frame_to_portrait(
     ass_subtitle_path: str = None,
     banner_png: str = None,
     layout: str = "auto_stacked",
-    outro_mp4: str = "assets/outro_bleep.mp4",
+    outro_mp4: str = None,
     streamer: str = None,
     game: str = None,
     bleep_segments: list = None,
