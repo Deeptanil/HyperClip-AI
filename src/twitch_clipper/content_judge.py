@@ -160,12 +160,15 @@ STRICT REJECTION CRITERIA (Mark is_viral_clip = false if ANY apply):
 - Video is standard driving, walking, running, or looting where nothing shocking or funny happens.
 - Video is an outro, raid screen, or stream ending goodbye.
 - Nothing exciting, funny, dramatic, or climactic actually occurs (no punchline, no fail, no clutch).
+- Inside-joke or context-dependent clip that makes NO sense to a random YouTube Shorts / Reels viewer who wasn't watching the stream.
+- Slow buildup where nothing interesting happens in the first 3 seconds.
 
 APPROVAL CRITERIA (Mark is_viral_clip = true ONLY if ALL apply):
-- A genuine, funny, insane, shocking, or high-energy moment happened that would stop someone from scrolling in 2 seconds.
+- A genuine, funny, insane, shocking, or high-energy moment happened that stops someone from scrolling in the first 2 seconds.
+- Clear, self-contained comedic or dramatic payoff (roast, callout, clutch, freakout, reality-breaking glitch, or shocked reaction).
 - The streamer actively reacted (screaming, laughing, celebrating, raging, or talking intensely).
-- There is clear comedic or dramatic context with an obvious punchline or climax.
-- Virality score is 7.5 or higher on a 1-to-10 scale.
+- Virality score is 8.0 or higher on a 1-to-10 scale.
+- Title and hook NEVER use YouTube-suppressed trigger words (e.g., bombing, suicide, murder, rape, child support).
 
 Output strictly valid JSON with this exact schema:
 {{
@@ -203,11 +206,12 @@ Output strictly valid JSON with this exact schema:
             hook = data.get("hook", "").strip()
             caption = data.get("caption", "").strip()
 
-            # Strict quality threshold: Must be approved, virality >= 7.5, confidence >= 0.70
-            if not is_viral or virality_score < 7.5 or confidence < 0.70:
-                reason_str = rejection or f"Quality score {virality_score:.1f}/10 below viral threshold (min 7.5 required)"
+            # Strict quality threshold: Must be approved, virality >= 8.0, confidence >= 0.72
+            if not is_viral or virality_score < 8.0 or confidence < 0.72:
+                reason_str = rejection or f"Quality score {virality_score:.1f}/10 below viral threshold (min 8.0 required)"
                 return {
                     "approved": False,
+                    "virality_score": round(virality_score, 2),
                     "reason": f"AI Judge Rejected ({model_name}): {reason_str}",
                     "title": None,
                     "hook": None,
@@ -217,6 +221,7 @@ Output strictly valid JSON with this exact schema:
             # Valid high-quality approved clip
             return {
                 "approved": True,
+                "virality_score": round(virality_score, 2),
                 "reason": f"Approved by AI Judge ({model_name}, score: {virality_score:.1f}/10, conf: {confidence:.2f})",
                 "title": title if (title and len(title.split()) >= 3) else None,
                 "hook": hook if (hook and len(hook.split()) >= 3) else None,
