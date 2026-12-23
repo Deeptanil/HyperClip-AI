@@ -9,13 +9,11 @@
   "title": "KAI CENAT PLAYS GTA 6 FINALLY \ud83c\udf34\ud83d\udd25",
   "caption": "Kai Cenat completely loses his mind as he finally loads into the streets of GTA 6 for the very first time. Drop a comment if you are ready for this game to drop! #gtavi #kaicenat #gaming #twitchmoments",
   "hook": "GTA 6 IS FINALLY HERE \ud83e\udd2f",
-  "target_accounts": [
-    "ig_2"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_2",
   "post_to_yt": false,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 4,
   "discarded": false,
@@ -38,5 +36,6 @@
   "bleep_segments": [],
   "target": "Instagram (@loopablez) Only",
   "created_at": "2026-11-20T18:30:28.902938+00:00",
-  "timestamp": "2026-11-20T18:30:28.902954+00:00"
+  "timestamp": "2026-11-20T18:30:28.902954+00:00",
+  "instagram_url": "https://instagram.com/reel/DhSM0taR7Tj"
 }
