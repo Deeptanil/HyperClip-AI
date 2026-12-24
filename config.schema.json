@@ -1,0 +1,352 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "HyperClip-AI Configuration",
+  "description": "Configuration schema for HyperClip-AI stream hype detection, clipping, and publishing.",
+  "type": "object",
+  "required": [
+    "project_name",
+    "mode",
+    "gemini_models",
+    "twitch_clipper",
+    "publishing_schedule",
+    "storage_governor",
+    "content_safety",
+    "smart_editing",
+    "story_studio"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "project_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "mode": {
+      "type": "string",
+      "enum": [
+        "twitch_hype",
+        "manual",
+        "vod_only"
+      ]
+    },
+    "disable_stickman_during_hype": {
+      "type": "boolean"
+    },
+    "gemini_models": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    },
+    "twitch_clipper": {
+      "type": "object",
+      "required": [
+        "streamers",
+        "clip_duration_sec",
+        "min_spike_sigma",
+        "layout"
+      ],
+      "properties": {
+        "streamers": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "streamer_tiers": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "required": [
+              "weight",
+              "streamers"
+            ],
+            "properties": {
+              "weight": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "streamers": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "target_games": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "min_stream_minutes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "intro_skip_sec": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "outro_skip_sec": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "check_past_vods_if_offline": {
+          "type": "boolean"
+        },
+        "past_vod_max_age_hours": {
+          "type": "number",
+          "minimum": 1
+        },
+        "clip_duration_sec": {
+          "type": "integer",
+          "minimum": 5,
+          "maximum": 180
+        },
+        "pre_peak_sec": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "post_peak_sec": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "max_clips_per_vod": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max_pipeline_capacity": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "min_clip_spacing_sec": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "min_spike_sigma": {
+          "type": "number",
+          "minimum": 0.5
+        },
+        "min_messages_per_window": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "layout": {
+          "type": "string",
+          "enum": [
+            "auto_stacked",
+            "fullscreen",
+            "split"
+          ]
+        },
+        "background_color": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$"
+        },
+        "enable_captions": {
+          "type": "boolean"
+        },
+        "whisper_model": {
+          "type": "string"
+        },
+        "default_hashtags": {
+          "type": "string"
+        }
+      }
+    },
+    "publishing_schedule": {
+      "type": "object",
+      "properties": {
+        "min_cross_account_gap_minutes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "token_expiry_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "priority_rules": {
+          "type": "object",
+          "properties": {
+            "prioritized_categories": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "deprioritized_categories": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "youtube": {
+          "type": "object",
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "shorts_per_day": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "hard_daily_ceiling": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "instagram_accounts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "slot",
+              "name",
+              "enabled"
+            ],
+            "properties": {
+              "slot": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "name": {
+                "type": "string"
+              },
+              "enabled": {
+                "type": "boolean"
+              },
+              "regular_per_day": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "trial_per_day": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "hard_daily_ceiling": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "token_expiry_date": {
+                "type": "string",
+                "format": "date"
+              }
+            }
+          }
+        }
+      }
+    },
+    "storage_governor": {
+      "type": "object",
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "max_repo_mb": {
+          "type": "integer",
+          "minimum": 100
+        },
+        "cleanup_threshold_percent": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 100
+        },
+        "aggressive_threshold_percent": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 100
+        },
+        "max_posted_archive_days": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "content_safety": {
+      "type": "object",
+      "properties": {
+        "auto_censor_nsfw": {
+          "type": "boolean"
+        },
+        "censor_mode": {
+          "type": "string",
+          "enum": [
+            "blur",
+            "cut",
+            "none"
+          ]
+        },
+        "max_nsfw_ratio_before_reject": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "auto_bleep_profanity": {
+          "type": "boolean"
+        },
+        "censor_caption_profanity": {
+          "type": "boolean"
+        }
+      }
+    },
+    "smart_editing": {
+      "type": "object",
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "speed_multiplier": {
+          "type": "number",
+          "minimum": 1
+        },
+        "min_pause_sec": {
+          "type": "number",
+          "minimum": 0.1
+        },
+        "silence_threshold_db": {
+          "type": "number",
+          "maximum": 0
+        },
+        "max_motion_threshold": {
+          "type": "number",
+          "minimum": 0
+        },
+        "show_fast_forward_badge": {
+          "type": "boolean"
+        }
+      }
+    },
+    "story_studio": {
+      "type": "object",
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "max_daily_posts": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "min_gap_hours": {
+          "type": "number",
+          "minimum": 0
+        },
+        "instagram_account_slot": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "post_24_7": {
+          "type": "boolean"
+        }
+      }
+    }
+  }
+}
