@@ -9,13 +9,11 @@
   "title": "GTA 6 NPC ROAD RAGE IS WILD \ud83d\udc80",
   "caption": "Burn couldn't believe his eyes when two random GTA 6 bikers completely wrecked each other right in front of him out of pure road rage. Have you ever seen AI crash this hard? #gta6 #gtaviral #gamingmoments #funny",
   "hook": "NPCs ARE ACTUALLY BEEFING \ud83c\udfcd\ufe0f",
-  "target_accounts": [
-    "ig_1"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_1",
   "post_to_yt": false,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 4,
   "discarded": false,
@@ -43,5 +41,6 @@
   "bleep_segments": [],
   "target": "Instagram (@solvikz) Only",
   "created_at": "2026-11-20T21:58:59.714172+00:00",
-  "timestamp": "2026-11-20T21:58:59.714188+00:00"
+  "timestamp": "2026-11-20T21:58:59.714188+00:00",
+  "instagram_url": "https://www.instagram.com/reel/DhWF-jQOawT/"
 }
