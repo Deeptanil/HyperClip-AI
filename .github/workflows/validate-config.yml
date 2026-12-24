@@ -1,0 +1,22 @@
+name: Validate Config Schema
+
+on:
+  push:
+    paths:
+      - 'config.json'
+      - 'config.schema.json'
+  pull_request:
+    paths:
+      - 'config.json'
+      - 'config.schema.json'
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install check-jsonschema
+      - run: check-jsonschema --schemafile config.schema.json config.json
