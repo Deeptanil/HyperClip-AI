@@ -1,4 +1,5 @@
 {
+  "$schema": "./config.schema.json",
   "project_name": "HyperClip AI",
   "mode": "twitch_hype",
   "disable_stickman_during_hype": true,
