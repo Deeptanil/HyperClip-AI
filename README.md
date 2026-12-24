@@ -1,4 +1,4 @@
-# ⚡ HyperClip AI // Autonomous Gaming & Stream Clipper
+![HyperClip-AI](.github/social-preview.png)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-blue.svg)](https://www.python.org/)
