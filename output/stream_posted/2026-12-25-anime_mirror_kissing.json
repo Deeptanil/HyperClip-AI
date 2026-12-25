@@ -10,13 +10,11 @@
   "title": "XQC WANTS HIS MIRROR ANIME WAIFU \ud83d\udc80\ud83e\ude9e",
   "caption": "xQc completely loses his mind while explaining his bizarre new daily routine involving his mirror and anime filters. Chat immediately spammed the weirdest reactions possible to his unhinged confession. Would you let him put your picture on his mirror? #xqc #twitchmoments #anime #justchatting",
   "hook": "ANIME MIRROR KISSING?! \ud83d\udcf8\ud83d\ude2d",
-  "target_accounts": [
-    "ig_2"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_2",
   "post_to_yt": false,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 4,
   "discarded": false,
@@ -39,5 +37,6 @@
   ],
   "target": "Instagram (@loopablez) Only",
   "created_at": "2026-12-25T01:39:25.538864+00:00",
-  "timestamp": "2026-12-25T01:39:25.538880+00:00"
+  "timestamp": "2026-12-25T01:39:25.538880+00:00",
+  "instagram_url": "https://www.instagram.com/reel/DhYmfUiJB_2/"
 }

@@ -11,14 +11,13 @@
   "caption": "Cinna completely loses her mind after a viewer drops an insane fifty gifted subs during her Christmas prep stream. Would you start crying if someone dropped a massive gift blast like that on your stream? #cinna #twitchstreamer #giftedsubs #twitchmoments",
   "hook": "50 GIFTED SUBS OUT OF NOWHERE \ud83e\udd2f",
   "target_accounts": [
-    "ig_1",
-    "youtube"
+    "ig_1"
   ],
   "assigned_ig": "ig_1",
   "post_to_yt": true,
   "post_to_ig": true,
   "posted_to_instagram": false,
-  "posted_to_youtube": false,
+  "posted_to_youtube": true,
   "priority": 4,
   "discarded": false,
   "smart_edited": false,
@@ -29,5 +28,6 @@
   "bleep_segments": [],
   "target": "Instagram (@solvikz) & YouTube",
   "created_at": "2026-12-25T16:39:13.375652+00:00",
-  "timestamp": "2026-12-25T16:39:13.375674+00:00"
+  "timestamp": "2026-12-25T16:39:13.375674+00:00",
+  "youtube_url": "https://youtube.com/shorts/f6rZMUwA6e0"
 }
