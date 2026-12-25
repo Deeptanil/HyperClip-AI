@@ -11,14 +11,13 @@
   "caption": "StableRonaldo completely fumbled a free edit and immediately tried to blame his opponent for not giving him a second. Have you ever choked a play this bad in Fortnite? #stableronaldo #fortnite #gaming #streamermoments",
   "hook": "HE THREW THE ENTIRE GAME \ud83d\ude2d",
   "target_accounts": [
-    "ig_1",
-    "youtube"
+    "ig_1"
   ],
   "assigned_ig": "ig_1",
   "post_to_yt": true,
   "post_to_ig": true,
   "posted_to_instagram": false,
-  "posted_to_youtube": false,
+  "posted_to_youtube": true,
   "priority": 4,
   "discarded": false,
   "smart_edited": false,
@@ -29,5 +28,6 @@
   "bleep_segments": [],
   "target": "Instagram (@solvikz) & YouTube",
   "created_at": "2026-12-25T01:47:36.712555+00:00",
-  "timestamp": "2026-12-25T01:47:36.712570+00:00"
+  "timestamp": "2026-12-25T01:47:36.712570+00:00",
+  "youtube_url": "https://youtube.com/shorts/toiSDLlsPtI"
 }

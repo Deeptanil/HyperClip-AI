@@ -10,13 +10,11 @@
   "title": "STABLERONALDO: HE TOLD ME NOT TO DIE \ud83d\udc80\ud83c\udfae",
   "caption": "StableRonaldo completely loses his mind mid-match after getting confusing comms from his teammate. Have you ever lost a completely winning fight because of terrible callouts? #stableronaldo #fortnite #funny #gamingmoments",
   "hook": "HE ACTUALLY TOLD ME NOT TO DIE \ud83d\ude2d",
-  "target_accounts": [
-    "ig_2"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_2",
   "post_to_yt": false,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 4,
   "discarded": false,
@@ -28,5 +26,6 @@
   "bleep_segments": [],
   "target": "Instagram (@loopablez) Only",
   "created_at": "2026-12-25T01:48:24.835860+00:00",
-  "timestamp": "2026-12-25T01:48:24.835876+00:00"
+  "timestamp": "2026-12-25T01:48:24.835876+00:00",
+  "instagram_url": "https://www.instagram.com/reel/DhXNa6sC7pe/"
 }
