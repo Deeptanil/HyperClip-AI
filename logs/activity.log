@@ -491,3 +491,7 @@
 [2026-12-25 00:49:24 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
 [2026-12-25 00:49:24 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_2_regular": "https://www.instagram.com/reel/DhWhvV1hXWj/"}, "clips_used": ["2026-11-20-first_time_playing_gta_6.mp4"], "youtube_publish_at": null}
 [2026-12-25 00:49:24 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-11-20-first_time_playing_gta_6.mp4"}
+[2026-12-25 01:37:32 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-12-25 01:37:32 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/970uu_xNFR4", "instagram_1_regular": "https://www.instagram.com/reel/DhWnO70R2xh/", "facebook_1": "https://www.facebook.com/reel/1715464393698905"}, "clips_used": ["2026-11-21-jasons_reaction_is_priceless.mp4", "2026-11-20-gta_6_payout_is_insane.mp4"], "youtube_publish_at": null}
+[2026-12-25 01:37:32 UTC] [INFO] [StorageGovernor] retain_multi_target_video: {"clip": "2026-11-21-jasons_reaction_is_priceless.mp4", "remaining_targets": ["ig_2"]}
+[2026-12-25 01:37:32 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-11-20-gta_6_payout_is_insane.mp4"}

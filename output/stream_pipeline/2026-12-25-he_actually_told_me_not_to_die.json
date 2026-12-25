@@ -1,0 +1,32 @@
+{
+  "streamer": "stableronaldo",
+  "username": "stableronaldo",
+  "vod_id": "2967957756",
+  "game": "Fortnite",
+  "peak_sec": 16467,
+  "hype_score": 129.75,
+  "z_score": 3.88,
+  "virality_score": 8.5,
+  "title": "STABLERONALDO: HE TOLD ME NOT TO DIE \ud83d\udc80\ud83c\udfae",
+  "caption": "StableRonaldo completely loses his mind mid-match after getting confusing comms from his teammate. Have you ever lost a completely winning fight because of terrible callouts? #stableronaldo #fortnite #funny #gamingmoments",
+  "hook": "HE ACTUALLY TOLD ME NOT TO DIE \ud83d\ude2d",
+  "target_accounts": [
+    "ig_2"
+  ],
+  "assigned_ig": "ig_2",
+  "post_to_yt": false,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 4,
+  "discarded": false,
+  "smart_edited": false,
+  "fast_forward_segments": [],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": false,
+  "bleep_segments": [],
+  "target": "Instagram (@loopablez) Only",
+  "created_at": "2026-12-25T01:48:24.835860+00:00",
+  "timestamp": "2026-12-25T01:48:24.835876+00:00"
+}

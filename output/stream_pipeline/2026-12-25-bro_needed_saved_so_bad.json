@@ -1,0 +1,45 @@
+{
+  "streamer": "stableronaldo",
+  "username": "stableronaldo",
+  "vod_id": "2967957756",
+  "game": "Fortnite",
+  "peak_sec": 14052,
+  "hype_score": 118.0,
+  "z_score": 3.38,
+  "virality_score": 8.5,
+  "title": "SAVING STABLERONALDO WAS A MISTAKE \ud83d\ude31",
+  "caption": "StableRonaldo completely panicked and screamed for his life while trapped in a terrible spot during an intense Fortnite match. Would you have dropped everything to save him or let him get eliminated? #stableronaldo #fortnite #funny #gamingmoments",
+  "hook": "BRO NEEDED SAVED SO BAD \ud83d\udc80",
+  "target_accounts": [
+    "ig_1",
+    "youtube"
+  ],
+  "assigned_ig": "ig_1",
+  "post_to_yt": true,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 4,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 1.5,
+      "end": 10.68,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": true,
+  "nsfw_segments": [
+    {
+      "start_sec": 0.0,
+      "end_sec": 3.6,
+      "reason": "suggestive character animation and tight clothing close-up"
+    }
+  ],
+  "profanity_bleeped": false,
+  "bleep_segments": [],
+  "target": "Instagram (@solvikz) & YouTube",
+  "created_at": "2026-12-25T01:50:03.109882+00:00",
+  "timestamp": "2026-12-25T01:50:03.109897+00:00"
+}
