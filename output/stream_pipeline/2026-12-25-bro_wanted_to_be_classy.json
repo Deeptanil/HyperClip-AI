@@ -11,14 +11,13 @@
   "caption": "Jynxzi actually considered offering his opponent a Christmas Eve draw before completely switching up on chat. Would you have shown mercy or destroyed him? #jynxzi #chess #christmas #gaming",
   "hook": "Bro wanted to be classy \ud83d\ude2d",
   "target_accounts": [
-    "ig_1",
-    "youtube"
+    "ig_1"
   ],
   "assigned_ig": "ig_1",
   "post_to_yt": true,
   "post_to_ig": true,
   "posted_to_instagram": false,
-  "posted_to_youtube": false,
+  "posted_to_youtube": true,
   "priority": 4,
   "discarded": false,
   "smart_edited": true,
@@ -35,5 +34,6 @@
   "bleep_segments": [],
   "target": "Instagram (@solvikz) & YouTube",
   "created_at": "2026-12-25T01:41:46.818477+00:00",
-  "timestamp": "2026-12-25T01:41:46.818492+00:00"
+  "timestamp": "2026-12-25T01:41:46.818492+00:00",
+  "youtube_url": "https://youtube.com/shorts/m_ouVKXXlP0"
 }
