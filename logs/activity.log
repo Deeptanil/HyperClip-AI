@@ -499,3 +499,6 @@
 [2026-12-25 07:11:11 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/toiSDLlsPtI", "instagram_2_regular": "https://www.instagram.com/reel/DhXNa6sC7pe/"}, "clips_used": ["2026-12-25-he_threw_the_entire_game.mp4", "2026-12-25-he_actually_told_me_not_to_die.mp4"], "youtube_publish_at": null}
 [2026-12-25 07:11:11 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-25-he_actually_told_me_not_to_die.mp4"}
 [2026-12-25 07:11:11 UTC] [INFO] [StorageGovernor] retain_multi_target_video: {"clip": "2026-12-25-he_threw_the_entire_game.mp4", "remaining_targets": ["ig_1"]}
+[2026-12-25 08:44:30 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-12-25 08:44:30 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_1_regular": "https://www.instagram.com/reel/DhXYGAopd6K/", "facebook_1": "https://www.facebook.com/reel/2170245050519662"}, "clips_used": ["2026-12-25-he_threw_the_entire_game.mp4"], "youtube_publish_at": null}
+[2026-12-25 08:44:30 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-25-he_threw_the_entire_game.mp4"}
