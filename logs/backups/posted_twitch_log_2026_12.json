@@ -2939,5 +2939,22 @@
       "2026-12-25-bro_wanted_to_be_classy.mp4",
       "2026-12-25-she_meant_crunk.mp4"
     ]
+  },
+  {
+    "timestamp": "2026-12-25T16:20:56.541070+00:00",
+    "uploads": {
+      "instagram_1_regular": "https://www.instagram.com/reel/DhYMav-KQe4/",
+      "facebook_1": "https://www.facebook.com/reel/1612275010923906"
+    },
+    "upload_clip_map": {
+      "instagram_1_regular": "2026-12-25-bro_wanted_to_be_classy.mp4",
+      "facebook_1": "2026-12-25-bro_wanted_to_be_classy.mp4"
+    },
+    "upload_captions": {
+      "instagram_1_regular": "Jynxzi actually considered offering his opponent a Christmas Eve draw before completely switching up on chat. Would you have shown mercy or destroyed him? #jynxzi #chess #christmas #gaming"
+    },
+    "clips_used": [
+      "2026-12-25-bro_wanted_to_be_classy.mp4"
+    ]
   }
 ]
