@@ -9,13 +9,11 @@
   "title": "WORST GTA DRIVER ALIVE \ud83d\udc80\ud83d\ude98",
   "caption": "Kai Cenat completely loses control of his car on his very first day playing GTA 6 and panics mid-crash. Would you trust him behind the wheel in real life? #KaiCenat #GTA6 #Gaming #Funny",
   "hook": "HE CANNOT DRIVE \ud83d\ude2d",
-  "target_accounts": [
-    "ig_1"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_1",
   "post_to_yt": false,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 4,
   "discarded": false,
@@ -48,5 +46,6 @@
   "bleep_segments": [],
   "target": "Instagram (@solvikz) Only",
   "created_at": "2026-11-20T21:37:13.263263+00:00",
-  "timestamp": "2026-11-20T21:37:13.263279+00:00"
+  "timestamp": "2026-11-20T21:37:13.263279+00:00",
+  "instagram_url": "https://www.instagram.com/reel/DhZZhypBbz0/"
 }

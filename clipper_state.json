@@ -1493,11 +1493,15 @@
       "clipped_peaks": []
     },
     "2968793856": {
-      "last_scanned_sec": 12390,
+      "last_scanned_sec": 15091,
       "clipped_peaks": [
         11397,
         11827
       ]
+    },
+    "2968940328": {
+      "last_scanned_sec": 6360,
+      "clipped_peaks": []
     }
   },
   "yt_toggle": false

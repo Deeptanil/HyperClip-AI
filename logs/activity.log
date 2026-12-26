@@ -520,3 +520,6 @@
 [2026-12-26 01:36:41 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/j3rsOcAItmI", "instagram_2_regular": "https://www.instagram.com/reel/DhZL7xDAwVL/", "facebook_2": "https://www.facebook.com/reel/1749624903254944"}, "clips_used": ["2026-11-21-she_vanished_into_thin_air.mp4", "2026-11-20-bro_is_not_making_the_flight.mp4"], "youtube_publish_at": null}
 [2026-12-26 01:36:41 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-11-20-bro_is_not_making_the_flight.mp4"}
 [2026-12-26 01:36:41 UTC] [INFO] [StorageGovernor] retain_multi_target_video: {"clip": "2026-11-21-she_vanished_into_thin_air.mp4", "remaining_targets": ["ig_2"]}
+[2026-12-26 03:35:21 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-12-26 03:35:21 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_1_regular": "https://www.instagram.com/reel/DhZZhypBbz0/"}, "clips_used": ["2026-11-21-he_cannot_drive.mp4"], "youtube_publish_at": null}
+[2026-12-26 03:35:21 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-11-21-he_cannot_drive.mp4"}
