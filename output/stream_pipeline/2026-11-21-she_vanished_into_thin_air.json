@@ -10,14 +10,13 @@
   "caption": "Kai Cenat was minding his business playing early access GTA 6 when an NPC straight up glitched out of existence mid-conversation. Have you ever seen a bug this insane in a brand new game? #GTA6 #KaiCenat #GamingMoments #Glitch",
   "hook": "SHE VANISHED INTO THIN AIR \ud83d\ude2d",
   "target_accounts": [
-    "ig_2",
-    "youtube"
+    "ig_2"
   ],
   "assigned_ig": "ig_2",
   "post_to_yt": true,
   "post_to_ig": true,
   "posted_to_instagram": false,
-  "posted_to_youtube": false,
+  "posted_to_youtube": true,
   "priority": 4,
   "discarded": false,
   "smart_edited": true,
@@ -49,5 +48,6 @@
   ],
   "target": "Instagram (@loopablez) & YouTube",
   "created_at": "2026-11-21T00:18:21.646136+00:00",
-  "timestamp": "2026-11-21T00:18:21.646156+00:00"
+  "timestamp": "2026-11-21T00:18:21.646156+00:00",
+  "youtube_url": "https://youtube.com/shorts/j3rsOcAItmI"
 }

@@ -9,13 +9,11 @@
   "title": "WORST PILOT IN GTA 6 HISTORY \u2708\ufe0f\ud83d\udc80",
   "caption": "Jynxzi tries to flex his flying skills in GTA 6 for the very first time, immediately crashing out and panicking over the controls. Would you trust him to fly your plane? #gta6 #jynxzi #gaming #funny",
   "hook": "Bro is NOT making the flight \ud83d\ude2d",
-  "target_accounts": [
-    "ig_2"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_2",
   "post_to_yt": false,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 4,
   "discarded": false,
@@ -43,5 +41,6 @@
   "bleep_segments": [],
   "target": "Instagram (@loopablez) Only",
   "created_at": "2026-11-20T13:46:12.634210+00:00",
-  "timestamp": "2026-11-20T13:46:12.634225+00:00"
+  "timestamp": "2026-11-20T13:46:12.634225+00:00",
+  "instagram_url": "https://www.instagram.com/reel/DhZL7xDAwVL/"
 }
