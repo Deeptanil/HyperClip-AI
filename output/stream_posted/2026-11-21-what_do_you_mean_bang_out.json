@@ -9,13 +9,11 @@
   "title": "JASONTHEWEEN GOT CAUGHT OFF GUARD IN GTA 6 \ud83d\udc80",
   "caption": "Jason completely loses his mind after hearing some wild NPC dialogue while exploring the streets of GTA 6. Have you run into any crazy interactions in the game yet? #jasontheween #gta6 #gtavi #funny",
   "hook": "WHAT DO YOU MEAN BANG OUT?! \ud83d\ude2d",
-  "target_accounts": [
-    "ig_1"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_1",
   "post_to_yt": false,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 4,
   "discarded": false,
@@ -38,5 +36,6 @@
   ],
   "target": "Instagram (@solvikz) Only",
   "created_at": "2026-11-21T00:35:22.327892+00:00",
-  "timestamp": "2026-11-21T00:35:22.327912+00:00"
+  "timestamp": "2026-11-21T00:35:22.327912+00:00",
+  "instagram_url": "https://www.instagram.com/reel/DhaJ1GNTOyJ/"
 }
