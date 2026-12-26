@@ -1500,8 +1500,10 @@
       ]
     },
     "2968940328": {
-      "last_scanned_sec": 23502,
-      "clipped_peaks": []
+      "last_scanned_sec": 24151,
+      "clipped_peaks": [
+        24097
+      ]
     }
   },
   "yt_toggle": false

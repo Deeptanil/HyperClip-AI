@@ -9,13 +9,11 @@
   "title": "THEY TRIED TO SET US UP! \ud83d\udc80\ud83d\ude97",
   "caption": "Kai Cenat found himself in a sketchy drive-by setup during his very first playthrough and instantly started plotting revenge. Would you have trusted the homies or opened fire right away? #KaiCenat #GTA6 #GamingMoments #FunnyStreamer",
   "hook": "BRO GOT AMBUSHED IN GTA 6! \ud83d\ude2d",
-  "target_accounts": [
-    "ig_2"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_2",
   "post_to_yt": true,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": true,
   "priority": 4,
   "discarded": false,
@@ -43,5 +41,6 @@
   "target": "Instagram (@loopablez) & YouTube",
   "created_at": "2026-11-20T04:38:30.399196+00:00",
   "timestamp": "2026-11-20T04:38:30.399215+00:00",
-  "youtube_url": "https://youtube.com/shorts/kFs4IPzfQaU"
+  "youtube_url": "https://youtube.com/shorts/kFs4IPzfQaU",
+  "instagram_url": "https://www.instagram.com/reel/Dhao2ULgbXD/"
 }
