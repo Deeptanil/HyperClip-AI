@@ -1504,6 +1504,14 @@
       "clipped_peaks": [
         24097
       ]
+    },
+    "2969510108": {
+      "last_scanned_sec": 6186,
+      "clipped_peaks": [
+        5727,
+        5237,
+        6107
+      ]
     }
   },
   "yt_toggle": false
