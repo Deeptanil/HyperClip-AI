@@ -9,13 +9,11 @@
   "title": "HIT THE JACKPOT ON GTA 6 \ud83c\udfb0",
   "caption": "Kai Cenat completely loses his mind after pulling off an insane, impossible driving stunt on the brand new GTA 6 map. Would you have crashed right away? #GTA6 #KaiCenat #GamingMoments #ViralGaming",
   "hook": "HE ACTUALLY HIT IT! \ud83e\udd2f",
-  "target_accounts": [
-    "ig_2"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_2",
   "post_to_yt": true,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": true,
   "priority": 4,
   "discarded": false,
@@ -39,5 +37,6 @@
   "target": "Instagram (@loopablez) & YouTube",
   "created_at": "2026-11-20T21:36:02.577816+00:00",
   "timestamp": "2026-11-20T21:36:02.577833+00:00",
-  "youtube_url": "https://youtube.com/shorts/wPYmPYSw620"
+  "youtube_url": "https://youtube.com/shorts/wPYmPYSw620",
+  "instagram_url": "https://www.instagram.com/reel/DhZ6LmJI4-G/"
 }

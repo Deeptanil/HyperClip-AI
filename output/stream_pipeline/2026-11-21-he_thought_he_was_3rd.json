@@ -10,14 +10,13 @@
   "caption": "Burn completely lost track of his position in the race and went absolute ballistic when he found out two more racers were still ahead of him. Would you have raged this hard after miscounting? #gta6 #gta6clips #rage #gamingmoments",
   "hook": "HE THOUGHT HE WAS 3RD \ud83d\ude2d",
   "target_accounts": [
-    "ig_2",
-    "youtube"
+    "ig_2"
   ],
   "assigned_ig": "ig_2",
   "post_to_yt": true,
   "post_to_ig": true,
   "posted_to_instagram": false,
-  "posted_to_youtube": false,
+  "posted_to_youtube": true,
   "priority": 4,
   "discarded": false,
   "smart_edited": true,
@@ -49,5 +48,6 @@
   "bleep_segments": [],
   "target": "Instagram (@loopablez) & YouTube",
   "created_at": "2026-11-20T22:00:42.327271+00:00",
-  "timestamp": "2026-11-20T22:00:42.327286+00:00"
+  "timestamp": "2026-11-20T22:00:42.327286+00:00",
+  "youtube_url": "https://youtube.com/shorts/6bc0alAxbj4"
 }
