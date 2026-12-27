@@ -1,0 +1,48 @@
+{
+  "streamer": "xQc",
+  "username": "xqc",
+  "vod_id": "2969723826",
+  "game": "Just Chatting",
+  "peak_sec": 22407,
+  "hype_score": 179.5,
+  "z_score": 3.34,
+  "virality_score": 8.5,
+  "title": "xQc BECOMES A FULL ON ARMS DEALER \ud83d\udc80",
+  "caption": "Chat got genuinely concerned after xQc started plotting out a secret room filled with illegal weapons and heavy artillery. Would you buy gear from his sketchy underground armory? #xqc #justchatting #twitchmoments #funny",
+  "hook": "Bro went full Breaking Bad \ud83d\ude2d",
+  "target_accounts": [
+    "ig_2"
+  ],
+  "assigned_ig": "ig_2",
+  "post_to_yt": false,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 4,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 5.54,
+      "end": 10.63,
+      "speed": 3.0
+    },
+    {
+      "start": 12.28,
+      "end": 14.56,
+      "speed": 3.0
+    },
+    {
+      "start": 17.34,
+      "end": 19.03,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": false,
+  "bleep_segments": [],
+  "target": "Instagram (@loopablez) Only",
+  "created_at": "2026-12-27T10:02:49.270626+00:00",
+  "timestamp": "2026-12-27T10:02:49.270641+00:00"
+}
