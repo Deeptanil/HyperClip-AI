@@ -1,0 +1,43 @@
+{
+  "streamer": "Jynxzi",
+  "username": "jynxzi",
+  "vod_id": "2969510108",
+  "game": "Rainbow Six Siege",
+  "peak_sec": 17852,
+  "hype_score": 210.25,
+  "z_score": 4.08,
+  "virality_score": 8.5,
+  "title": "JYNXZI LOSES IT OVER TEXTURE \ud83d\udc80\ud83d\udd25",
+  "caption": "Jynxzi completely snaps during a chaotic viewer submission, screaming at the top of his lungs after seeing a wildly unexpected texture. Would you have survived this absolute jumpscare? #jynxzi #rainbowsixsiege #r6clips #gamingmoments",
+  "hook": "HE ACTUALLY LOST HIS MIND \ud83d\ude2d",
+  "target_accounts": [
+    "ig_1"
+  ],
+  "assigned_ig": "ig_1",
+  "post_to_yt": false,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 4,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 11.36,
+      "end": 19.03,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": true,
+  "bleep_segments": [
+    [
+      4.16,
+      4.68
+    ]
+  ],
+  "target": "Instagram (@solvikz) Only",
+  "created_at": "2026-12-27T02:56:12.842457+00:00",
+  "timestamp": "2026-12-27T02:56:12.842472+00:00"
+}

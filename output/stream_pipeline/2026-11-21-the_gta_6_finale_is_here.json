@@ -10,14 +10,13 @@
   "caption": "Kai Cenat just reached the emotional climax of GTA 6 and the hype in the room is absolutely unreal. After hours of grinding, he finally secured the safe house and reunited with his son in the game. Would you have reacted the same way to this ending? #KaiCenat #GTA6 #GamingMoments #StreamerHighlights",
   "hook": "THE GTA 6 FINALE IS HERE! \ud83d\udea8",
   "target_accounts": [
-    "ig_2",
-    "youtube"
+    "ig_2"
   ],
   "assigned_ig": "ig_2",
   "post_to_yt": true,
   "post_to_ig": true,
   "posted_to_instagram": false,
-  "posted_to_youtube": false,
+  "posted_to_youtube": true,
   "priority": 4,
   "discarded": false,
   "smart_edited": true,
@@ -44,5 +43,6 @@
   "bleep_segments": [],
   "target": "Instagram (@loopablez) & YouTube",
   "created_at": "2026-11-21T17:51:46.515482+00:00",
-  "timestamp": "2026-11-21T17:51:46.515499+00:00"
+  "timestamp": "2026-11-21T17:51:46.515499+00:00",
+  "youtube_url": "https://youtube.com/shorts/K43J_-qQlBE"
 }
