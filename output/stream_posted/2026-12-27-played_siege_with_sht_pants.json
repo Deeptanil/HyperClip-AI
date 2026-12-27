@@ -10,13 +10,11 @@
   "title": "JYNXZI: I PLAYED A RANKED MATCH WITH SH*T IN MY PANTS \ud83d\udc80",
   "caption": "Jynxzi revealed he literally had to finish a high-stakes Rainbow Six Siege match halfway through wiping after an emergency bathroom trip. He still top-fragged while holding it in, proving he will literally risk it all for the W. Would you have left the match or played through it? #jynxzi #rainbowsixsiege #r6 #gamingmoments",
   "hook": "PLAYED SIEGE WITH SH*T PANTS \ud83e\udd22",
-  "target_accounts": [
-    "ig_2"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_2",
   "post_to_yt": true,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": true,
   "priority": 5,
   "discarded": false,
@@ -40,5 +38,6 @@
   "target": "Instagram (@loopablez) & YouTube",
   "created_at": "2026-12-27T02:55:23.136693+00:00",
   "timestamp": "2026-12-27T02:55:23.136711+00:00",
-  "youtube_url": "https://youtube.com/shorts/t0ZTHbvIAAU"
+  "youtube_url": "https://youtube.com/shorts/t0ZTHbvIAAU",
+  "instagram_url": "https://www.instagram.com/reel/DhdZfv7gzBX/"
 }
