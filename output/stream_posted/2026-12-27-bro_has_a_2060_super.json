@@ -10,13 +10,11 @@
   "title": "LACY: ROASTING HIS OWN CHRISTMAS PC \ud83d\udc80",
   "caption": "Lacy tries to flex his brand new Christmas setup only to realize his graphics card is shockingly mid. Would you still game on a 2060 Super today? #lacy #twitch #gaming #pcmr",
   "hook": "BRO HAS A 2060 SUPER \ud83d\ude2d",
-  "target_accounts": [
-    "ig_2"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_2",
   "post_to_yt": true,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": true,
   "priority": 4,
   "discarded": false,
@@ -35,5 +33,6 @@
   "target": "Instagram (@loopablez) & YouTube",
   "created_at": "2026-12-27T03:03:43.612586+00:00",
   "timestamp": "2026-12-27T03:03:43.612601+00:00",
-  "youtube_url": "https://youtube.com/shorts/s90W669SgNI"
+  "youtube_url": "https://youtube.com/shorts/s90W669SgNI",
+  "instagram_url": "https://www.instagram.com/reel/DhgTDTpJY0l/"
 }

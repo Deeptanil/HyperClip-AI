@@ -3288,5 +3288,22 @@
       "2026-12-27-he_actually_lost_it.mp4",
       "2026-12-28-bro_saw_the_impossible.mp4"
     ]
+  },
+  {
+    "timestamp": "2026-12-28T19:52:49.888821+00:00",
+    "uploads": {
+      "instagram_2_regular": "https://www.instagram.com/reel/DhgTDTpJY0l/",
+      "facebook_2": "https://www.facebook.com/reel/1152847981080613"
+    },
+    "upload_clip_map": {
+      "instagram_2_regular": "2026-12-27-bro_has_a_2060_super.mp4",
+      "facebook_2": "2026-12-27-bro_has_a_2060_super.mp4"
+    },
+    "upload_captions": {
+      "instagram_2_regular": "Lacy tries to flex his brand new Christmas setup only to realize his graphics card is shockingly mid. Would you still game on a 2060 Super today? #lacy #twitch #gaming #pcmr"
+    },
+    "clips_used": [
+      "2026-12-27-bro_has_a_2060_super.mp4"
+    ]
   }
 ]
