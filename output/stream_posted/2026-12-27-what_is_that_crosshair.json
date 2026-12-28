@@ -10,13 +10,11 @@
   "title": "CLIX LOST HIS MIND OVER THIS GLITCH \ud83d\udc80",
   "caption": "Clix completely loses it mid-match after witnessing the most bizarre crosshair glitch and massive loot drop ever. Would you have hit that shot or panicked like he did? #Fortnite #Clix #GamingMoments #Streamer",
   "hook": "WHAT IS THAT CROSSHAIR?! \ud83d\ude33",
-  "target_accounts": [
-    "ig_2"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_2",
   "post_to_yt": false,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 5,
   "discarded": false,
@@ -34,5 +32,6 @@
   "bleep_segments": [],
   "target": "Instagram (@loopablez) Only",
   "created_at": "2026-12-27T02:49:19.170534+00:00",
-  "timestamp": "2026-12-27T02:49:19.170550+00:00"
+  "timestamp": "2026-12-27T02:49:19.170550+00:00",
+  "instagram_url": "https://www.instagram.com/reel/DheRflbyv-9/"
 }
