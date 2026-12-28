@@ -10,13 +10,11 @@
   "title": "LACY ABSOLUTELY YEETS HER BROTHER \ud83d\udc80",
   "caption": "Lacy completely lost her mind and decided to launch her brother across the room for no reason. Have you ever had a sibling moment this chaotic? #lacy #streamerfails #chaotic #siblinggoals",
   "hook": "WHY DID SHE DO THAT? \ud83d\ude2d",
-  "target_accounts": [
-    "ig_2"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_2",
   "post_to_yt": false,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 5,
   "discarded": false,
@@ -34,5 +32,6 @@
   "bleep_segments": [],
   "target": "Instagram (@loopablez) Only",
   "created_at": "2026-12-27T10:11:14.230498+00:00",
-  "timestamp": "2026-12-27T10:11:14.230514+00:00"
+  "timestamp": "2026-12-27T10:11:14.230514+00:00",
+  "instagram_url": "https://www.instagram.com/reel/DhfHAbdAUa0/"
 }

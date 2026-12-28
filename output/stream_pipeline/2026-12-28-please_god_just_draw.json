@@ -1,0 +1,44 @@
+{
+  "streamer": "Jynxzi",
+  "username": "jynxzi",
+  "vod_id": "2970590878",
+  "game": "Chess",
+  "peak_sec": 10082,
+  "hype_score": 218.5,
+  "z_score": 3.1,
+  "virality_score": 8.5,
+  "title": "JYNXZI: BEGGING FOR A DRAW IN CHESS \ud83d\udc80",
+  "caption": "Jynxzi was one game away from hitting his elo milestone when he completely lost his mind and started begging his opponent for a stalemate. Would you fold and grant him the draw or finish him? #jynxzi #chess #gaming #funny",
+  "hook": "PLEASE GOD JUST DRAW \ud83d\ude2d",
+  "target_accounts": [
+    "ig_2",
+    "youtube"
+  ],
+  "assigned_ig": "ig_2",
+  "post_to_yt": true,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 4,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 7.56,
+      "end": 9.7,
+      "speed": 3.0
+    },
+    {
+      "start": 11.62,
+      "end": 19.03,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": false,
+  "bleep_segments": [],
+  "target": "Instagram (@loopablez) & YouTube",
+  "created_at": "2026-12-28T09:14:58.001206+00:00",
+  "timestamp": "2026-12-28T09:14:58.001228+00:00"
+}
