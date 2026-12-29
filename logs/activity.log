@@ -594,3 +594,6 @@
 [2026-12-29 16:52:45 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
 [2026-12-29 16:52:45 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/av3-bUxF59I", "instagram_1_regular": "https://www.instagram.com/reel/DhijKTBoxXj/"}, "clips_used": ["2026-12-29-he_finally_snapped.mp4", "2026-12-29-he_finally_snapped.mp4"], "youtube_publish_at": null}
 [2026-12-29 16:52:46 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-29-he_finally_snapped.mp4"}
+[2026-12-29 18:38:49 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-12-29 18:38:49 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_2_regular": "https://www.instagram.com/reel/DhivTANtMSd/", "facebook_2": "https://www.facebook.com/reel/1913571263019657"}, "clips_used": ["2026-12-27-he_actually_threw_the_round.mp4"], "youtube_publish_at": null}
+[2026-12-29 18:38:50 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-27-he_actually_threw_the_round.mp4"}
