@@ -10,13 +10,11 @@
   "title": "CLIX: I'M A FREAKIN HYPOCRITE RIGHT NOW \ud83d\udc80",
   "caption": "Clix completely exposes himself mid-match after instantly dying to some random kids he just called unserious. Have you ever instantly regretted calling someone trash right before getting deleted? #Fortnite #Clix #GamingMoments #StreamerFails",
   "hook": "I AM A HUGE HYPOCRITE \ud83d\ude2d",
-  "target_accounts": [
-    "ig_2"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_2",
   "post_to_yt": true,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": true,
   "priority": 4,
   "discarded": false,
@@ -40,5 +38,6 @@
   "target": "Instagram (@loopablez) & YouTube",
   "created_at": "2026-12-27T02:52:37.332946+00:00",
   "timestamp": "2026-12-27T02:52:37.332963+00:00",
-  "youtube_url": "https://youtube.com/shorts/qwJmcOi6gu8"
+  "youtube_url": "https://youtube.com/shorts/qwJmcOi6gu8",
+  "instagram_url": "https://www.instagram.com/reel/DhhDeSfBrdc/"
 }
