@@ -1,0 +1,37 @@
+{
+  "streamer": "Clix",
+  "username": "clix",
+  "vod_id": "2971554887",
+  "game": "Fortnite",
+  "peak_sec": 7152,
+  "hype_score": 86.25,
+  "z_score": 3.76,
+  "virality_score": 8.5,
+  "title": "CLIX: SUCCESS DOESNT FIX EVERYTHING BRO \ud83d\udc94\ud83d\ude2d",
+  "caption": "Clix opens up mid-stream about how having all the success in the world still leaves you wanting that one missing piece. It's a surprisingly deep and emotional reality check from the grind. What's the one thing you're chasing right now? #clix #fortnite #streamermoments #relatable",
+  "hook": "HAVING IT ALL MEANS NOTHING \ud83d\udc80",
+  "target_accounts": [
+    "ig_1"
+  ],
+  "assigned_ig": "ig_1",
+  "post_to_yt": false,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 4,
+  "discarded": false,
+  "smart_edited": false,
+  "fast_forward_segments": [],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": true,
+  "bleep_segments": [
+    [
+      4.0,
+      4.7
+    ]
+  ],
+  "target": "Instagram (@solvikz) Only",
+  "created_at": "2026-12-29T08:56:43.933973+00:00",
+  "timestamp": "2026-12-29T08:56:43.933987+00:00"
+}

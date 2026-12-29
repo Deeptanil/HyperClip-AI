@@ -584,3 +584,7 @@
 [2026-12-29 02:56:54 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
 [2026-12-29 02:56:54 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_2_regular": "https://www.instagram.com/reel/DhhDeSfBrdc/", "facebook_2": "https://www.facebook.com/reel/3026955081008134"}, "clips_used": ["2026-12-27-i_am_a_huge_hypocrite.mp4"], "youtube_publish_at": null}
 [2026-12-29 02:56:55 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-27-i_am_a_huge_hypocrite.mp4"}
+[2026-12-29 08:55:14 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-12-29 08:55:14 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/BC1Ghu2S6r8", "instagram_1_regular": "https://www.instagram.com/reel/Dhhsg5oBDDY/"}, "clips_used": ["2026-12-27-running_away_the_whole_game.mp4", "2026-12-27-he_actually_lost_it.mp4"], "youtube_publish_at": null}
+[2026-12-29 08:55:15 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-27-he_actually_lost_it.mp4"}
+[2026-12-29 08:55:15 UTC] [INFO] [StorageGovernor] retain_multi_target_video: {"clip": "2026-12-27-running_away_the_whole_game.mp4", "remaining_targets": ["ig_1"]}
