@@ -10,15 +10,12 @@
   "title": "CINNA: MUSTARD IS ACTUALLY A GOD TIER SNACK HACK \ud83c\udf2d\ud83d\udd25",
   "caption": "Cinna completely stops unboxing fan mail to passionately explain why adding dijon mustard to your snacks is a game-changing culinary masterclass, only to get interrupted by a massive gifted sub blast. Have you ever tried this elite food combo? #cinna #twitchstreamer #foodhacks #streamermoments",
   "hook": "UNIRONICALLY ELEVATED YOUR SNACKS \ud83e\udd2f",
-  "target_accounts": [
-    "ig_1",
-    "youtube"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_1",
   "post_to_yt": true,
   "post_to_ig": true,
-  "posted_to_instagram": false,
-  "posted_to_youtube": false,
+  "posted_to_instagram": true,
+  "posted_to_youtube": true,
   "priority": 5,
   "discarded": false,
   "smart_edited": true,
@@ -40,5 +37,7 @@
   "bleep_segments": [],
   "target": "Instagram (@solvikz) & YouTube",
   "created_at": "2026-12-29T08:58:09.034270+00:00",
-  "timestamp": "2026-12-29T08:58:09.034284+00:00"
+  "timestamp": "2026-12-29T08:58:09.034284+00:00",
+  "youtube_url": "https://youtube.com/shorts/gTdtTlKM8sM",
+  "instagram_url": "https://www.instagram.com/reel/DhjJ84TC0bt/"
 }

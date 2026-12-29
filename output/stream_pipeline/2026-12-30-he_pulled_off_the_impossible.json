@@ -1,0 +1,48 @@
+{
+  "streamer": "Jynxzi",
+  "username": "jynxzi",
+  "vod_id": "2972459424",
+  "game": "Just Chatting",
+  "peak_sec": 6197,
+  "hype_score": 188.75,
+  "z_score": 4.58,
+  "virality_score": 8.5,
+  "title": "THE JYNXZI GAMBIT ACTUALLY WORKED \u265f\ufe0f\ud83d\udd25",
+  "caption": "Jynxzi actually pulled off a miracle chess win using his own made-up strategy and lost his mind celebrating. Would you ever trust him to teach you how to play chess? #jynxzi #chess #gaming #funny",
+  "hook": "HE PULLED OFF THE IMPOSSIBLE \ud83d\udc80",
+  "target_accounts": [
+    "ig_2"
+  ],
+  "assigned_ig": "ig_2",
+  "post_to_yt": false,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 5,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 3.77,
+      "end": 5.36,
+      "speed": 3.0
+    },
+    {
+      "start": 6.62,
+      "end": 9.59,
+      "speed": 3.0
+    },
+    {
+      "start": 16.43,
+      "end": 18.24,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": false,
+  "bleep_segments": [],
+  "target": "Instagram (@loopablez) Only",
+  "created_at": "2026-12-29T22:33:57.810605+00:00",
+  "timestamp": "2026-12-29T22:33:57.810622+00:00"
+}

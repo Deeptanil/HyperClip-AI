@@ -1,0 +1,38 @@
+{
+  "streamer": "Clix",
+  "username": "clix",
+  "vod_id": "2972524201",
+  "game": "Fortnite",
+  "peak_sec": 1947,
+  "hype_score": 150.75,
+  "z_score": 3.72,
+  "virality_score": 8.8,
+  "title": "CLIX UNHINGED DESK INCIDENT \ud83d\udc80",
+  "caption": "Clix completely loses his train of thought mid-stream while trying to explain how a completely random distraction was ruining his competitive fragging abilities. Would you still lock in and drop a 20-blast after this? #clix #fortnite #streamermoments #gaming",
+  "hook": "HIS AIM GOT RUINED \ud83d\ude2d",
+  "target_accounts": [
+    "ig_1",
+    "youtube"
+  ],
+  "assigned_ig": "ig_1",
+  "post_to_yt": true,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 4,
+  "discarded": false,
+  "smart_edited": false,
+  "fast_forward_segments": [],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": true,
+  "bleep_segments": [
+    [
+      3.36,
+      3.7
+    ]
+  ],
+  "target": "Instagram (@solvikz) & YouTube",
+  "created_at": "2026-12-29T22:33:00.969242+00:00",
+  "timestamp": "2026-12-29T22:33:00.969261+00:00"
+}

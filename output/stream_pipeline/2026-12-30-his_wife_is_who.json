@@ -1,0 +1,47 @@
+{
+  "streamer": "Clix",
+  "username": "clix",
+  "vod_id": "2972524201",
+  "game": "Fortnite",
+  "peak_sec": 1572,
+  "hype_score": 166.75,
+  "z_score": 4.28,
+  "virality_score": 8.5,
+  "title": "CLIX FINDS OUT THE TRUTH \ud83d\udc80\ud83d\ude2d",
+  "caption": "Clix completely loses his mind mid-stream after making a shocking discovery about his teammate. Have you ever been trolled this hard in a lobby? #Clix #Fortnite #FunnyMoments #Streamer",
+  "hook": "HIS WIFE IS WHO?! \ud83d\udc80",
+  "target_accounts": [
+    "ig_2"
+  ],
+  "assigned_ig": "ig_2",
+  "post_to_yt": false,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 4,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 3.22,
+      "end": 13.56,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": true,
+  "bleep_segments": [
+    [
+      6.48,
+      7.94
+    ],
+    [
+      11.12,
+      11.58
+    ]
+  ],
+  "target": "Instagram (@loopablez) Only",
+  "created_at": "2026-12-29T22:32:29.598223+00:00",
+  "timestamp": "2026-12-29T22:32:29.598239+00:00"
+}
