@@ -10,13 +10,11 @@
   "title": "JYNXZI LOSES HIS MIND LOSING ELO \ud83d\udc80",
   "caption": "Jynxzi was completely convinced he was dominating his ranked match until a disastrous round completely ruined his vibe. How many matches do you think it took him to recover this lost elo? #jynxzi #rainbowsixsiege #r6 #gamingmoments",
   "hook": "BRO REALLY THOUGHT HE WAS HIM \ud83d\ude2d",
-  "target_accounts": [
-    "ig_1"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_1",
   "post_to_yt": false,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 4,
   "discarded": false,
@@ -39,5 +37,6 @@
   ],
   "target": "Instagram (@solvikz) Only",
   "created_at": "2026-12-27T03:00:45.739521+00:00",
-  "timestamp": "2026-12-27T03:00:45.739536+00:00"
+  "timestamp": "2026-12-27T03:00:45.739536+00:00",
+  "instagram_url": "https://www.instagram.com/reel/Dhg7-mgtUKn/"
 }

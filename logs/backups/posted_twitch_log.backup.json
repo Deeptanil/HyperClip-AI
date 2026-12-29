@@ -3305,5 +3305,24 @@
     "clips_used": [
       "2026-12-27-bro_has_a_2060_super.mp4"
     ]
+  },
+  {
+    "timestamp": "2026-12-29T01:50:25.485699+00:00",
+    "uploads": {
+      "youtube": "https://youtube.com/shorts/iyKp0pvueVs",
+      "instagram_1_regular": "https://www.instagram.com/reel/Dhg7-mgtUKn/"
+    },
+    "upload_clip_map": {
+      "youtube": "2026-12-27-what_is_a_utf_json.mp4",
+      "instagram_1_regular": "2026-12-27-bro_really_thought_he_was_him.mp4"
+    },
+    "upload_captions": {
+      "youtube": "xQc completely short-circuits his brain trying to figure out basic coding terms while attempting to manage files live on stream. Have you ever seen someone look this lost trying to use a computer? #xqc #twitchmoments #coding #funny",
+      "instagram_1_regular": "Jynxzi was completely convinced he was dominating his ranked match until a disastrous round completely ruined his vibe. How many matches do you think it took him to recover this lost elo? #jynxzi #rainbowsixsiege #r6 #gamingmoments"
+    },
+    "clips_used": [
+      "2026-12-27-what_is_a_utf_json.mp4",
+      "2026-12-27-bro_really_thought_he_was_him.mp4"
+    ]
   }
 ]
