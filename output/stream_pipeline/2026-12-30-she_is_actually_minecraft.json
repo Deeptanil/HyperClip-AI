@@ -11,14 +11,13 @@
   "caption": "Cinna completely short-circuits on stream and accidentally compares herself to a block game out of nowhere. What is going on inside her head? \ud83d\ude02 Drop a comment below! #cinna #twitchstreamer #funnyclips #justchatting",
   "hook": "SHE IS ACTUALLY MINECRAFT \ud83d\udc80",
   "target_accounts": [
-    "ig_2",
-    "youtube"
+    "ig_2"
   ],
   "assigned_ig": "ig_2",
   "post_to_yt": true,
   "post_to_ig": true,
   "posted_to_instagram": false,
-  "posted_to_youtube": false,
+  "posted_to_youtube": true,
   "priority": 5,
   "discarded": false,
   "smart_edited": true,
@@ -40,5 +39,6 @@
   ],
   "target": "Instagram (@loopablez) & YouTube",
   "created_at": "2026-12-30T17:44:06.972000+00:00",
-  "timestamp": "2026-12-30T17:44:06.972037+00:00"
+  "timestamp": "2026-12-30T17:44:06.972037+00:00",
+  "youtube_url": "https://youtube.com/shorts/wiyv7FehOe8"
 }

@@ -10,13 +10,11 @@
   "title": "JYNXZI LOSES HIS MIND OVER CHESS \u265f\ufe0f\ud83d\ude02",
   "caption": "Jynxzi hits absolute rock bottom trying to figure out a rook endgame and completely melts down on stream. Can someone please teach this man how to play chess before he breaks his setup? #jynxzi #chess #gaming #rage",
   "hook": "HOW DO I PROGRESS?! \ud83d\ude2d\u265f\ufe0f",
-  "target_accounts": [
-    "ig_1"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_1",
   "post_to_yt": false,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 5,
   "discarded": false,
@@ -49,5 +47,6 @@
   ],
   "target": "Instagram (@solvikz) Only",
   "created_at": "2026-12-30T17:43:28.031363+00:00",
-  "timestamp": "2026-12-30T17:43:28.031380+00:00"
+  "timestamp": "2026-12-30T17:43:28.031380+00:00",
+  "instagram_url": "https://www.instagram.com/reel/DhlosNNBYs2/"
 }
