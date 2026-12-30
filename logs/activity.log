@@ -600,3 +600,6 @@
 [2026-12-29 22:31:42 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
 [2026-12-29 22:31:42 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/gTdtTlKM8sM", "instagram_1_regular": "https://www.instagram.com/reel/DhjJ84TC0bt/"}, "clips_used": ["2026-12-29-unironically_elevated_your_snacks.mp4", "2026-12-29-unironically_elevated_your_snacks.mp4"], "youtube_publish_at": null}
 [2026-12-29 22:31:43 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-29-unironically_elevated_your_snacks.mp4"}
+[2026-12-30 00:15:30 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-12-30 00:15:30 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_2_regular": "https://www.instagram.com/reel/DhjV0oYBWZJ/", "facebook_2": "https://www.facebook.com/reel/2634463037030384"}, "clips_used": ["2026-12-30-he_said_what_on_stream.mp4"], "youtube_publish_at": null}
+[2026-12-30 00:15:30 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-30-he_said_what_on_stream.mp4"}
