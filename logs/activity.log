@@ -603,3 +603,6 @@
 [2026-12-30 00:15:30 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
 [2026-12-30 00:15:30 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_2_regular": "https://www.instagram.com/reel/DhjV0oYBWZJ/", "facebook_2": "https://www.facebook.com/reel/2634463037030384"}, "clips_used": ["2026-12-30-he_said_what_on_stream.mp4"], "youtube_publish_at": null}
 [2026-12-30 00:15:30 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-30-he_said_what_on_stream.mp4"}
+[2026-12-30 07:03:27 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-12-30 07:03:27 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/B0vrmp-AH48", "instagram_1_regular": "https://www.instagram.com/reel/DhkEe-UCJg5/", "facebook_1": "https://www.facebook.com/reel/1046511148523534"}, "clips_used": ["2026-12-30-his_aim_got_ruined.mp4", "2026-12-30-his_aim_got_ruined.mp4"], "youtube_publish_at": null}
+[2026-12-30 07:03:27 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-30-his_aim_got_ruined.mp4"}
