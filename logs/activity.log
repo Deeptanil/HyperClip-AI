@@ -606,3 +606,6 @@
 [2026-12-30 07:03:27 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
 [2026-12-30 07:03:27 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/B0vrmp-AH48", "instagram_1_regular": "https://www.instagram.com/reel/DhkEe-UCJg5/", "facebook_1": "https://www.facebook.com/reel/1046511148523534"}, "clips_used": ["2026-12-30-his_aim_got_ruined.mp4", "2026-12-30-his_aim_got_ruined.mp4"], "youtube_publish_at": null}
 [2026-12-30 07:03:27 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-30-his_aim_got_ruined.mp4"}
+[2026-12-30 10:02:30 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-12-30 10:02:30 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_2_regular": "https://www.instagram.com/reel/DhkZA5ovZHC/"}, "clips_used": ["2026-12-30-he_pulled_off_the_impossible.mp4"], "youtube_publish_at": null}
+[2026-12-30 10:02:30 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-30-he_pulled_off_the_impossible.mp4"}
