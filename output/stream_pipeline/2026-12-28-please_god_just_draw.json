@@ -11,14 +11,13 @@
   "caption": "Jynxzi was one game away from hitting his elo milestone when he completely lost his mind and started begging his opponent for a stalemate. Would you fold and grant him the draw or finish him? #jynxzi #chess #gaming #funny",
   "hook": "PLEASE GOD JUST DRAW \ud83d\ude2d",
   "target_accounts": [
-    "ig_2",
-    "youtube"
+    "ig_2"
   ],
   "assigned_ig": "ig_2",
   "post_to_yt": true,
   "post_to_ig": true,
   "posted_to_instagram": false,
-  "posted_to_youtube": false,
+  "posted_to_youtube": true,
   "priority": 4,
   "discarded": false,
   "smart_edited": true,
@@ -40,5 +39,6 @@
   "bleep_segments": [],
   "target": "Instagram (@loopablez) & YouTube",
   "created_at": "2026-12-28T09:14:58.001206+00:00",
-  "timestamp": "2026-12-28T09:14:58.001228+00:00"
+  "timestamp": "2026-12-28T09:14:58.001228+00:00",
+  "youtube_url": "https://youtube.com/shorts/BUvtu2cFF2M"
 }
