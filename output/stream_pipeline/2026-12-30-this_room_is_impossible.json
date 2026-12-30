@@ -1,0 +1,48 @@
+{
+  "streamer": "stableronaldo",
+  "username": "stableronaldo",
+  "vod_id": "2971823171",
+  "game": "Just Chatting",
+  "peak_sec": 70882,
+  "hype_score": 139.0,
+  "z_score": 7.72,
+  "virality_score": 8.5,
+  "title": "STABLERONALDO LOSES HIS MIND \ud83d\udc80\ud83e\uddf1",
+  "caption": "Stableronaldo is officially losing it after being locked in a white room for days. He finally hit his breaking point with the props in the room and couldn't handle it anymore. Would you last 72 hours in here? #stableronaldo #streamerfails #lockedin #funnyclips",
+  "hook": "THIS ROOM IS IMPOSSIBLE \ud83d\ude2d",
+  "target_accounts": [
+    "ig_1"
+  ],
+  "assigned_ig": "ig_1",
+  "post_to_yt": false,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 5,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 1.2,
+      "end": 14.55,
+      "speed": 3.0
+    },
+    {
+      "start": 15.27,
+      "end": 19.03,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": true,
+  "bleep_segments": [
+    [
+      5.65,
+      5.87
+    ]
+  ],
+  "target": "Instagram (@solvikz) Only",
+  "created_at": "2026-12-30T17:48:40.794950+00:00",
+  "timestamp": "2026-12-30T17:48:40.794966+00:00"
+}

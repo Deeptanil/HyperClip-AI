@@ -1,0 +1,53 @@
+{
+  "streamer": "Jynxzi",
+  "username": "jynxzi",
+  "vod_id": "2972459424",
+  "game": "Chess",
+  "peak_sec": 14537,
+  "hype_score": 183.25,
+  "z_score": 3.45,
+  "virality_score": 9.1,
+  "title": "JYNXZI LOSES HIS MIND OVER CHESS \u265f\ufe0f\ud83d\ude02",
+  "caption": "Jynxzi hits absolute rock bottom trying to figure out a rook endgame and completely melts down on stream. Can someone please teach this man how to play chess before he breaks his setup? #jynxzi #chess #gaming #rage",
+  "hook": "HOW DO I PROGRESS?! \ud83d\ude2d\u265f\ufe0f",
+  "target_accounts": [
+    "ig_1"
+  ],
+  "assigned_ig": "ig_1",
+  "post_to_yt": false,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 5,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 4.24,
+      "end": 6.8,
+      "speed": 3.0
+    },
+    {
+      "start": 7.98,
+      "end": 10.87,
+      "speed": 3.0
+    },
+    {
+      "start": 16.6,
+      "end": 18.42,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": true,
+  "bleep_segments": [
+    [
+      8.04,
+      8.42
+    ]
+  ],
+  "target": "Instagram (@solvikz) Only",
+  "created_at": "2026-12-30T17:43:28.031363+00:00",
+  "timestamp": "2026-12-30T17:43:28.031380+00:00"
+}

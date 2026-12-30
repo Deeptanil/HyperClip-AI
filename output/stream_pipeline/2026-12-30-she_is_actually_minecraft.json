@@ -1,0 +1,44 @@
+{
+  "streamer": "Cinna",
+  "username": "cinna",
+  "vod_id": "2972470149",
+  "game": "Just Chatting",
+  "peak_sec": 10897,
+  "hype_score": 129.5,
+  "z_score": 5.86,
+  "virality_score": 8.5,
+  "title": "CINNA: I AM LITERALLY A BLOCK GAME \ud83e\uddf1\ud83d\ude02",
+  "caption": "Cinna completely short-circuits on stream and accidentally compares herself to a block game out of nowhere. What is going on inside her head? \ud83d\ude02 Drop a comment below! #cinna #twitchstreamer #funnyclips #justchatting",
+  "hook": "SHE IS ACTUALLY MINECRAFT \ud83d\udc80",
+  "target_accounts": [
+    "ig_2",
+    "youtube"
+  ],
+  "assigned_ig": "ig_2",
+  "post_to_yt": true,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 5,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 2.78,
+      "end": 19.01,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": true,
+  "bleep_segments": [
+    [
+      1.38,
+      1.5
+    ]
+  ],
+  "target": "Instagram (@loopablez) & YouTube",
+  "created_at": "2026-12-30T17:44:06.972000+00:00",
+  "timestamp": "2026-12-30T17:44:06.972037+00:00"
+}

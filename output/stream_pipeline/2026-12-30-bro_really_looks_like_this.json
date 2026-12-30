@@ -1,0 +1,39 @@
+{
+  "streamer": "Cinna",
+  "username": "cinna",
+  "vod_id": "2972470149",
+  "game": "Just Chatting",
+  "peak_sec": 18877,
+  "hype_score": 76.5,
+  "z_score": 2.85,
+  "virality_score": 8.5,
+  "title": "CINNA: ROASTING JASON AS A 70S P*RN STAR \ud83d\udc80",
+  "caption": "Cinna completely lost her mind mid-stream and decided to brutally roast Jason by comparing his entire vibe to a 70s adult film star out of nowhere. Would you let her style you or nah? #cinna #justchatting #twitchmoments #funny",
+  "hook": "Bro really looks like this \ud83d\ude2d",
+  "target_accounts": [
+    "ig_2",
+    "youtube"
+  ],
+  "assigned_ig": "ig_2",
+  "post_to_yt": true,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 4,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 2.26,
+      "end": 12.27,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": false,
+  "bleep_segments": [],
+  "target": "Instagram (@loopablez) & YouTube",
+  "created_at": "2026-12-30T17:46:15.848957+00:00",
+  "timestamp": "2026-12-30T17:46:15.848973+00:00"
+}

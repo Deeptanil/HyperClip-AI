@@ -613,3 +613,6 @@
 [2026-12-30 15:30:21 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/BUvtu2cFF2M", "instagram_1_regular": "https://instagram.com/reel/Dhk-jCBRLIv", "facebook_1": "https://www.facebook.com/reel/1500964051418344"}, "clips_used": ["2026-12-28-please_god_just_draw.mp4", "2026-12-29-having_it_all_means_nothing.mp4"], "youtube_publish_at": null}
 [2026-12-30 15:30:22 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-29-having_it_all_means_nothing.mp4"}
 [2026-12-30 15:30:22 UTC] [INFO] [StorageGovernor] retain_multi_target_video: {"clip": "2026-12-28-please_god_just_draw.mp4", "remaining_targets": ["ig_2"]}
+[2026-12-30 17:40:51 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-12-30 17:40:51 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_2_regular": "https://www.instagram.com/reel/DhlNd2hhtdd/"}, "clips_used": ["2026-12-30-his_wife_is_who.mp4"], "youtube_publish_at": null}
+[2026-12-30 17:40:52 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-30-his_wife_is_who.mp4"}
