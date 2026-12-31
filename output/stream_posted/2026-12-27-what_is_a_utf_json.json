@@ -10,13 +10,11 @@
   "title": "XQC HAS NO IDEA HOW CODE WORKS \ud83d\udc80\ud83d\udcbb",
   "caption": "xQc completely short-circuits his brain trying to figure out basic coding terms while attempting to manage files live on stream. Have you ever seen someone look this lost trying to use a computer? #xqc #twitchmoments #coding #funny",
   "hook": "WHAT IS A UTF JSON?! \ud83d\ude2d",
-  "target_accounts": [
-    "ig_1"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_1",
   "post_to_yt": true,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": true,
   "priority": 4,
   "discarded": false,
@@ -40,5 +38,6 @@
   "target": "Instagram (@solvikz) & YouTube",
   "created_at": "2026-12-27T10:03:18.574371+00:00",
   "timestamp": "2026-12-27T10:03:18.574387+00:00",
-  "youtube_url": "https://youtube.com/shorts/iyKp0pvueVs"
+  "youtube_url": "https://youtube.com/shorts/iyKp0pvueVs",
+  "instagram_url": "https://www.instagram.com/reel/DhnG3ypxso0/"
 }

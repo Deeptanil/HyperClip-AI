@@ -3599,5 +3599,20 @@
       "2026-12-30-do_we_follow_them_or_not.mp4",
       "2026-12-30-he_actually_calculated_that.mp4"
     ]
+  },
+  {
+    "timestamp": "2026-12-31T11:21:06.322279+00:00",
+    "uploads": {
+      "instagram_1_regular": "https://www.instagram.com/reel/DhnG3ypxso0/"
+    },
+    "upload_clip_map": {
+      "instagram_1_regular": "2026-12-27-what_is_a_utf_json.mp4"
+    },
+    "upload_captions": {
+      "instagram_1_regular": "xQc completely short-circuits his brain trying to figure out basic coding terms while attempting to manage files live on stream. Have you ever seen someone look this lost trying to use a computer? #xqc #twitchmoments #coding #funny"
+    },
+    "clips_used": [
+      "2026-12-27-what_is_a_utf_json.mp4"
+    ]
   }
 ]
