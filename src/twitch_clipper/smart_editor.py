@@ -169,6 +169,83 @@ def extract_speech_pauses(video_path: str, min_pause_sec: float = 1.3) -> list[t
                 pass
 
 
+def snap_clip_start_to_speech(
+    video_path: str,
+    min_trim_sec: float = 1.2,
+    max_trim_sec: float = 8.0,
+    min_remaining_sec: float = 8.0,
+) -> float:
+    """
+    Trims leading silence/dead-air in-place so the clip snaps directly to ~0.35s
+    before the streamer's setup speech begins, cutting first-second swipe-aways.
+    Returns the number of seconds trimmed (0.0 if no trim was needed).
+    """
+    if not os.path.exists(video_path):
+        return 0.0
+    duration = get_video_duration(video_path)
+    if duration <= min_remaining_sec + min_trim_sec:
+        return 0.0
+
+    first_speech_sec = None
+    try:
+        from faster_whisper import WhisperModel
+        import wave
+        wav_path = os.path.splitext(video_path)[0] + "_lead_snap.wav"
+        try:
+            subprocess.run(
+                ["ffmpeg", "-y", "-t", str(min(duration, max_trim_sec + 2.0)), "-i", video_path,
+                 "-vn", "-acodec", "pcm_s16le", "-ar", "16000", "-ac", "1", wav_path],
+                check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+            )
+            with wave.open(wav_path, "rb") as wf:
+                raw_bytes = wf.readframes(wf.getnframes())
+            audio_np = np.frombuffer(raw_bytes, dtype=np.int16).astype(np.float32) / 32768.0
+            model = WhisperModel("tiny.en", device="cpu", compute_type="int8")
+            segments, _ = model.transcribe(audio_np, word_timestamps=True)
+            for s in segments:
+                for w in (s.words or []):
+                    if (w.word or "").strip():
+                        first_speech_sec = float(w.start)
+                        break
+                if first_speech_sec is not None:
+                    break
+        finally:
+            if os.path.exists(wav_path):
+                try:
+                    os.remove(wav_path)
+                except Exception:
+                    pass
+    except Exception:
+        first_speech_sec = None
+
+    if first_speech_sec is None:
+        return 0.0
+
+    trim_to = min(max_trim_sec, max(0.0, first_speech_sec - 0.35), max(0.0, duration - min_remaining_sec))
+    if trim_to < min_trim_sec:
+        return 0.0
+
+    tmp_out = os.path.splitext(video_path)[0] + "_snapped.mp4"
+    res = subprocess.run(
+        [
+            "ffmpeg", "-y", "-ss", f"{trim_to:.3f}", "-i", video_path,
+            "-c:v", "libx264", "-preset", "fast", "-crf", "22",
+            "-c:a", "aac", "-b:a", "192k", tmp_out,
+        ],
+        capture_output=True, text=True,
+    )
+    if res.returncode == 0 and os.path.exists(tmp_out) and os.path.getsize(tmp_out) > 10000:
+        os.replace(tmp_out, video_path)
+        print(f"[+] Snapped clip start to speech: trimmed {trim_to:.2f}s of leading dead air.")
+        return trim_to
+    if os.path.exists(tmp_out):
+        try:
+            os.remove(tmp_out)
+        except Exception:
+            pass
+    return 0.0
+
+
 def detect_dead_air_segments(
     video_path: str,
     silence_threshold_db: float | None = None,

@@ -178,7 +178,7 @@ Output strictly valid JSON with this exact schema:
   "confidence": float between 0.0 and 1.0,
   "title": "4 to 7 words ALL-CAPS punchy headline title with 1-2 emojis describing the specific event or quote (NO generic titles like 'X PLAYS Y' or 'CRAZY MOMENT')",
   "hook": "4 to 6 words banner text with emojis",
-  "caption": "Compelling 2-sentence narrative caption explaining the context of what just happened, what the streamer did, and a viewer hook question. Include 3-4 hashtags. NEVER use robotic templates like '[Streamer] on [Game]'."
+  "caption": "Compelling 2-sentence narrative caption explaining the context of what just happened, ending with a punchy, polar debate question to spark comments (e.g. 'Was he actually wrong for this, or did chat overreact? 👇'). Include 3-4 niche hashtags (NEVER #shorts or #fyp). NEVER use robotic templates like '[Streamer] on [Game]'."
 }}
 """
 

@@ -27,7 +27,7 @@ from src.twitch_clipper.video_framer import frame_to_portrait, detect_facecam_re
 from src.twitch_clipper.hook_generator import generate_hook_text, render_hook_banner, slugify_hook
 from src.twitch_clipper.content_judge import evaluate_clip_quality
 from src.twitch_clipper.nsfw_censor import scan_and_censor_nsfw
-from src.twitch_clipper.smart_editor import fast_forward_dead_air
+from src.twitch_clipper.smart_editor import fast_forward_dead_air, snap_clip_start_to_speech
 from src.twitch_clipper.text_censor import sanitize_text_for_reach
 from src.uploaders.youtube_uploader import upload_short, get_optimal_publish_time, format_shorts_title
 from src.uploaders.instagram_uploader import upload_reel, upload_reel_direct
@@ -379,6 +379,9 @@ def harvest_clips(config: dict, max_total_new: int = None) -> list:
                 facecam_box = detect_facecam_region(
                     raw_clip, raw_w, raw_h, streamer=target["username"], game=target.get("game", "")
                 )
+
+                # Snap clip start to ~0.35s before setup speech begins (cuts leading dead air)
+                snap_clip_start_to_speech(raw_clip)
 
                 # Smart Editing: Fast-forward silences and low-activity screen moments
                 smart_cfg = config.get("smart_editing", {})
