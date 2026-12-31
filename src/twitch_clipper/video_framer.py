@@ -321,38 +321,45 @@ def frame_to_portrait(
         cmd.extend(["-i", banner_png])
 
     if facecam:
-        # Top: Facecam scaled to 1080x680 placed at y=240
-        # Bottom: Gameplay scaled to 1080x608 placed at y=930 via pad (preserves exact FPS & duration)
-        # Canvas: 1080x1920 solid black (#000000)
+        # Background: Blurred darkened ambient gameplay (eliminates flat black aggregator bars)
+        # Top: Facecam scaled to 1080x680 at y=240; Bottom: 4%-cropped vibrant gameplay at y=930
+        # Final 1.03x speed/audio shift transforms visual + audio fingerprint for Reels originality
         cx, cy, cw, ch = facecam["x"], facecam["y"], facecam["w"], facecam["h"]
         if has_banner:
             filter_complex = (
-                f"[0:v]split=2[vcam][vgame];"
-                f"[vcam]crop={cw}:{ch}:{cx}:{cy},scale=1080:680:force_original_aspect_ratio=increase,crop=1080:680[cam];"
-                f"[vgame]scale=1080:608:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:930:black[canvas];"
-                f"[canvas][cam]overlay=(W-w)/2:240:shortest=1[with_cam];"
-                f"[with_cam][1:v]overlay=(W-w)/2:20{sub_filter}[vout]"
+                f"[0:v]split=3[vbg][vcam][vgame];"
+                f"[vbg]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=25:3,eq=brightness=-0.22:saturation=1.2[bg];"
+                f"[vcam]crop={cw}:{ch}:{cx}:{cy},scale=1080:680:force_original_aspect_ratio=increase,crop=1080:680,eq=contrast=1.05:saturation=1.08[cam];"
+                f"[vgame]crop=iw*0.96:ih*0.96,scale=1080:608:force_original_aspect_ratio=decrease,eq=contrast=1.05:saturation=1.08[game];"
+                f"[bg][cam]overlay=(W-w)/2:240:shortest=1[with_cam];"
+                f"[with_cam][game]overlay=(W-w)/2:930:shortest=1[with_game];"
+                f"[with_game][1:v]overlay=(W-w)/2:20{sub_filter},setpts=PTS/1.03[vout]"
             )
         else:
             filter_complex = (
-                f"[0:v]split=2[vcam][vgame];"
-                f"[vcam]crop={cw}:{ch}:{cx}:{cy},scale=1080:680:force_original_aspect_ratio=increase,crop=1080:680[cam];"
-                f"[vgame]scale=1080:608:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:930:black[canvas];"
-                f"[canvas][cam]overlay=(W-w)/2:240:shortest=1{sub_filter}[vout]"
+                f"[0:v]split=3[vbg][vcam][vgame];"
+                f"[vbg]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=25:3,eq=brightness=-0.22:saturation=1.2[bg];"
+                f"[vcam]crop={cw}:{ch}:{cx}:{cy},scale=1080:680:force_original_aspect_ratio=increase,crop=1080:680,eq=contrast=1.05:saturation=1.08[cam];"
+                f"[vgame]crop=iw*0.96:ih*0.96,scale=1080:608:force_original_aspect_ratio=decrease,eq=contrast=1.05:saturation=1.08[game];"
+                f"[bg][cam]overlay=(W-w)/2:240:shortest=1[with_cam];"
+                f"[with_cam][game]overlay=(W-w)/2:930:shortest=1{sub_filter},setpts=PTS/1.03[vout]"
             )
     else:
-        # No facecam -> Clean centered 16:9 gameplay on solid black background (starts at y=656)
-        # Place banner_png at y=490 so the headline sits directly above the clip
+        # No facecam -> Centered 4%-cropped 16:9 gameplay over darkened blurred ambient background
         if has_banner:
             filter_complex = (
-                f"[0:v]scale=1080:608:force_original_aspect_ratio=decrease,"
-                f"pad=1080:1920:(ow-iw)/2:(oh-ih)/2:black[canvas];"
-                f"[canvas][1:v]overlay=(W-w)/2:490{sub_filter}[vout]"
+                f"[0:v]split=2[vbg][vgame];"
+                f"[vbg]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=25:3,eq=brightness=-0.22:saturation=1.2[bg];"
+                f"[vgame]crop=iw*0.96:ih*0.96,scale=1080:608:force_original_aspect_ratio=decrease,eq=contrast=1.05:saturation=1.08[game];"
+                f"[bg][game]overlay=(W-w)/2:(H-h)/2:shortest=1[canvas];"
+                f"[canvas][1:v]overlay=(W-w)/2:490{sub_filter},setpts=PTS/1.03[vout]"
             )
         else:
             filter_complex = (
-                f"[0:v]scale=1080:608:force_original_aspect_ratio=decrease,"
-                f"pad=1080:1920:(ow-iw)/2:(oh-ih)/2:black{sub_filter}[vout]"
+                f"[0:v]split=2[vbg][vgame];"
+                f"[vbg]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=25:3,eq=brightness=-0.22:saturation=1.2[bg];"
+                f"[vgame]crop=iw*0.96:ih*0.96,scale=1080:608:force_original_aspect_ratio=decrease,eq=contrast=1.05:saturation=1.08[game];"
+                f"[bg][game]overlay=(W-w)/2:(H-h)/2:shortest=1{sub_filter},setpts=PTS/1.03[vout]"
             )
 
     dur_val = float(dur) if dur else 60.0
@@ -364,7 +371,7 @@ def frame_to_portrait(
             f";[0:a]volume=enable='{conds}':volume=0[clean_a];"
             f"sine=frequency=1000:duration={dur_val + 5.0}[beep_raw];"
             f"[beep_raw]volume=enable='{conds}':volume=0.28,volume=enable='not({conds})':volume=0[beep_gated];"
-            f"[clean_a][beep_gated]amix=inputs=2:duration=first:dropout_transition=0,loudnorm=I=-16:TP=-1.5:LRA=11[aout]"
+            f"[clean_a][beep_gated]amix=inputs=2:duration=first:dropout_transition=0,loudnorm=I=-16:TP=-1.5:LRA=11,atempo=1.03[aout]"
         )
         filter_complex += audio_filter_str
         audio_map = ["[aout]"]
@@ -379,7 +386,7 @@ def frame_to_portrait(
     for am in audio_map:
         cmd.extend(["-map", am])
     if not bleep_segments:
-        cmd.extend(["-af", "loudnorm=I=-16:TP=-1.5:LRA=11"])
+        cmd.extend(["-af", "loudnorm=I=-16:TP=-1.5:LRA=11,atempo=1.03"])
     cmd.extend([
         "-c:v", "libx264",
         "-preset", "fast",
