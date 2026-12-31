@@ -429,6 +429,24 @@ def harvest_clips(config: dict, max_total_new: int = None) -> list:
                     already_clipped.append(peak)
                     continue
 
+                # Queue-depth-aware quality gate: never store mediocre/fallback clips when queue is well-stocked
+                queue_count = get_current_pipeline_count()
+                clip_score = eval_res.get("virality_score")
+                is_fallback = clip_score is None
+                effective_score = float(clip_score if clip_score is not None else 7.5)
+                if queue_count >= 30 and effective_score < 9.0:
+                    print(f"[-] Queue high ({queue_count} clips): rejecting {effective_score:.1f}/10 (< 9.0 required).")
+                    already_clipped.append(peak)
+                    continue
+                if queue_count >= 15 and (is_fallback or effective_score < 8.5):
+                    print(f"[-] Queue stocked ({queue_count} clips): rejecting {'fallback' if is_fallback else f'{effective_score:.1f}/10'} (< 8.5 required).")
+                    already_clipped.append(peak)
+                    continue
+                if queue_count >= 10 and is_fallback:
+                    print(f"[-] Queue sufficient ({queue_count} clips): rejecting unscored AI fallback clip.")
+                    already_clipped.append(peak)
+                    continue
+
                 # Automated Sexual / NSFW Content Detection & Censoring
                 safety_cfg = config.get("content_safety", {})
                 nsfw_res = {"action": "clean", "segments": []}
