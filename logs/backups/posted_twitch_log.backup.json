@@ -3652,5 +3652,26 @@
     "clips_used": [
       "2026-12-31-he_said_what_to_toby.mp4"
     ]
+  },
+  {
+    "timestamp": "2026-12-31T23:16:19.651074+00:00",
+    "uploads": {
+      "youtube": "https://youtube.com/shorts/Ha692fAIQpU",
+      "instagram_2_regular": "https://www.instagram.com/reel/DhoYufsKSey/",
+      "facebook_2": "https://www.facebook.com/reel/1721436552849527"
+    },
+    "upload_clip_map": {
+      "youtube": "2027-01-01-buzzer_beater_clutch.mp4",
+      "instagram_2_regular": "2027-01-01-he_actually_said_this_live.mp4",
+      "facebook_2": "2027-01-01-he_actually_said_this_live.mp4"
+    },
+    "upload_captions": {
+      "youtube": "Clix was absolutely terrified going into the final seconds of these high-stakes scrims, but somehow clutched up right at zero to pull off the unthinkable. Is this the craziest end-game play of the entire year? \ud83d\udc47 #Fortnite #Clix #GamingClutch #CompetitiveFortnite",
+      "instagram_2_regular": "During the final hours of the intense isolation challenge, Stableronaldo completely snapped and threatened to expose himself live on stream. Was he just trolling for maximum shock value, or did the room actually break him? \ud83d\udc47 #stableronaldo #subathon #twitchmoments #streamer"
+    },
+    "clips_used": [
+      "2027-01-01-buzzer_beater_clutch.mp4",
+      "2027-01-01-he_actually_said_this_live.mp4"
+    ]
   }
 ]

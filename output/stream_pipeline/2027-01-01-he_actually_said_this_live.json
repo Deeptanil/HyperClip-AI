@@ -11,13 +11,12 @@
   "caption": "During the final hours of the intense isolation challenge, Stableronaldo completely snapped and threatened to expose himself live on stream. Was he just trolling for maximum shock value, or did the room actually break him? \ud83d\udc47 #stableronaldo #subathon #twitchmoments #streamer",
   "hook": "HE ACTUALLY SAID THIS LIVE \ud83d\ude2d",
   "target_accounts": [
-    "ig_2",
     "youtube"
   ],
   "assigned_ig": "ig_2",
   "post_to_yt": true,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 5,
   "discarded": false,
@@ -44,5 +43,6 @@
   ],
   "target": "Instagram (@loopablez) & YouTube",
   "created_at": "2026-12-31T18:58:27.481258+00:00",
-  "timestamp": "2026-12-31T18:58:27.481271+00:00"
+  "timestamp": "2026-12-31T18:58:27.481271+00:00",
+  "instagram_url": "https://www.instagram.com/reel/DhoYufsKSey/"
 }
