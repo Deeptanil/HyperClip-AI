@@ -7,7 +7,11 @@ import os
 import sys
 import asyncio
 import argparse
+import json
 import shutil
+from pathlib import Path
+
+import jsonschema
 
 # Add src to python path
 sys.path.append(os.path.join(os.path.dirname(__file__), "src"))
@@ -58,6 +62,25 @@ async def generate_single_video(topic=None, output_path="output_stickman.mp4", p
         if os.path.exists(temp_dir):
             shutil.rmtree(temp_dir, ignore_errors=True)
 
+def _load_json(name):
+    try:
+        with Path(__file__).resolve().with_name(name).open(encoding="utf-8") as source:
+            return json.load(source)
+    except (OSError, ValueError) as exc:
+        raise ValueError(f"Cannot read {name}: {exc}") from exc
+
+
+def validate_config():
+    schema = _load_json("config.schema.json")
+    config = _load_json("config.json")
+    try:
+        jsonschema.validate(config, schema)
+    except jsonschema.ValidationError as exc:
+        raise ValueError(f"config.json at {exc.json_path}: {exc.message}") from exc
+    except jsonschema.SchemaError as exc:
+        raise ValueError(f"Invalid config.schema.json: {exc.message}") from exc
+
+
 def main():
     parser = argparse.ArgumentParser(description="ChainsFR-Style Automated Stickman Video Generator")
     parser.add_argument("--topic", type=str, default=None, help="Video topic or theme")
@@ -67,6 +90,10 @@ def main():
     parser.add_argument("--batch", type=int, default=1, help="Number of videos to generate")
 
     args = parser.parse_args()
+    try:
+        validate_config()
+    except ValueError as exc:
+        parser.error(str(exc))
 
     for i in range(args.batch):
         out_name = args.output

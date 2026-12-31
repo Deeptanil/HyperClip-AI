@@ -169,6 +169,8 @@ python -m http.server 3000 --directory dashboard
 
 ## ⚙️ Configuration Reference (`config.json`)
 
+When you run `main.py`, it checks the `config.json` beside the script against `config.schema.json` before generating a video. For an invalid setting, the error shows its location, such as `$.mode`.
+
 Edit `config.json` to customize streamers, sensitivities, and posting limits:
 
 ```json
