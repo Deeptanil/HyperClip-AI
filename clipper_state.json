@@ -1763,8 +1763,12 @@
       "clipped_peaks": []
     },
     "2973729717": {
-      "last_scanned_sec": 54192,
-      "clipped_peaks": []
+      "last_scanned_sec": 58404,
+      "clipped_peaks": [
+        9520,
+        56687,
+        57592
+      ]
     },
     "2973504527": {
       "last_scanned_sec": 19736,
@@ -1812,6 +1816,14 @@
         9182,
         12107,
         657
+      ]
+    },
+    "2973532741": {
+      "last_scanned_sec": 8540,
+      "clipped_peaks": [
+        7323,
+        7712,
+        5162
       ]
     }
   },
