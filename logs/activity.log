@@ -623,3 +623,7 @@
 [2026-12-30 22:58:22 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
 [2026-12-30 22:58:22 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_2_regular": "https://www.instagram.com/reel/Dhlxy_aRTGj/"}, "clips_used": ["2026-12-30-she_is_actually_minecraft.mp4"], "youtube_publish_at": null}
 [2026-12-30 22:58:23 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-30-she_is_actually_minecraft.mp4"}
+[2026-12-31 02:18:49 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-12-31 02:18:49 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/mpCF68a-k-Y", "instagram_1_regular": "https://www.instagram.com/reel/DhmIu69BPwA/", "facebook_1": "https://www.facebook.com/reel/1167557076189839"}, "clips_used": ["2026-12-30-he_actually_calculated_that.mp4", "2026-12-30-this_room_is_impossible.mp4"], "youtube_publish_at": null}
+[2026-12-31 02:18:50 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-30-this_room_is_impossible.mp4"}
+[2026-12-31 02:18:50 UTC] [INFO] [StorageGovernor] retain_multi_target_video: {"clip": "2026-12-30-he_actually_calculated_that.mp4", "remaining_targets": ["ig_2"]}

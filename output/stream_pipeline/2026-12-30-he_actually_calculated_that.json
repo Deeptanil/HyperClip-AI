@@ -11,14 +11,13 @@
   "caption": "Jynxzi completely loses his mind after pulling off a genius tactical checkmate in chess and pretending he's a grandmaster. Do you think he's actually getting good at chess or was it pure luck? #jynxzi #chess #gaming #funny",
   "hook": "HE ACTUALLY CALCULATED THAT?! \ud83e\udd2f",
   "target_accounts": [
-    "ig_2",
-    "youtube"
+    "ig_2"
   ],
   "assigned_ig": "ig_2",
   "post_to_yt": true,
   "post_to_ig": true,
   "posted_to_instagram": false,
-  "posted_to_youtube": false,
+  "posted_to_youtube": true,
   "priority": 4,
   "discarded": false,
   "smart_edited": true,
@@ -45,5 +44,6 @@
   ],
   "target": "Instagram (@loopablez) & YouTube",
   "created_at": "2026-12-30T17:42:25.652504+00:00",
-  "timestamp": "2026-12-30T17:42:25.652521+00:00"
+  "timestamp": "2026-12-30T17:42:25.652521+00:00",
+  "youtube_url": "https://youtube.com/shorts/mpCF68a-k-Y"
 }
