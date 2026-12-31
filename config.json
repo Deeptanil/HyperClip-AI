@@ -15,51 +15,51 @@
   ],
   "twitch_clipper": {
     "streamers": [
-      "kaicenat",
-      "caseoh_",
-      "xqc",
-      "clix",
-      "jynxzi",
-      "cinna",
-      "darkviperau",
-      "lord_kebun",
-      "jasontheween",
       "stableronaldo",
+      "kaicenat",
       "lacy",
+      "jasontheween",
+      "cinna",
+      "caseoh_",
       "ishowspeed",
-      "anthonyz",
-      "burn"
+      "plaqueboymax",
+      "agent00",
+      "fanum",
+      "extraemily",
+      "xqc",
+      "darkviperau",
+      "jynxzi",
+      "clix"
     ],
     "streamer_tiers": {
       "tier_1": {
-        "weight": 0.45,
+        "weight": 0.5,
         "streamers": [
+          "stableronaldo",
           "kaicenat",
-          "caseoh_",
-          "ishowspeed",
+          "lacy",
+          "jasontheween",
           "cinna"
         ]
       },
       "tier_2": {
-        "weight": 0.36,
+        "weight": 0.35,
         "streamers": [
-          "xqc",
-          "clix",
-          "jynxzi",
-          "jasontheween"
+          "caseoh_",
+          "ishowspeed",
+          "plaqueboymax",
+          "agent00",
+          "fanum",
+          "extraemily"
         ]
       },
       "tier_3": {
-        "weight": 0.19,
+        "weight": 0.15,
         "streamers": [
+          "xqc",
           "darkviperau",
-          "lord_kebun",
-          "tgg",
-          "technogamerz",
-          "stableronaldo",
-          "lacy",
-          "anthonyz",
-          "burn"
+          "jynxzi",
+          "clix"
         ]
       }
     },
@@ -72,7 +72,7 @@
     "clip_duration_sec": 20,
     "pre_peak_sec": 11,
     "post_peak_sec": 9,
-    "max_clips_per_vod": 10,
+    "max_clips_per_vod": 4,
     "max_pipeline_capacity": 50,
     "min_clip_spacing_sec": 300,
     "min_spike_sigma": 2.8,
@@ -100,8 +100,8 @@
         "slot": 1,
         "name": "Main IG (Solvikz)",
         "enabled": true,
-        "regular_per_day": 4,
-        "trial_per_day": 0,
+        "regular_per_day": 2,
+        "trial_per_day": 2,
         "hard_daily_ceiling": 4,
         "token_expiry_date": "2027-02-21"
       },
