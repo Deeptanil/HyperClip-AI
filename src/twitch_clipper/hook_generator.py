@@ -89,10 +89,12 @@ Top Chat Reactions: {', '.join(sample_chat or [])}
 RULES:
 - Length: 4 to 6 words only + 1 emoji at the end.
 - Must be ALL CAPS.
+- Include the streamer's name (or specific subject) and the exact twist/stakes/object from the clip.
+- NEVER use vague generic filler like "BRO REALLY...", "HE ACTUALLY LOST IT", "WHAT IS THAT THING", or "YOU WON'T BELIEVE THIS".
 - DO NOT use quotation marks or prefixes. Just the raw hook.
+- Example: KAI CENAT'S $10K MISTAKE 💀
+- Example: STABLERONALDO GOT CAUGHT LIVE 🚨
 - Example: XQC REACTS TO SPACEX STARSHIP 🚀
-- Example: KAI CENAT CANNOT BELIEVE THIS 💀
-- Example: CLIX CLUTCHES WITH 1 HP 🤯
 """
         models_to_try = _get_configured_models()
         client = None

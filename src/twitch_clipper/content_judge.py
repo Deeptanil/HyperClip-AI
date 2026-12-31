@@ -206,9 +206,9 @@ Output strictly valid JSON with this exact schema:
             hook = data.get("hook", "").strip()
             caption = data.get("caption", "").strip()
 
-            # Strict quality threshold: Must be approved, virality >= 8.0, confidence >= 0.72
-            if not is_viral or virality_score < 8.0 or confidence < 0.72:
-                reason_str = rejection or f"Quality score {virality_score:.1f}/10 below viral threshold (min 8.0 required)"
+            # Strict quality threshold: Must be approved, virality >= 8.5, confidence >= 0.72
+            if not is_viral or virality_score < 8.5 or confidence < 0.72:
+                reason_str = rejection or f"Quality score {virality_score:.1f}/10 below viral threshold (min 8.5 required)"
                 return {
                     "approved": False,
                     "virality_score": round(virality_score, 2),
