@@ -1,0 +1,53 @@
+{
+  "streamer": "Jynxzi",
+  "username": "jynxzi",
+  "vod_id": "2973405040",
+  "game": "Chess",
+  "peak_sec": 657,
+  "hype_score": 237.0,
+  "z_score": 3.48,
+  "virality_score": 8.5,
+  "title": "JYNXZI ROASTS GOTHAMCHESS TOILET \ud83d\udc80\ud83d\udebd",
+  "caption": "Jynxzi completely loses his mind mid-stream after hearing GothamChess making aggressive bathroom noises through the mic. Have you ever heard anything this wild on a chess stream? #jynxzi #gothamchess #funny #streamermoments",
+  "hook": "BRO WHAT IS HE DOING \ud83d\ude2d",
+  "target_accounts": [
+    "ig_2",
+    "youtube"
+  ],
+  "assigned_ig": "ig_2",
+  "post_to_yt": true,
+  "post_to_ig": true,
+  "posted_to_instagram": false,
+  "posted_to_youtube": false,
+  "priority": 4,
+  "discarded": false,
+  "smart_edited": true,
+  "fast_forward_segments": [
+    {
+      "start": 1.2,
+      "end": 4.32,
+      "speed": 3.0
+    },
+    {
+      "start": 6.49,
+      "end": 14.15,
+      "speed": 3.0
+    }
+  ],
+  "nsfw_censored": false,
+  "nsfw_segments": [],
+  "profanity_bleeped": true,
+  "bleep_segments": [
+    [
+      7.25,
+      7.61
+    ],
+    [
+      8.85,
+      9.31
+    ]
+  ],
+  "target": "Instagram (@loopablez) & YouTube",
+  "created_at": "2026-12-31T18:13:05.564774+00:00",
+  "timestamp": "2026-12-31T18:13:05.564793+00:00"
+}
