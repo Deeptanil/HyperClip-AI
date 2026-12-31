@@ -176,3 +176,72 @@ def find_clippable_targets(config: dict) -> list:
                     break
 
     return targets
+
+
+def get_top_community_clips(
+    username: str,
+    vod_id: str = None,
+    period: str = "LAST_DAY",
+    limit: int = 10,
+    min_views: int = 100,
+    min_duration: int = 10,
+    max_duration: int = 45,
+) -> list:
+    """
+    Fetches top community-created Twitch clips for a streamer via public GQL.
+    Returns normalized moment dicts matching detect_hype_moments() so human-clipped
+    viral moments (with exact VOD offsets and durations) can be prioritized.
+    """
+    query = """
+    query($login: String!, $limit: Int!, $period: ClipsPeriod!) {
+      user(login: $login) {
+        clips(first: $limit, criteria: { period: $period, sort: VIEWS_DESC }) {
+          edges {
+            node {
+              slug
+              title
+              viewCount
+              durationSeconds
+              videoOffsetSeconds
+              video { id }
+            }
+          }
+        }
+      }
+    }
+    """
+    try:
+        data = _gql_request(query, {"login": username.lower(), "limit": limit, "period": period})
+    except Exception as e:
+        print(f"[!] Community clips GQL lookup failed for {username}: {e}")
+        return []
+
+    edges = ((data.get("data", {}).get("user") or {}).get("clips") or {}).get("edges", [])
+    moments = []
+    for edge in edges:
+        node = edge.get("node") or {}
+        clip_vod = (node.get("video") or {}).get("id")
+        offset = node.get("videoOffsetSeconds")
+        dur = int(node.get("durationSeconds") or 0)
+        views = int(node.get("viewCount") or 0)
+        if not clip_vod or offset is None:
+            continue
+        if vod_id and str(clip_vod) != str(vod_id):
+            continue
+        if views < min_views or dur < min_duration or dur > max_duration:
+            continue
+        start_sec = int(offset)
+        end_sec = start_sec + dur
+        title = (node.get("title") or "").strip()
+        moments.append({
+            "start_sec": start_sec,
+            "end_sec": end_sec,
+            "peak_sec": start_sec + dur // 2,
+            "clip_views": views,
+            "community_title": title,
+            "source": "community_clip",
+            "sigma": 10.0,
+            "score": float(views),
+            "sample_messages": [title] if title else [],
+        })
+    return moments

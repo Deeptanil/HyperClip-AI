@@ -19,7 +19,7 @@ try:
 except ImportError:
     pass
 
-from src.twitch_clipper.twitch_gql import find_clippable_targets
+from src.twitch_clipper.twitch_gql import find_clippable_targets, get_top_community_clips
 from src.twitch_clipper.downloader import download_chat, download_video_segment
 from src.twitch_clipper.hype_detector import detect_hype_moments
 from src.twitch_clipper.captioner import generate_clip_captions
@@ -301,7 +301,20 @@ def harvest_clips(config: dict, max_total_new: int = None) -> list:
         if target["is_live"] and last_sec > 0 and (dur_sec - last_sec) < 900:
             continue
 
+        # 1. Discover human-validated top community clips for this VOD
+        community_moments = get_top_community_clips(
+            target["username"],
+            vod_id=vod_id,
+            limit=10,
+            min_views=100,
+            min_duration=10,
+            max_duration=45,
+        )
+        if community_moments:
+            print(f"[+] Found {len(community_moments)} top community clips for {target['display_name']} (VOD {vod_id}).")
+
         chat_json = os.path.join(TEMP_DIR, f"chat_{vod_id}.json")
+        chat_moments = []
         try:
             # For live VODs, scan from last_sec or most recent 25 mins of live action
             if target.get("is_live"):
@@ -309,21 +322,28 @@ def harvest_clips(config: dict, max_total_new: int = None) -> list:
             else:
                 scan_start = max(0, last_sec - 30) if last_sec > 0 else 0
             download_chat(vod_id, chat_json, start_sec=scan_start if scan_start > 0 else None)
+            chat_moments = detect_hype_moments(
+                chat_json,
+                pre_peak_sec=tc.get("pre_peak_sec", 11),
+                post_peak_sec=tc.get("post_peak_sec", 9),
+                max_clips=tc.get("max_clips_per_vod", 4),
+                min_spacing_sec=tc.get("min_clip_spacing_sec", 300),
+                min_spike_sigma=tc.get("min_spike_sigma", 3.5),
+                min_messages_per_window=tc.get("min_messages_per_window", 16),
+                viewers=target.get("viewers", 0),
+                intro_skip_sec=tc.get("intro_skip_sec", 480),
+            )
         except Exception as e:
-            print(f"[-] Chat download failed for {target['username']} ({vod_id}): {e}")
-            continue
+            print(f"[-] Chat download/scan warning for {target['username']} ({vod_id}): {e}")
 
-        moments = detect_hype_moments(
-            chat_json,
-            pre_peak_sec=tc.get("pre_peak_sec", 11),
-            post_peak_sec=tc.get("post_peak_sec", 9),
-            max_clips=tc.get("max_clips_per_vod", 10),
-            min_spacing_sec=tc.get("min_clip_spacing_sec", 300),
-            min_spike_sigma=tc.get("min_spike_sigma", 2.8),
-            min_messages_per_window=tc.get("min_messages_per_window", 16),
-            viewers=target.get("viewers", 0),
-            intro_skip_sec=tc.get("intro_skip_sec", 480),
-        )
+        # Merge community clips first, then non-overlapping chat-spike moments up to max_clips_per_vod
+        min_spacing = tc.get("min_clip_spacing_sec", 300)
+        max_per_vod = tc.get("max_clips_per_vod", 4)
+        moments = list(community_moments)
+        for cm in chat_moments:
+            if not any(abs(cm["peak_sec"] - m["peak_sec"]) < min_spacing for m in moments):
+                moments.append(cm)
+        moments = moments[:max_per_vod]
 
         # Update last scanned offset
         vod_state["last_scanned_sec"] = max(last_sec, dur_sec)
