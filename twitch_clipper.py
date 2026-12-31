@@ -1390,13 +1390,20 @@ def publish_next_clip(
                 if game_slug and game_slug not in tags and game_slug != "gaming":
                     tags.append(game_slug)
 
+                raw_game = (meta.get("game") or "").strip().lower()
+                non_gaming_categories = {
+                    "", "just chatting", "irl", "special events",
+                    "talk shows & podcasts", "music", "art", "asmr", "sports",
+                }
+                yt_category_id = "24" if raw_game in non_gaming_categories else "20"
+
                 try:
                     yt_url = upload_short(
                         cpath,
                         title=title,
                         description=caption,
                         tags=tags,
-                        category_id="20",
+                        category_id=yt_category_id,
                         title_suffix="#Shorts",
                         publish_at=target_publish_at,
                         streamer=streamer,
