@@ -582,6 +582,7 @@ def harvest_clips(config: dict, max_total_new: int = None) -> list:
                     "nsfw_segments": nsfw_res.get("segments", []),
                     "profanity_bleeped": bool(bleep_segments),
                     "bleep_segments": bleep_segments,
+                    "style_version": 2,
                     "target": target_label,
                     "created_at": datetime.now(timezone.utc).isoformat(),
                     "timestamp": datetime.now(timezone.utc).isoformat(),
@@ -1229,9 +1230,15 @@ def publish_next_clip(
         except (ValueError, TypeError):
             hype_val = 0.0
 
+        # Prioritize new v2-style clips (transformed framing + speech snap) first for A/B testing,
+        # falling back to older v1 clips automatically when v2 clips are exhausted.
+        # Manual P5 pins still override everything.
+        manual_p5_first = 0 if priority >= 5 else 1
+        is_legacy_v1 = 0 if int(meta.get("style_version") or 1) >= 2 else 1
+
         # Higher priority posts first (-priority), clean (non-NSFW-blurred) before blurred, highest virality, z-score, chat spike, FIFO
         nsfw_penalty = 1 if meta.get("nsfw_censored") else 0
-        return (-priority, nsfw_penalty, -virality_val, -z_val, -hype_val, ts_val)
+        return (manual_p5_first, is_legacy_v1, -priority, nsfw_penalty, -virality_val, -z_val, -hype_val, ts_val)
 
     all_mp4s = [f for f in os.listdir(STREAM_PIPELINE_DIR) if f.endswith(".mp4")]
     publishable = [
