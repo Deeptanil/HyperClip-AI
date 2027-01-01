@@ -3690,5 +3690,26 @@
     "clips_used": [
       "2027-01-01-buzzer_beater_clutch.mp4"
     ]
+  },
+  {
+    "timestamp": "2027-01-01T03:57:13.078011+00:00",
+    "uploads": {
+      "youtube": "https://youtube.com/shorts/0LJ4W7IOiss",
+      "instagram_2_regular": "https://www.instagram.com/reel/Dho43yathvQ/",
+      "facebook_2": "https://www.facebook.com/reel/2005029144201426"
+    },
+    "upload_clip_map": {
+      "youtube": "2027-01-01-he_actually_said_this_live.mp4",
+      "instagram_2_regular": "2027-01-01-how_is_this_even_possible.mp4",
+      "facebook_2": "2027-01-01-how_is_this_even_possible.mp4"
+    },
+    "upload_captions": {
+      "youtube": "During the final hours of the intense isolation challenge, Stableronaldo completely snapped and threatened to expose himself live on stream. Was he just trolling for maximum shock value, or did the room actually break him? \ud83d\udc47 #stableronaldo #subathon #twitchmoments #streamer",
+      "instagram_2_regular": "After grinding for years on stream, Jynxzi completely loses his grip on reality during an absolute disaster of a chess match. Is he actually the worst chess player on the internet, or is chat just hating? \ud83d\udc47 #Jynxzi #Chess #GamingMoments #StreamerFails"
+    },
+    "clips_used": [
+      "2027-01-01-he_actually_said_this_live.mp4",
+      "2027-01-01-how_is_this_even_possible.mp4"
+    ]
   }
 ]

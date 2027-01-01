@@ -10,13 +10,11 @@
   "title": "JYNXZI LOSES HIS MIND AT CHESS \u265f\ufe0f\ud83d\ude02",
   "caption": "After grinding for years on stream, Jynxzi completely loses his grip on reality during an absolute disaster of a chess match. Is he actually the worst chess player on the internet, or is chat just hating? \ud83d\udc47 #Jynxzi #Chess #GamingMoments #StreamerFails",
   "hook": "HOW IS THIS EVEN POSSIBLE?! \ud83e\udd2f",
-  "target_accounts": [
-    "ig_2"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_2",
   "post_to_yt": false,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 5,
   "discarded": false,
@@ -39,5 +37,6 @@
   ],
   "target": "Instagram (@loopablez) Only",
   "created_at": "2026-12-31T23:28:34.019849+00:00",
-  "timestamp": "2026-12-31T23:28:34.019865+00:00"
+  "timestamp": "2026-12-31T23:28:34.019865+00:00",
+  "instagram_url": "https://www.instagram.com/reel/Dho43yathvQ/"
 }
