@@ -11,13 +11,12 @@
   "caption": "Jynxzi completely loses his mind mid-stream after hearing GothamChess making aggressive bathroom noises through the mic. Have you ever heard anything this wild on a chess stream? #jynxzi #gothamchess #funny #streamermoments",
   "hook": "BRO WHAT IS HE DOING \ud83d\ude2d",
   "target_accounts": [
-    "ig_2",
     "youtube"
   ],
   "assigned_ig": "ig_2",
   "post_to_yt": true,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 4,
   "discarded": false,
@@ -49,5 +48,6 @@
   ],
   "target": "Instagram (@loopablez) & YouTube",
   "created_at": "2026-12-31T18:13:05.564774+00:00",
-  "timestamp": "2026-12-31T18:13:05.564793+00:00"
+  "timestamp": "2026-12-31T18:13:05.564793+00:00",
+  "instagram_url": "https://www.instagram.com/reel/Dhpy1Ass70T/"
 }

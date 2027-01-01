@@ -3728,5 +3728,26 @@
     "clips_used": [
       "2027-01-01-four_wins_in_a_row.mp4"
     ]
+  },
+  {
+    "timestamp": "2027-01-01T12:23:39.299382+00:00",
+    "uploads": {
+      "youtube": "https://youtube.com/shorts/kZHa8-KXxvU",
+      "instagram_2_regular": "https://www.instagram.com/reel/Dhpy1Ass70T/",
+      "facebook_2": "https://www.facebook.com/reel/2492333011299387"
+    },
+    "upload_clip_map": {
+      "youtube": "2027-01-01-2_years_down_365_to_go.mp4",
+      "instagram_2_regular": "2026-12-31-bro_what_is_he_doing.mp4",
+      "facebook_2": "2026-12-31-bro_what_is_he_doing.mp4"
+    },
+    "upload_captions": {
+      "youtube": "After grinding two full years of daily streams right before facing Hikaru Nakamura, Jynxzi locked in and demanded another full year. Do you think he actually survives another 365 days of this madness, or is he burning out? \u265f\ufe0f\ud83d\udd25 #Jynxzi #HikaruNakamura #Chess #StreamerMoments",
+      "instagram_2_regular": "Jynxzi completely loses his mind mid-stream after hearing GothamChess making aggressive bathroom noises through the mic. Have you ever heard anything this wild on a chess stream? #jynxzi #gothamchess #funny #streamermoments"
+    },
+    "clips_used": [
+      "2027-01-01-2_years_down_365_to_go.mp4",
+      "2026-12-31-bro_what_is_he_doing.mp4"
+    ]
   }
 ]
