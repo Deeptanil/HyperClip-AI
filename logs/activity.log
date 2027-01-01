@@ -645,3 +645,6 @@
 [2026-12-31 23:17:11 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/Ha692fAIQpU", "instagram_2_regular": "https://www.instagram.com/reel/DhoYufsKSey/", "facebook_2": "https://www.facebook.com/reel/1721436552849527"}, "clips_used": ["2027-01-01-buzzer_beater_clutch.mp4", "2027-01-01-he_actually_said_this_live.mp4"], "youtube_publish_at": null}
 [2026-12-31 23:17:12 UTC] [INFO] [StorageGovernor] retain_multi_target_video: {"clip": "2027-01-01-he_actually_said_this_live.mp4", "remaining_targets": ["youtube"]}
 [2026-12-31 23:17:12 UTC] [INFO] [StorageGovernor] retain_multi_target_video: {"clip": "2027-01-01-buzzer_beater_clutch.mp4", "remaining_targets": ["ig_1"]}
+[2026-12-31 23:58:10 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2026-12-31 23:58:10 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_1_trial": "https://instagram.com/reel/Dhodc0TRMRn", "facebook_1": "https://www.facebook.com/reel/1085841047873460"}, "clips_used": ["2027-01-01-buzzer_beater_clutch.mp4"], "youtube_publish_at": null}
+[2026-12-31 23:58:10 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2027-01-01-buzzer_beater_clutch.mp4"}

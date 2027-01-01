@@ -10,13 +10,11 @@
   "title": "CLIX PULLED OFF THE CRAZIEST BUZZER BEATER \ud83e\udd2f\ud83d\udd25",
   "caption": "Clix was absolutely terrified going into the final seconds of these high-stakes scrims, but somehow clutched up right at zero to pull off the unthinkable. Is this the craziest end-game play of the entire year? \ud83d\udc47 #Fortnite #Clix #GamingClutch #CompetitiveFortnite",
   "hook": "BUZZER BEATER CLUTCH \ud83d\udea8",
-  "target_accounts": [
-    "ig_1"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_1",
   "post_to_yt": true,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": true,
   "priority": 5,
   "discarded": false,
@@ -48,5 +46,6 @@
   "target": "Instagram (@solvikz) & YouTube",
   "created_at": "2026-12-31T19:03:10.491301+00:00",
   "timestamp": "2026-12-31T19:03:10.491317+00:00",
-  "youtube_url": "https://youtube.com/shorts/Ha692fAIQpU"
+  "youtube_url": "https://youtube.com/shorts/Ha692fAIQpU",
+  "instagram_url": "https://instagram.com/reel/Dhodc0TRMRn"
 }
