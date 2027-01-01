@@ -3711,5 +3711,22 @@
       "2027-01-01-he_actually_said_this_live.mp4",
       "2027-01-01-how_is_this_even_possible.mp4"
     ]
+  },
+  {
+    "timestamp": "2027-01-01T04:38:00.065983+00:00",
+    "uploads": {
+      "instagram_1_trial": "https://instagram.com/reel/Dho9koLRffS",
+      "facebook_1": "https://www.facebook.com/reel/1207114152277484"
+    },
+    "upload_clip_map": {
+      "instagram_1_trial": "2027-01-01-four_wins_in_a_row.mp4",
+      "facebook_1": "2027-01-01-four_wins_in_a_row.mp4"
+    },
+    "upload_captions": {
+      "instagram_1_trial": "Jynxzi completely loses his mind after pulling off an insane four-game win streak against Hikaru Nakamura on stream. Is Jynxzi secretly a chess grandmaster now, or did Hikaru just throw the match? \ud83d\udc47 #jynxzi #chess #hikaru #gamingmoments"
+    },
+    "clips_used": [
+      "2027-01-01-four_wins_in_a_row.mp4"
+    ]
   }
 ]
