@@ -4,11 +4,11 @@
   "vod_id": "2934866208",
   "game": "Grand Theft Auto VI",
   "peak_sec": 40712,
-  "hype_score": 192.0,
+  "hype_score": 192,
   "z_score": 4.33,
-  "title": "KAI CENAT GETS RICH IN GTA 6 \ud83d\udcb8",
+  "title": "KAI CENAT GETS RICH IN GTA 6 💸",
   "caption": "Kai Cenat completely loses his mind after pulling off an insane cash grab during his first time playing GTA 6. How long until he blows all of it on virtual cars? Drop your guesses below! #KaiCenat #GTA6 #Gaming #StreamerMoments",
-  "hook": "BRO MADE TOO MUCH MONEY \ud83d\udc80",
+  "hook": "BRO MADE TOO MUCH MONEY 💀",
   "target_accounts": [
     "ig_1"
   ],
@@ -18,18 +18,18 @@
   "posted_to_instagram": false,
   "posted_to_youtube": false,
   "priority": 4,
-  "discarded": false,
+  "discarded": true,
   "smart_edited": true,
   "fast_forward_segments": [
     {
       "start": 1.5,
       "end": 15.06,
-      "speed": 3.0
+      "speed": 3
     },
     {
       "start": 16.8,
       "end": 31.04,
-      "speed": 3.0
+      "speed": 3
     }
   ],
   "nsfw_censored": true,
@@ -44,5 +44,7 @@
   "bleep_segments": [],
   "target": "Instagram (@solvikz) Only",
   "created_at": "2026-11-21T00:15:44.936349+00:00",
-  "timestamp": "2026-11-21T00:15:44.936371+00:00"
+  "timestamp": "2026-11-21T00:15:44.936371+00:00",
+  "discarded_at": "2027-01-01T13:46:14.488Z",
+  "pre_discard_priority": 4
 }
