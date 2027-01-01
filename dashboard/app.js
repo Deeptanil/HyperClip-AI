@@ -1715,7 +1715,6 @@
       `;
 
       const prevBox = card.querySelector('.clip-preview-container');
-      const activeQueue = pipelineClips.filter(c => !c.discarded);
       if (prevBox) {
         prevBox.onclick = () => window.openPreviewModal(clip, activeQueue);
         prevBox.onkeydown = (e) => {
