@@ -3766,5 +3766,26 @@
     "clips_used": [
       "2027-01-01-bro_asked_what.mp4"
     ]
+  },
+  {
+    "timestamp": "2027-01-01T20:18:04.915899+00:00",
+    "uploads": {
+      "youtube": "https://youtube.com/shorts/pGt6QOR7xfw",
+      "instagram_2_regular": "https://www.instagram.com/reel/DhqpH3DhHk-/",
+      "facebook_2": "https://www.facebook.com/reel/1205113585539446"
+    },
+    "upload_clip_map": {
+      "youtube": "2026-12-31-bro_what_is_he_doing.mp4",
+      "instagram_2_regular": "2026-12-27-bro_went_full_breaking_bad.mp4",
+      "facebook_2": "2026-12-27-bro_went_full_breaking_bad.mp4"
+    },
+    "upload_captions": {
+      "youtube": "Jynxzi completely loses his mind mid-stream after hearing GothamChess making aggressive bathroom noises through the mic. Have you ever heard anything this wild on a chess stream? #jynxzi #gothamchess #funny #streamermoments",
+      "instagram_2_regular": "Chat got genuinely concerned after xQc started plotting out a secret room filled with illegal weapons and heavy artillery. Would you buy gear from his sketchy underground armory? #xqc #justchatting #twitchmoments #funny"
+    },
+    "clips_used": [
+      "2026-12-31-bro_what_is_he_doing.mp4",
+      "2026-12-27-bro_went_full_breaking_bad.mp4"
+    ]
   }
 ]
