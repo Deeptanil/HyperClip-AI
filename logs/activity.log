@@ -666,3 +666,6 @@
 [2027-01-01 20:18:50 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"youtube": "https://youtube.com/shorts/pGt6QOR7xfw", "instagram_2_regular": "https://www.instagram.com/reel/DhqpH3DhHk-/", "facebook_2": "https://www.facebook.com/reel/1205113585539446"}, "clips_used": ["2026-12-31-bro_what_is_he_doing.mp4", "2026-12-27-bro_went_full_breaking_bad.mp4"], "youtube_publish_at": null}
 [2027-01-01 20:18:52 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-31-bro_what_is_he_doing.mp4"}
 [2027-01-01 20:18:52 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2026-12-27-bro_went_full_breaking_bad.mp4"}
+[2027-01-01 20:51:57 UTC] [SUCCESS] [BackupManager] backup_critical_logs: {"backed_up": ["posted_twitch_log.json", "posted_log.json", "clipper_state.json", "config.json"]}
+[2027-01-01 20:51:57 UTC] [SUCCESS] [Publisher] publish_next_clip: {"uploads": {"instagram_1_regular": "https://www.instagram.com/reel/Dhqs58qoSFk/", "facebook_1": "https://www.facebook.com/reel/1733087351821536"}, "clips_used": ["2027-01-01-2_years_down_365_to_go.mp4"], "youtube_publish_at": null}
+[2027-01-01 20:51:57 UTC] [INFO] [StorageGovernor] delete_completed_video: {"deleted": "2027-01-01-2_years_down_365_to_go.mp4"}

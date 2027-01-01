@@ -10,13 +10,11 @@
   "title": "HIKARU MATCH BREAKS JYNXZI \u265f\ufe0f\ud83d\udc80",
   "caption": "After grinding two full years of daily streams right before facing Hikaru Nakamura, Jynxzi locked in and demanded another full year. Do you think he actually survives another 365 days of this madness, or is he burning out? \u265f\ufe0f\ud83d\udd25 #Jynxzi #HikaruNakamura #Chess #StreamerMoments",
   "hook": "2 YEARS DOWN 365 TO GO \ud83d\udea8",
-  "target_accounts": [
-    "ig_1"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_1",
   "post_to_yt": true,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": true,
   "priority": 4,
   "discarded": false,
@@ -35,5 +33,6 @@
   "target": "Instagram (@solvikz) & YouTube",
   "created_at": "2027-01-01T00:00:46.215571+00:00",
   "timestamp": "2027-01-01T00:00:46.215588+00:00",
-  "youtube_url": "https://youtube.com/shorts/kZHa8-KXxvU"
+  "youtube_url": "https://youtube.com/shorts/kZHa8-KXxvU",
+  "instagram_url": "https://www.instagram.com/reel/Dhqs58qoSFk/"
 }
