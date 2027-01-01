@@ -3749,5 +3749,22 @@
       "2027-01-01-2_years_down_365_to_go.mp4",
       "2026-12-31-bro_what_is_he_doing.mp4"
     ]
+  },
+  {
+    "timestamp": "2027-01-01T13:11:36.667290+00:00",
+    "uploads": {
+      "instagram_1_regular": "https://www.instagram.com/reel/Dhp4UB8hU7i/",
+      "facebook_1": "https://www.facebook.com/reel/1866905124539503"
+    },
+    "upload_clip_map": {
+      "instagram_1_regular": "2027-01-01-bro_asked_what.mp4",
+      "facebook_1": "2027-01-01-bro_asked_what.mp4"
+    },
+    "upload_captions": {
+      "instagram_1_regular": "During the final stretch of his intense subathon, StableRonaldo completely lost his filter and dropped one of the most out-of-pocket questions ever heard live. Would you actually answer him or just walk away? \ud83d\udc47 #stableronaldo #twitchmoments #streamerfails #funnyclips"
+    },
+    "clips_used": [
+      "2027-01-01-bro_asked_what.mp4"
+    ]
   }
 ]

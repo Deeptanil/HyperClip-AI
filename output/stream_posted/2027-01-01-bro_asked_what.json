@@ -10,13 +10,11 @@
   "title": "STABLERONALDO LOSES HIS MIND ON STREAM \ud83d\udc80",
   "caption": "During the final stretch of his intense subathon, StableRonaldo completely lost his filter and dropped one of the most out-of-pocket questions ever heard live. Would you actually answer him or just walk away? \ud83d\udc47 #stableronaldo #twitchmoments #streamerfails #funnyclips",
   "hook": "BRO ASKED WHAT?? \ud83d\ude2d",
-  "target_accounts": [
-    "ig_1"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_1",
   "post_to_yt": false,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 5,
   "discarded": false,
@@ -39,5 +37,6 @@
   ],
   "target": "Instagram (@solvikz) Only",
   "created_at": "2026-12-31T18:57:46.368888+00:00",
-  "timestamp": "2026-12-31T18:57:46.368904+00:00"
+  "timestamp": "2026-12-31T18:57:46.368904+00:00",
+  "instagram_url": "https://www.instagram.com/reel/Dhp4UB8hU7i/"
 }
