@@ -3804,5 +3804,26 @@
     "clips_used": [
       "2027-01-01-2_years_down_365_to_go.mp4"
     ]
+  },
+  {
+    "timestamp": "2027-01-02T01:29:21.508376+00:00",
+    "uploads": {
+      "youtube": "https://youtube.com/shorts/CdbU1QVYlHQ",
+      "instagram_2_regular": "https://www.instagram.com/reel/DhrMvnjO7oY/",
+      "facebook_2": "https://www.facebook.com/reel/1705788804574917"
+    },
+    "upload_clip_map": {
+      "youtube": "2026-12-31-what_is_she_giving_him.mp4",
+      "instagram_2_regular": "2026-12-27-what_is_that_thing.mp4",
+      "facebook_2": "2026-12-27-what_is_that_thing.mp4"
+    },
+    "upload_captions": {
+      "youtube": "Jasontheween gets completely caught off guard when Beth pulls out a surprise gift live on stream in NYC. Would you open it immediately or keep it closed? #jasontheween #nyc #streamermoments #twitch",
+      "instagram_2_regular": "xQc completely loses his mind after stumbling upon an absurdly rare and overpowered enemy in the middle of a random Roblox session. Is this the most cursed NPC ever added to a game? #xqc #roblox #gaming #funny"
+    },
+    "clips_used": [
+      "2026-12-31-what_is_she_giving_him.mp4",
+      "2026-12-27-what_is_that_thing.mp4"
+    ]
   }
 ]

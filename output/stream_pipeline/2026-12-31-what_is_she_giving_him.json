@@ -11,14 +11,13 @@
   "caption": "Jasontheween gets completely caught off guard when Beth pulls out a surprise gift live on stream in NYC. Would you open it immediately or keep it closed? #jasontheween #nyc #streamermoments #twitch",
   "hook": "WHAT IS SHE GIVING HIM?! \ud83d\ude33",
   "target_accounts": [
-    "ig_2",
-    "youtube"
+    "ig_2"
   ],
   "assigned_ig": "ig_2",
   "post_to_yt": true,
   "post_to_ig": true,
   "posted_to_instagram": false,
-  "posted_to_youtube": false,
+  "posted_to_youtube": true,
   "priority": 4,
   "discarded": false,
   "smart_edited": false,
@@ -29,5 +28,6 @@
   "bleep_segments": [],
   "target": "Instagram (@loopablez) & YouTube",
   "created_at": "2026-12-31T17:57:51.104447+00:00",
-  "timestamp": "2026-12-31T17:57:51.104471+00:00"
+  "timestamp": "2026-12-31T17:57:51.104471+00:00",
+  "youtube_url": "https://youtube.com/shorts/CdbU1QVYlHQ"
 }
