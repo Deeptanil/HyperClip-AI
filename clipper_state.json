@@ -1905,20 +1905,24 @@
       ]
     },
     "2975243409": {
-      "last_scanned_sec": 15480,
+      "last_scanned_sec": 35081,
       "clipped_peaks": []
     },
     "2975249534": {
-      "last_scanned_sec": 15048,
+      "last_scanned_sec": 20177,
       "clipped_peaks": [
         14747
       ]
     },
     "2975285812": {
-      "last_scanned_sec": 12450,
+      "last_scanned_sec": 15324,
       "clipped_peaks": [
         11727
       ]
+    },
+    "2975169735": {
+      "last_scanned_sec": 20939,
+      "clipped_peaks": []
     }
   },
   "yt_toggle": true

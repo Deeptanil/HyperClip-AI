@@ -10,13 +10,11 @@
   "title": "JYNXZI: ALMOST THREW AGAINST GOTHAM CHESS \ud83d\udc80\u265f\ufe0f",
   "caption": "Jynxzi was locked into a high-stakes chess match against Gotham Chess when he nearly threw the entire game at the last second. Relief instantly turned into pure panic as he realized how close he was to disaster. Would you have clutched this position? #jynxzi #gothamchess #chess #gamingmoments",
   "hook": "HE ALMOST BLEW IT AGAIN \ud83d\ude2d",
-  "target_accounts": [
-    "ig_1"
-  ],
+  "target_accounts": [],
   "assigned_ig": "ig_1",
   "post_to_yt": false,
   "post_to_ig": true,
-  "posted_to_instagram": false,
+  "posted_to_instagram": true,
   "posted_to_youtube": false,
   "priority": 4,
   "discarded": false,
@@ -34,5 +32,6 @@
   "bleep_segments": [],
   "target": "Instagram (@solvikz) Only",
   "created_at": "2026-12-31T18:12:31.893048+00:00",
-  "timestamp": "2026-12-31T18:12:31.893068+00:00"
+  "timestamp": "2026-12-31T18:12:31.893068+00:00",
+  "instagram_url": "https://instagram.com/reel/Dhr8D7SRRPd"
 }
